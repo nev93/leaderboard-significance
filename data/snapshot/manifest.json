@@ -1,89 +1,89 @@
 {
  "arrays": {
   "arc": {
-   "X_sha256": "251094a4c07a051b13bdd4940dba0996141863f2d79a6e3fadf155f3ccc29be0",
+   "X_sha256": "5bde04eacc5bc5f82de08229376dbe143e069622f53aa30a09a685f8284e0433",
    "dtype": "uint8",
    "keys_sha256": "fd96d3bb1dc4eb413b65e10fdc19c7e30f0f97cf57c1644680bbf7c9aeb4e50d",
    "shape": [
-    14,
+    369,
     1172
    ]
   },
   "gsm8k": {
-   "X_sha256": "43c767a1a5cfacc9a7c59cf5e2ce820ef9d30cb3c3aeba00cc8c90cff3062786",
+   "X_sha256": "06e3846f38293565d46ad095fa31cb72414aba1824b412f6d2105d6183050992",
    "dtype": "uint8",
    "keys_sha256": "8ff34f0b7617f930c2830e8ebe147d8f6677e28afb1c8f5a2c1ddf08f08999b8",
    "shape": [
-    14,
+    369,
     1319
    ]
   },
   "hellaswag": {
-   "X_sha256": "4c6b6d12af332eb4b8f7bcdf19ea98ec00dc466c6cac64367198f8f7cd3b20de",
+   "X_sha256": "a673054aed03927528ad2bead95e67ba70bb042dccd9209c0d88d745b4280051",
    "dtype": "uint8",
    "keys_sha256": "88ff3cc8a17572a8cf2702c99e30fe45e1435084efceddb81a48561646f6b1a2",
    "shape": [
-    14,
+    369,
     10042
    ]
   },
   "mmlu": {
-   "X_sha256": "ec0cfc26ffe41771e79183243c3211b4dca811a358cc3f1c5148b0bf672e3965",
+   "X_sha256": "ca3739d0f0731cae9f352c38cbacddaaf5a0b94443d517661cd7e126754236d9",
    "dtype": "uint8",
    "keys_sha256": "84c463130c4c6820cd9aa8ceacc3ee218d2dece5f024baf652493a0026b9d317",
    "shape": [
-    14,
+    369,
     14042
    ]
   },
   "truthfulqa": {
-   "X_sha256": "78576d0dbc5305d068a3a4f25b4d10d19da691bc04245d52758cfc2a2efbaa98",
+   "X_sha256": "8f840e5435057c0afdf32158a8d35919702ba92ed55286e0a7e0d5ef7a249d9d",
    "dtype": "float64",
    "keys_sha256": "7a1ae227e679398b03bf3cb8b79f7db9027cd690cf3317141b5a81dfb91ee18d",
    "shape": [
-    14,
+    369,
     817
    ]
   },
   "winogrande": {
-   "X_sha256": "180554668a033abee7e218d9509375e499da533c84abdb18f149503ddfb4e6f7",
+   "X_sha256": "b3a307c33bf069c22d0838e440971db246d1f9b069b8b26e33d6ad6282dcc2cd",
    "dtype": "uint8",
    "keys_sha256": "4da941f346f6cd008dea0479940398cc807aa9adb12e7cb52406cff14130453b",
    "shape": [
-    14,
+    369,
     1267
    ]
   }
  },
  "contents_revision": "791ca1c841030008c6c266562c2b88c9b7196550",
  "files": {
-  "arc.npz": "cae052698c29162bc7a40bfa5ce4ba43a86f7fcb42b4f3c5e4a95f98b91a80f7",
-  "gsm8k.npz": "9f79d7a82a8a41064f274c8d723ec70c1484aff21d0bb5fef2a48efbf0f72301",
-  "hellaswag.npz": "8a81bca41ec1bbed6c69af28bd49e0ac8528ca44e33aa11234741ba8f7b64204",
-  "mmlu.npz": "e8af39c2f321ee57054211043e987756ab1a1df9295183b0a0780c4a09f7ef18",
-  "models.csv": "0cc1fd9a48ded34f59b699b2e9585043ad585d71db2003c751a18da9e5efc95a",
-  "truthfulqa.npz": "6fc94c9c1012bd47abacb87e4f308409e8b98c38372ee6e10e3a94792703fae9",
-  "winogrande.npz": "7e72f457769f1d84d3947be9108ced2b52cbf4c5dc66c393dd6ef9256738f7e9"
+  "arc.npz": "4b69f6e585138dc661bb1eb2f1456076723dd739d99602234f1828d111d342fe",
+  "gsm8k.npz": "222ffd3ec74c85140f59ba186e87022d4f61c7bd7aeea03e337c7aa615d2cbd2",
+  "hellaswag.npz": "7c836554b0f908005ac8a2728559c6a9cb1691e2c3a8ba51582aa077c0e76e41",
+  "mmlu.npz": "44d3c3e2a1e752477e0647ed6747e8c72a5ba7d584a80fa161532f55cfdd28e0",
+  "models.csv": "9898fa627dc787585a86fdec948fc1d80d2523272cb84220745a31a66824cd8f",
+  "truthfulqa.npz": "dfa9f31ff72373d26edd3100c867c7631743857ec0c3828d0bb020513f275adc",
+  "winogrande.npz": "05d6b02c567c895dddb547fbd3dc3b16725be6046a29e262ce7d5585a7d01434"
  },
  "hellaswag_activity_label_coverage": 1.0,
- "n_models": 14,
+ "n_models": 369,
  "source": "huggingface.co/datasets/open-llm-leaderboard-old (details_* datasets, pinned per model)",
  "status_counts": {
-  "missing_arc": 1,
-  "no_details_repo": 6,
-  "not_fetched": 473,
-  "ok": 14,
-  "parity_arc": 1
+  "itemset_arc": 19,
+  "missing_arc": 26,
+  "no_details_repo": 76,
+  "ok": 369,
+  "parity_arc": 5
  },
  "status_counts_random": {
-  "missing_arc": 1,
-  "no_details_repo": 3,
-  "not_fetched": 421,
-  "ok": 14,
-  "parity_arc": 1
+  "itemset_arc": 19,
+  "missing_arc": 26,
+  "no_details_repo": 55,
+  "ok": 335,
+  "parity_arc": 5
  },
  "status_counts_top": {
-  "no_details_repo": 3,
-  "not_fetched": 57
+  "no_details_repo": 22,
+  "ok": 38
  }
 }

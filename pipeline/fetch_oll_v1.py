@@ -41,7 +41,6 @@ from common import (  # noqa: E402
 HF = "https://huggingface.co"
 UA = {"User-Agent": "leaderboard-significance/0.1 (research re-analysis; github.com/nev93/leaderboard-significance)"}
 _lock = threading.Lock()
-_budget = {"api": None, "resolvers": None}
 
 
 def _get(session: requests.Session, url: str, **kw) -> requests.Response:

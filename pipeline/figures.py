@@ -58,9 +58,9 @@ def fig_ranks(target="average"):
     y = d.point_rank.to_numpy()
     ax.hlines(y, d.rank_lower, d.rank_upper, color="#1f77b4", lw=2)
     ax.plot(d.point_rank, y, "k|", ms=6)
-    ax.invert_yaxis()
     ax.set_xlabel("rank (95% simultaneous confidence set)")
-    ax.set_ylabel("leaderboard position in the top-60 sample")
+    ax.set_ylabel(f"position in the top sample ({len(d)} models with per-item data)")
+    ax.set_ylim(len(d) + 0.5, 0.5)
     ax.set_title(f"{LABELS[target]}: which ranks each top model could hold", fontsize=9)
     save(fig, f"fig2_rank_sets_{target}")
 

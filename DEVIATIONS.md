@@ -17,3 +17,7 @@ PREREG §5 asks for a second implementation of the rank sets. Two checks are run
 ## 4. Positioning addendum (3 Dec 2026, before the full analysis)
 
 [PREREG-ADDENDUM-1.md](PREREG-ADDENDUM-1.md) cites Wang (2025) (arXiv:2512.21326), CollabEval (arXiv:2607.05046) and other prior work and states what this audit adds. It changes no analysis. It is stamped with OpenTimestamps separately; PREREG.md is untouched.
+
+## 5. Realised sample sizes (3 Dec 2026, reported, no analysis change)
+
+PREREG §1 says shortfalls are reported, not replaced. Of the 60 top-Average models, 22 have no accessible per-item details dataset (18 return "not found", 4 are gated or restricted), leaving **T = 38**. Of the 440 random-sample models, 335 pass all checks (**R = 335**): 55 have no details dataset, 26 lack an ARC run in the card's `latest` split, 19 have a different ARC item set from the modal one, 5 fail the 0.05-point parity gate on ARC. (Exact counts per reason are in `data/snapshot/manifest.json`.) All P1/P3/P4 statements about "the top models" therefore refer to the 38 highest-Average models that have per-item data, not to the leaderboard's top 60.
