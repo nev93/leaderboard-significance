@@ -26,6 +26,7 @@ figures:
 	$(PY) pipeline/figures.py
 
 report:          ## tech report PDF (needs LaTeX)
+	$(PY) pipeline/report_numbers.py
 	cd report && latexmk -pdf -interaction=nonstopmode -quiet report.tex
 
 test:

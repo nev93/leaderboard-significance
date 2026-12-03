@@ -2,7 +2,17 @@
 
 How many model-vs-model differences on the Open LLM Leaderboard are statistically real, and do the error bars predict whether a gap replicates on held-out items?
 
-**Status (3 Dec 2026): pre-registered, data snapshot being assembled. No results are claimed yet.** The analysis plan is [PREREG.md](PREREG.md), stamped with OpenTimestamps before the data pull ([TIMESTAMPS.md](TIMESTAMPS.md)). A paper-style report (PDF) will be added to `report/` once results are in.
+**Report:** [`report/report.pdf`](report/report.pdf) (7 pages). The analysis plan is [PREREG.md](PREREG.md), stamped with OpenTimestamps before the data pull ([TIMESTAMPS.md](TIMESTAMPS.md)); deviations are in [DEVIATIONS.md](DEVIATIONS.md).
+
+## Results (archived Open LLM Leaderboard v1, 335 random-sample + 38 top-sample models, six benchmarks)
+
+- **Most far-apart pairs are real; close ones are not.** 95.9% of 55,945 model pairs in the random sample differ significantly on the leaderboard Average. Pairs are resolved reliably from a gap of about 0.75 points (50%) to 1.0 point (80%) on the Average, and 2-3 points on the 800-1,300-item benchmarks (ARC, TruthfulQA, Winogrande, GSM8K).
+- **The top of the table is mostly ties.** Among the 38 highest-ranked models with per-item data, 1 of 37 adjacent orderings is supported on the Average (median gap 0.03 points, median SE 0.39). 10 models cannot be excluded from first place; the median 95% rank set spans 26 of 38 positions.
+- **Minimum detectable gap (80% power) between adjacent top models:** 1.10 points on the Average; 0.56 on HellaSwag; 0.57 on MMLU; 2.3-3.0 on ARC, TruthfulQA, Winogrande and GSM8K.
+- **Error bars hold for held-out items, not for held-out subjects.** On random item splits the share of pairs with |replication z| > 1.96 is 4.6-5.2% (nominal 5%). Holding out whole MMLU subjects, the fixed-subjects SE is exceeded 25.9% of the time and the subjects-as-sample SE 4.5%. For HellaSwag activities: 34.4% (iid) and 15.7% (cluster-robust), which is better but not calibrated, and unexplained.
+- Verified: independent re-implementations agree with the pipeline (`results/crosscheck.json`, all checks pass); a clean clone reproduces `results/` byte for byte; 18 of 18 re-downloaded models (5%) reproduce their content hashes.
+
+Limitations (single pass per item, v1 archive only, 22 of the top 60 have no accessible per-item data, overlapping prior audits) are in the report.
 
 ## Authorship
 

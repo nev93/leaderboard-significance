@@ -1,0 +1,13 @@
+\begin{tabular}{llllr}\toprule
+Split & Score & Standard error & mean $\Pr(|z|>1.96)$ & range over splits \\\midrule
+random items & ARC & iid & 4.9\% & 2--10\% \\
+random items & GSM8K & iid & 5.2\% & 2--14\% \\
+random items & HellaSwag & iid & 5.2\% & 2--12\% \\
+random items & MMLU & fixed subjects & 4.6\% & 2--10\% \\
+random items & TruthfulQA & iid & 5.2\% & 1--15\% \\
+random items & Winogrande & iid & 4.9\% & 2--10\% \\
+held-out MMLU subjects & MMLU & subjects as sample & 4.5\% & 1--22\% \\
+held-out MMLU subjects & MMLU & fixed subjects & 25.9\% & 9--47\% \\
+held-out HellaSwag activities & HellaSwag & cluster-robust & 15.7\% & 2--46\% \\
+held-out HellaSwag activities & HellaSwag & iid & 34.4\% & 9--52\% \\
+\bottomrule\end{tabular}
