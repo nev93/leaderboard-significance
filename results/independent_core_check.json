@@ -1,0 +1,23 @@
+{
+  "kotawala_exact_p_max_abs_diff": 4.2917300691058813e-07,
+  "n_top": 37,
+  "adjacent_supported_unadjusted": 1,
+  "adjacent_gap_max_abs_diff_pts": 2.8586932820928723e-10,
+  "adjacent_se_max_abs_diff_pts": 4.853345503263995e-11,
+  "median_gap_pts": 0.026050478078354367,
+  "median_se_pts": 0.38177693482544084,
+  "rank_sets_critical_value": 3.6541676801724923,
+  "could_be_first": 9,
+  "could_be_first_pipeline": 9,
+  "P5_n_pairs": 55945,
+  "P5_se_ratio_median": 1.5008516583892122,
+  "P5_share_sig_stratified": 0.9054249709536152,
+  "P5_share_sig_cluster": 0.8893377424255966,
+  "P5_share_sig_stratified_not_cluster": 0.01703458754133524,
+  "P5_pipeline": {
+    "se_ratio_median": 1.5008639439323797,
+    "share_sig_stratified": 0.9054249709536152,
+    "share_sig_cluster": 0.8893377424255966,
+    "share_sig_stratified_not_cluster": 0.01703458754133524
+  }
+}

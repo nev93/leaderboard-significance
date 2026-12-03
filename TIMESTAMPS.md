@@ -5,7 +5,7 @@ What each OpenTimestamps proof shows. Verify with `pip install opentimestamps-cl
 ## Pre-registration (`PREREG.md`)
 
 - SHA-256 `0dc3aa0ed8bfa64c6aa6822231e2039a35846e8ed9c71fd675c8dabaa97c6687` (also in `PREREG.md.sha256`).
-- Submitted to three public OpenTimestamps calendars on **3 Dec 2026 at 18:05 UTC**. The proof is pending until a Bitcoin block confirms it and was still pending on 3 Dec 2026 (21:12 Europe/Warsaw; `ots upgrade` was attempted and returned "pending"). It will be upgraded in a later commit.
+- Submitted to three public OpenTimestamps calendars on **3 Dec 2026 at 18:05 UTC**. The proof is pending until a Bitcoin block confirms it and was still pending on 3 Dec 2026 (21:12 Europe/Warsaw; `ots upgrade` was attempted and returned "pending"). It will be upgraded in a later commit. Checked again on 3 Dec 2026 at about 23:00 Europe/Warsaw: still pending on every calendar. Until it is upgraded, the accurate description is "submitted to OpenTimestamps (Bitcoin confirmation pending)".
 - What it will prove: that this exact plan existed no later than the anchoring block.
 - What it does not prove: that no data were looked at before. `PREREG.md` §0 lists what had been looked at; the git history shows the plan was committed (19:05 Europe/Warsaw, 3 Dec 2026) before the per-item data pull, the analysis code and any results (the contents table and one model's schema had been seen earlier; `PREREG.md` §0). Commit timestamps are set by the committer's clock and are not tamper-evident; the GitHub events API returned no push-event times, so the Bitcoin-anchored stamp is the only independent evidence of date once it confirms.
 

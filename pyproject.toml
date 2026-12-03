@@ -13,8 +13,8 @@ requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.10"]
 
 [project.optional-dependencies]
-pipeline = ["pandas>=2.0", "pyarrow>=14", "requests>=2.31", "matplotlib>=3.7"]
-dev = ["pytest>=8", "ruff>=0.5", "hypothesis>=6", "statsmodels>=0.14"]
+pipeline = ["pandas>=2.0", "pyarrow>=14", "requests>=2.31", "matplotlib>=3.7", "pyyaml>=6.0"]
+dev = ["pytest>=8", "ruff>=0.5", "hypothesis>=6", "statsmodels>=0.14", "pyyaml>=6.0"]
 
 [project.scripts]
 evalstats = "evalstats.cli:main"

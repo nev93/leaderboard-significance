@@ -21,6 +21,10 @@
 | `google/gemma-7b` vs references | +1.93 vs Llama-3-8B (p = 2e-6); -2.58 vs Llama-3-8B-Instruct (p = 2e-9); -1.43 vs Mistral-7B-Instruct-v0.2 (p = 0.002) |
 | Minimum detectable gap (80% power) at the median pair SE | 1.40 points on the Average |
 
+## Run-to-run noise (added 3 Dec 2026, post-hoc; DEVIATIONS.md entry 12)
+
+The intervals above cover item sampling only. `google/gemma-7b` has two leaderboard rows, 63.75 and 64.29: 0.54 points apart, twice the 0.27 SE of the 0.90-point gap. Treating 0.54 as one observation of the run noise of a gap and adding it in quadrature (`independent/gemma_run_noise.py`, `results/gemma_run_noise.json`): 33 of 36 family pairs remain resolved. The two near-official gaps are not resolved: 0.90 points, SE 0.60, p = 0.14; and 1.11 points, SE 0.69, p = 0.11. Neither is the near-identical fine-tune pair. A one-point claim next to an official checkpoint therefore needs repeated runs, not only more items.
+
 ## Reading
 
 A family whose checkpoints span about 40 Average points is almost fully resolved: only a pair of near-identical fine-tunes is not. The resolution limit appears in the neighbourhood of an official checkpoint: the two nearest fine-tunes to Gemma-7B and Gemma-7B-it are 0.9 and 1.1 points away, resolved here with SEs of 0.27 and 0.43, but within a margin that a single-number table would not convey. The slice says nothing about current Gemma generations: all data are the archived 2023-2024 v1 leaderboard runs, one pass per item.

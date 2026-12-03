@@ -1,0 +1,32 @@
+{
+  "run_sd_of_a_gap_pts": 0.54,
+  "n_family_pairs": 36,
+  "resolved_item_level": 35,
+  "resolved_with_run_noise": 33,
+  "unresolved_with_run_noise": [
+    {
+      "model_1": "csujeong/Gemma-7B-Finetuning-JCS-Ko-Ins",
+      "model_2": "google/gemma-7b",
+      "gap_pts": 0.895474193,
+      "se_pts": 0.2698533098,
+      "se_with_run_noise": 0.6036727663312424,
+      "p_with_run_noise": 0.13797432051042427
+    },
+    {
+      "model_1": "juhwanlee/gemma-7B-alpaca-case-0-3",
+      "model_2": "juhwanlee/gemma-7B-alpaca-case-2-3",
+      "gap_pts": -0.2082120845,
+      "se_pts": 0.5079258405,
+      "se_with_run_noise": 0.7413424710939145,
+      "p_with_run_noise": 0.7788191906994003
+    },
+    {
+      "model_1": "yys/gemma-7B-it-firefly",
+      "model_2": "google/gemma-7b-it",
+      "gap_pts": -1.113117195,
+      "se_pts": 0.4298291844,
+      "se_with_run_noise": 0.6901834015404669,
+      "p_with_run_noise": 0.10679130235435282
+    }
+  ]
+}

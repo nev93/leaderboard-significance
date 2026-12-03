@@ -47,3 +47,11 @@ Stamped files keep their original wording, which the report corrects: `PREREG.md
 ## 11. Gemma-family slice (3 Dec 2026, exploratory, not pre-registered)
 
 `pipeline/gemma_slice.py` applies the pre-registered pairwise test and rank confidence sets, unchanged, to the official `google/gemma-7b` and `google/gemma-7b-it` (per-item data from the Kotawala replication fetch, aligned to the snapshot item set), the seven Gemma fine-tunes with per-item data in the snapshot, and three reference models. The subset was chosen after the main results were seen. Results: `APPENDIX-GEMMA.md`, `results/gemma_slice.json`, `results/gemma_slice_pairs.csv`. No headline number elsewhere changes.
+
+## 12. Held-out decisions, small-cluster intervals, independent check, Gemma run noise (3 Dec 2026, late evening, post-hoc)
+
+Added after external reviews of the results, and labelled post-hoc everywhere. None was in `PREREG.md`; no pre-registered number changes.
+(a) `independent/heldout.py`: decision-level replication on held-out MMLU subjects (pre-registered P7 reports the same quantity binned by the full-sample gap; this version bins by the half-1 gap, which is the gap a reader sees when making the claim). The script also evaluates small-cluster intervals for a pooled mean (iid, CR1 with z and t, leave-one-cluster-out jackknife, CR2 with Bell–McCaffrey df) on HellaSwag activity splits and on MMLU subject splits using all 57, 20 or 10 random subjects. Its own seed (20261203) and split routine mean its HellaSwag numbers differ from P6(c).
+(b) `independent/core_check.py`: a separately written implementation of the core statistics (exact McNemar, stratified and cluster SEs, adjacent census, max-|t| rank sets, P5), written by a separate AI agent session from `PREREG.md` without reading `src/evalstats/`.
+(c) `independent/gemma_run_noise.py`: the Gemma slice with a run-to-run allowance taken from the two leaderboard rows of `google/gemma-7b`.
+(d) `pyyaml` declared in `pyproject.toml` and `requirements.lock` (a clean install failed one test without it).
