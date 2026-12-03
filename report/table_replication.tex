@@ -1,0 +1,15 @@
+\begin{tabular}{p{4.6cm}p{4.6cm}p{5.6cm}}\toprule
+Quantity & Published & This repository \\\midrule
+\multicolumn{3}{l}{\emph{Kotawala (2026), OLL v1, five 7--8B models, four tasks}}\\
+Pairs unresolved at $(0.05,0.8)$, $|T|<2.80$ & 11 of 40 & 11 of 40 (ARC 5, HellaSwag 1, Winogrande 5, GSM8K 0) \\
+HellaSwag, Gemma-7B vs Llama-3-8B & $\hat\delta=0.46$ pp, $n=10{,}042$, $p=0.049$ (asymptotic) & 0.46 pp, $n=10{,}042$, $p=0.049$ (asymptotic), 0.054 (exact) \\
+Resolution boundary & every pair $\le$2 pp unresolved, every pair $>$5 pp resolved & $\le$2 pp: 7/7; $>$5 pp: 0/23 unresolved \\
+Same criterion on our random sample (4 tasks, 223,780 pairs) & not reported & 15.7\% unresolved; $\le$2 pp 77\%, 2--5 pp 30\%, $>$5 pp 0.02\% \\
+\multicolumn{3}{l}{\emph{Kankara\v{s} (2026), OLL v1 MMLU}}\\
+Models; items & 6,721; 13,937 & 335; 14,042 \\
+Pairs distinguishable & 93.5\% & 92.5\% (exact McNemar), 92.4\% (BH) \\
+Error on a score & 0.39 pts & 0.41 pts (binomial, median) \\
+Top-five pairs real (of 10) & 9 & 7 (five highest-MMLU models of our top set) \\
+\multicolumn{3}{l}{\emph{Väätäinen (2026), resolution bound $\delta\ge 2.80\sqrt{d/n}$}}\\
+Pairs at or above the bound that are significant & ``zero false positives'' on 12,739 pairs (other boards) & 238,766 of 239,123 (99.85\%) on OLL v1 \\
+\bottomrule\end{tabular}

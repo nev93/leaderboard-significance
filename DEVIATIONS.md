@@ -21,3 +21,25 @@ PREREG §5 asks for a second implementation of the rank sets. Two checks are run
 ## 5. Realised sample sizes (3 Dec 2026, reported, no analysis change)
 
 PREREG §1 says shortfalls are reported, not replaced. Of the 60 top-Average models, 22 have no accessible per-item details dataset (18 return "not found", 4 are gated or restricted), leaving **T = 38**. Of the 440 random-sample models, 335 pass all checks (**R = 335**): 55 have no details dataset, 26 lack an ARC run in the card's `latest` split, 19 have a different ARC item set from the modal one, 5 fail the 0.05-point parity gate on ARC. (Exact counts per reason are in `data/snapshot/manifest.json`.) All P1/P3/P4 statements about "the top models" therefore refer to the 38 highest-Average models that have per-item data, not to the leaderboard's top 60.
+
+The entries below were added on 3 Dec 2026 after a referee-style review of the repository (commit `5048a43` and earlier). `PREREG.md` and `PREREG-ADDENDUM-1.md` are stamped and are not edited.
+
+## 6. Contaminated demonstration model removed from the top set (3 Dec 2026, after the results were seen)
+
+`Contamination/contaminated_proof_7b_v1.0_safetensor` (frame position 7, Average 81.14) is a demonstration of a deliberately contaminated model. It is removed from `T`, giving **T = 37**; all headline numbers use this set. The version with the model (T = 38) is kept as a sensitivity result (`results.json` → `sensitivity_T.with_contaminated_model`, `results/sens_with_contaminated_model_*`). This decision was made after seeing results with it included; the effect on the headline numbers is small (1 of 37 vs 1 of 36 adjacent pairs; 10 vs 9 models that could be first).
+
+## 7. Description of the top set, board positions and sensitivity analysis (3 Dec 2026, no analysis change)
+
+`T` is the set of models with per-item data among the 60 highest-Average entries of the frame (6,463 rows: the 7,260-row contents table restricted to rows with all six scores and a unique `fullname`). Frame positions 1–4 have no per-item dataset, so `T` starts at position 5 and spans positions 5–60 (`results.json` → `T_frame_ranks`). The reason a details dataset is missing is unknown. `data/snapshot/models.csv` now records `frame_rank`, `available_on_hub`, and all failing checks (`parity_failures`, `itemset_failures`); the per-item matrices are unchanged (same SHA-256). A sensitivity analysis keeps only models marked `Available on the hub = True` (20 models). The contents file's `Flagged` column is True for all 7,260 rows and `MoE` is True for 6,689, so these columns look broken and are not used.
+
+## 8. Pre-registered secondary analyses that were omitted from the first results (3 Dec 2026)
+
+PREREG §2 specified the Average with the cluster MMLU standard error as a secondary analysis, and §4 the re-run noise check; both were omitted from the first results commit. They are now reported: `average_cmmlu` in P1–P3 (`results.json`) and `pipeline/rerun_noise.py` → `results/rerun_noise.*`. The re-run check compares, for random-sample models whose dataset card lists at least two runs of ARC, TruthfulQA, Winogrande or GSM8K, the latest run with the previous one on the same items (23 models; HellaSwag and MMLU were not checked). Differences between runs include any change of environment, not only sampling noise. The pre-registered by-gap-bin breakdowns of P6 (and P7) are also reported now.
+
+## 9. Additional analyses not in the plan (3 Dec 2026, exploratory or descriptive)
+
+Added after seeing the results and labelled as such in the report: (a) HellaSwag held-out-activity splits with a leave-one-cluster-out (jackknife, CR3-type) standard error and with CR1 after dropping the largest cluster of each half (**exploratory**; same splits as the pre-registered ones); effective number of clusters and cluster-size skew for MMLU and HellaSwag; (b) resolution shares weighted by the inverse survival rate of each decile (44 drawn per decile; 22–39 survive); (c) GSM8K resolution excluding pairs where both models are below 1% accuracy; (d) sign replication by gap bin; (e) `pipeline/replicate_prior.py`: Kotawala's criterion on his five models and on our sample, a Kankaraš-style MMLU summary, and a check of Väätäinen's resolution bound.
+
+## 10. Wording of stamped files that this revision supersedes (3 Dec 2026)
+
+Stamped files keep their original wording, which the report corrects: `PREREG.md` §5 says the second implementation is "independently written" (it is separately coded, in the same session, by an AI agent, not a different author); it describes the random-item split as exactly derived and an implementation control, and the report treats it as holding by construction and not as a finding; `PREREG-ADDENDUM-1.md` contains the phrase "Numbers, not trends" and a mention of another benchmark tool that is not part of the study; it also lists novelty items that the report no longer claims. `PREREG.md`'s statement "committed before the full data pull" is accurate for the per-item data (the contents table and one model's schema had been seen earlier, §0).

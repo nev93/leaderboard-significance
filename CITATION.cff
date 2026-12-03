@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or its results, please cite it."
-title: "leaderboard-significance: how many Open LLM Leaderboard differences are real"
+title: "leaderboard-significance: a pre-registered replication of paired-resolution audits of the Open LLM Leaderboard v1 (technical report and code)"
 authors:
   - family-names: "Łacina"
     given-names: "Michał"
@@ -8,4 +8,4 @@ version: 0.1.0
 date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/nev93/leaderboard-significance"
-abstract: "Pre-registered paired re-analysis of per-item results from the archived Open LLM Leaderboard v1, with rank confidence sets, a held-out calibration test of error bars, and the evalstats library. Code written by AI coding agents to the author's design."
+abstract: "Technical report and code: a pre-registered replication of paired-resolution audits of the archived Open LLM Leaderboard v1, with rank confidence sets and a held-out check of item-level standard errors. The author specified the question and the analysis plan and reviewed the results; AI coding agents wrote the code and the first draft of the report."
