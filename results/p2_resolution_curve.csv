@@ -41,3 +41,9 @@ average,"[1,2)",2618,0.9984721161
 average,"[2,3)",2566,1
 average,"[3,5)",4785,1
 average,>=5,43135,1
+average_cmmlu,"[0,0.5)",1420,0.007042253521
+average_cmmlu,"[0.5,1)",1421,0.3673469388
+average_cmmlu,"[1,2)",2618,0.9961802903
+average_cmmlu,"[2,3)",2566,1
+average_cmmlu,"[3,5)",4785,1
+average_cmmlu,>=5,43135,1

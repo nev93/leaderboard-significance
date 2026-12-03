@@ -1,0 +1,21 @@
+snapshot hashes: OK (7 files, 6 arrays)
+  0x7194633_fialka-13B-v3.1_float16: match
+  AI-Sweden-Models_gpt-sw3-6.7b-v2_bfloat16: match
+  AtAndDev_ShortKing-3b-v0.3_float16: match
+  AurelPx_Percival_01-7b-slerp_bfloat16: match
+  Azazelle_Sina-Loki-7b-Merge_bfloat16: match
+  CultriX_MistralTrixTest_bfloat16: match
+  MaziyarPanahi_WizardLM-Math-70B-TIES-v0.1_float16: match
+  Menouar_saqr-7b-beta_float16: match
+  Severian_ANIMA-Phi-Neptune-Mistral-7B_float16: match
+  TeeZee_GALAXY_v03_slimorca_1_epoch_50k_DPO_1_epoch_30k_float16: match
+  Undi95_OpenRP-13B_float16: match
+  abacusai_Smaug-72B-v0.1_bfloat16: match
+  bhavinjawade_SuperAligned-Jawade_float16: match
+  core-3_kuno-royale-7b_bfloat16: match
+  dfurman_Llama-2-13B-Instruct-v0.2_bfloat16: match
+  kalisai_Nusantara-7b-Indo-Chat_bfloat16: match
+  kingbri_airolima-chronos-grad-l2-13B_float16: match
+  uukuguy_neural-chat-7b-v3-1-dare-0.85_bfloat16: match
+refetch: 18/18 models reproduce their content hash
+FINISHED

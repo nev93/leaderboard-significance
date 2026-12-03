@@ -1,0 +1,76 @@
+{
+ "kotawala_same_models": {
+  "n_pairs": 40,
+  "n_unresolved": 11,
+  "by_bench_unresolved": {
+   "arc": 5,
+   "gsm8k": 0,
+   "hellaswag": 1,
+   "winogrande": 5
+  },
+  "unresolved_gap_le_2pp": [
+   7,
+   7
+  ],
+  "unresolved_gap_2_5pp": [
+   4,
+   10
+  ],
+  "unresolved_gap_gt_5pp": [
+   0,
+   23
+  ],
+  "hellaswag_gemma7b_vs_llama3_8b": {
+   "bench": "hellaswag",
+   "model_1": "meta-llama/Meta-Llama-3-8B",
+   "model_2": "google/gemma-7b",
+   "n_items": 10042,
+   "delta_pp": -0.4580760804620665,
+   "n_12": 249,
+   "n_21": 295,
+   "wald_T": -1.9722337291388516,
+   "unresolved_q_lt_1": true,
+   "p_asymptotic": 0.04858293092335842,
+   "p_exact": 0.0535863776582948
+  },
+  "published": {
+   "n_pairs": 40,
+   "n_unresolved": 11
+  }
+ },
+ "kotawala_criterion_on_R": {
+  "n_pairs": 223780,
+  "share_unresolved": 0.15695325766377693,
+  "by_bench_share_unresolved": {
+   "arc": 0.17985521494324783,
+   "hellaswag": 0.07146304406113146,
+   "winogrande": 0.2740012512288855,
+   "gsm8k": 0.10249352042184288
+  },
+  "share_unresolved_by_gap": {
+   "<=2pp": 0.7715166261151662,
+   "2-5pp": 0.3041316093653396,
+   ">5pp": 0.0001733502831387958
+  },
+  "n_pairs_by_gap": {
+   "<=2pp": 30825,
+   "2-5pp": 37201,
+   ">5pp": 155754
+  }
+ },
+ "kankaras_style_mmlu_on_R": {
+  "n_models": 335,
+  "n_items": 14042,
+  "share_pairs_significant_exact_mcnemar": 0.9252658861381714,
+  "share_pairs_significant_BH_0.05": 0.9240146572526589,
+  "median_score_se_pts": 0.40613308291893224,
+  "top5_of_T_pairs_significant": [
+   7,
+   10
+  ]
+ },
+ "vaatainen_bound_on_R": {
+  "pairs_at_or_above_bound": 239123,
+  "not_significant_at_5pct": 357
+ }
+}
