@@ -28,6 +28,10 @@ Differences (different model sets and samples, item counts 14,042 vs 13,937, pai
 
 Limitations are in the report (single pass per item, v1 archive only, missing top models, stratified sample, near-duplicate models).
 
+## Gemma slice (exploratory)
+
+[`APPENDIX-GEMMA.md`](APPENDIX-GEMMA.md) re-uses the same tests on the two official Google checkpoints (`google/gemma-7b`, `-it`), seven Gemma fine-tunes from the snapshot and three reference models. 35 of 36 Gemma-family pairs are resolved on the Average (median gap 15.6 points, median SE 0.50); the one unresolved pair is two near-identical fine-tunes (gap 0.21). The nearest fine-tunes to Gemma-7B and Gemma-7B-it are 0.90 and 1.11 points away and are resolved (p = 0.0009, 0.0096). Not pre-registered (DEVIATIONS.md, entry 11). `python pipeline/gemma_slice.py`.
+
 ## Authorship
 
 Michał Łacina specified the research question and the pre-registered analysis plan, and reviewed the results. AI coding agents wrote the code, the tests and the first draft of the report in a single working session on 3 December 2026 (the original commits fall between about 19:05 and 20:50, Europe/Warsaw); the revision after a referee-style review followed the same day. The second implementation of the core statistics (`src/evalstats/reference.py`) was separately coded by an AI agent in that session; it is not independent in the sense of a different author or different assumptions. The git history is the record.

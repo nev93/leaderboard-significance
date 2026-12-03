@@ -43,3 +43,7 @@ Added after seeing the results and labelled as such in the report: (a) HellaSwag
 ## 10. Wording of stamped files that this revision supersedes (3 Dec 2026)
 
 Stamped files keep their original wording, which the report corrects: `PREREG.md` §5 says the second implementation is "independently written" (it is separately coded, in the same session, by an AI agent, not a different author); it describes the random-item split as exactly derived and an implementation control, and the report treats it as holding by construction and not as a finding; `PREREG-ADDENDUM-1.md` contains the phrase "Numbers, not trends" and a mention of another benchmark tool that is not part of the study; it also lists novelty items that the report no longer claims. `PREREG.md`'s statement "committed before the full data pull" is accurate for the per-item data (the contents table and one model's schema had been seen earlier, §0).
+
+## 11. Gemma-family slice (3 Dec 2026, exploratory, not pre-registered)
+
+`pipeline/gemma_slice.py` applies the pre-registered pairwise test and rank confidence sets, unchanged, to the official `google/gemma-7b` and `google/gemma-7b-it` (per-item data from the Kotawala replication fetch, aligned to the snapshot item set), the seven Gemma fine-tunes with per-item data in the snapshot, and three reference models. The subset was chosen after the main results were seen. Results: `APPENDIX-GEMMA.md`, `results/gemma_slice.json`, `results/gemma_slice_pairs.csv`. No headline number elsewhere changes.

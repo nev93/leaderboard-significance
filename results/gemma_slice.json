@@ -1,0 +1,252 @@
+{
+ "family_adjacent": [
+  {
+   "gap_pts": 1.5930518786157033,
+   "hi": "openchat/openchat-3.5-0106-gemma",
+   "lo": "VAGOsolutions/SauerkrautLM-Gemma-7b",
+   "p": 0.00017761854594079425,
+   "se_pts": 0.4249395494984001,
+   "sig": true
+  },
+  {
+   "gap_pts": 2.645981209898429,
+   "hi": "VAGOsolutions/SauerkrautLM-Gemma-7b",
+   "lo": "csujeong/Gemma-7B-Finetuning-JCS-Ko-Ins",
+   "p": 3.422565364797965e-12,
+   "se_pts": 0.3802144542997264,
+   "sig": true
+  },
+  {
+   "gap_pts": 0.8954741930284227,
+   "hi": "csujeong/Gemma-7B-Finetuning-JCS-Ko-Ins",
+   "lo": "google/gemma-7b",
+   "p": 0.000905431789811866,
+   "se_pts": 0.26985330984039746,
+   "sig": true
+  },
+  {
+   "gap_pts": 10.726323708274998,
+   "hi": "google/gemma-7b",
+   "lo": "google/gemma-7b-it",
+   "p": 2.774202754823566e-108,
+   "se_pts": 0.48522472475984646,
+   "sig": true
+  },
+  {
+   "gap_pts": 1.1131171953243313,
+   "hi": "google/gemma-7b-it",
+   "lo": "yys/gemma-7B-it-firefly",
+   "p": 0.009606703344981081,
+   "se_pts": 0.4298291843880821,
+   "sig": true
+  },
+  {
+   "gap_pts": 9.900107665791946,
+   "hi": "yys/gemma-7B-it-firefly",
+   "lo": "Tensoic/Gemma-2B-Samvaad",
+   "p": 1.6232187986644349e-94,
+   "se_pts": 0.47999549086238846,
+   "sig": true
+  },
+  {
+   "gap_pts": 12.997104509554058,
+   "hi": "Tensoic/Gemma-2B-Samvaad",
+   "lo": "juhwanlee/gemma-7B-alpaca-case-2-3",
+   "p": 1.0709039729754133e-111,
+   "se_pts": 0.5787315039466708,
+   "sig": true
+  },
+  {
+   "gap_pts": 0.20821208454838702,
+   "hi": "juhwanlee/gemma-7B-alpaca-case-2-3",
+   "lo": "juhwanlee/gemma-7B-alpaca-case-0-3",
+   "p": 0.681860121650405,
+   "se_pts": 0.5079258405326162,
+   "sig": false
+  }
+ ],
+ "family_adjacent_summary": {
+  "n": 8,
+  "n_sig": 7
+ },
+ "family_could_be_first": [
+  "openchat/openchat-3.5-0106-gemma"
+ ],
+ "family_distinguishable_tiers": 7,
+ "family_pairs": {
+  "median_abs_gap_pts": 15.620863648171868,
+  "median_se_pts": 0.4995152782367408,
+  "n_models": 9,
+  "n_pairs": 36,
+  "n_sig_average": 35,
+  "n_sig_average_cluster_mmlu": 35
+ },
+ "family_rank_sets": {
+  "Tensoic/Gemma-2B-Samvaad": {
+   "rank_best": 7,
+   "rank_worst": 7,
+   "score_pts": 42.54695030568566
+  },
+  "VAGOsolutions/SauerkrautLM-Gemma-7b": {
+   "rank_best": 2,
+   "rank_worst": 2,
+   "score_pts": 67.82795427800379
+  },
+  "csujeong/Gemma-7B-Finetuning-JCS-Ko-Ins": {
+   "rank_best": 3,
+   "rank_worst": 3,
+   "score_pts": 65.18197306810536
+  },
+  "google/gemma-7b": {
+   "rank_best": 4,
+   "rank_worst": 4,
+   "score_pts": 64.28649887507693
+  },
+  "google/gemma-7b-it": {
+   "rank_best": 5,
+   "rank_worst": 6,
+   "score_pts": 53.56017516680194
+  },
+  "juhwanlee/gemma-7B-alpaca-case-0-3": {
+   "rank_best": 8,
+   "rank_worst": 9,
+   "score_pts": 29.341633711583214
+  },
+  "juhwanlee/gemma-7B-alpaca-case-2-3": {
+   "rank_best": 8,
+   "rank_worst": 9,
+   "score_pts": 29.549845796131603
+  },
+  "openchat/openchat-3.5-0106-gemma": {
+   "rank_best": 1,
+   "rank_worst": 1,
+   "score_pts": 69.4210061566195
+  },
+  "yys/gemma-7B-it-firefly": {
+   "rank_best": 5,
+   "rank_worst": 6,
+   "score_pts": 52.447057971477605
+  }
+ },
+ "family_unresolved_pairs": [
+  [
+   "juhwanlee/gemma-7B-alpaca-case-0-3",
+   "juhwanlee/gemma-7B-alpaca-case-2-3",
+   0.20821208454838702,
+   0.5079258405326162,
+   0.681860121650405
+  ]
+ ],
+ "mde_80_average_pts_at_median_se": 1.3994345107788795,
+ "models": [
+  "Tensoic/Gemma-2B-Samvaad",
+  "VAGOsolutions/SauerkrautLM-Gemma-7b",
+  "csujeong/Gemma-7B-Finetuning-JCS-Ko-Ins",
+  "juhwanlee/gemma-7B-alpaca-case-0-3",
+  "juhwanlee/gemma-7B-alpaca-case-2-3",
+  "openchat/openchat-3.5-0106-gemma",
+  "yys/gemma-7B-it-firefly",
+  "google/gemma-7b",
+  "google/gemma-7b-it",
+  "meta-llama/Meta-Llama-3-8B",
+  "meta-llama/Meta-Llama-3-8B-Instruct",
+  "mistralai/Mistral-7B-Instruct-v0.2"
+ ],
+ "n_official": 2,
+ "n_snapshot_gemma_finetunes": 7,
+ "note": "exploratory, not pre-registered; pre-registered tests reused unchanged",
+ "official_7b_vs_7b_it": {
+  "arc": {
+   "gap_pts": -9.641638225255967,
+   "p": 5.026894224703928e-13,
+   "se_pts": 1.3171703850966427
+  },
+  "average": {
+   "gap_pts": -10.726323708274998,
+   "p": 2.774202754823566e-108,
+   "se_pts": 0.48522472475984646
+  },
+  "average_cmmlu": {
+   "gap_pts": -10.726323708274998,
+   "p": 4.898342988706094e-105,
+   "se_pts": 0.4928070612272056
+  },
+  "gsm8k": {
+   "gap_pts": -23.57846853677028,
+   "p": 1.1778193529407958e-47,
+   "se_pts": 1.5537257298134937
+  },
+  "hellaswag": {
+   "gap_pts": -10.515833499302929,
+   "p": 2.8374590462184395e-166,
+   "se_pts": 0.3847905932074441
+  },
+  "mmlu": {
+   "gap_pts": -12.51042625062604,
+   "p": 1.3271217613942245e-117,
+   "se_pts": 0.542646828702078
+  },
+  "truthfulqa": {
+   "gap_pts": 2.3856618313659705,
+   "p": 0.08451801987576586,
+   "se_pts": 1.3812657713242624
+  },
+  "winogrande": {
+   "gap_pts": -10.497237569060768,
+   "p": 1.9007368197436197e-13,
+   "se_pts": 1.4058887678064
+  }
+ },
+ "official_vs_reference_average": {
+  "google/gemma-7b - meta-llama/Meta-Llama-3-8B": {
+   "average": {
+    "gap_pts": 1.9320930153131188,
+    "p": 1.6480182705896465e-06
+   }
+  },
+  "google/gemma-7b - meta-llama/Meta-Llama-3-8B-Instruct": {
+   "average": {
+    "gap_pts": -2.583163515694309,
+    "p": 1.5168672684977056e-09
+   }
+  },
+  "google/gemma-7b - mistralai/Mistral-7B-Instruct-v0.2": {
+   "average": {
+    "gap_pts": -1.4265463190947458,
+    "p": 0.0018184278041529632
+   }
+  },
+  "google/gemma-7b-it - meta-llama/Meta-Llama-3-8B": {
+   "average": {
+    "gap_pts": -8.794230692961879,
+    "p": 2.388789458377646e-74
+   }
+  },
+  "google/gemma-7b-it - meta-llama/Meta-Llama-3-8B-Instruct": {
+   "average": {
+    "gap_pts": -13.309487223969308,
+    "p": 9.836670586493835e-162
+   }
+  },
+  "google/gemma-7b-it - mistralai/Mistral-7B-Instruct-v0.2": {
+   "average": {
+    "gap_pts": -12.152870027369744,
+    "p": 2.515053910201944e-123
+   }
+  }
+ },
+ "scores_average_pts": {
+  "Tensoic/Gemma-2B-Samvaad": 42.547,
+  "VAGOsolutions/SauerkrautLM-Gemma-7b": 67.828,
+  "csujeong/Gemma-7B-Finetuning-JCS-Ko-Ins": 65.182,
+  "google/gemma-7b": 64.286,
+  "google/gemma-7b-it": 53.56,
+  "juhwanlee/gemma-7B-alpaca-case-0-3": 29.342,
+  "juhwanlee/gemma-7B-alpaca-case-2-3": 29.55,
+  "meta-llama/Meta-Llama-3-8B": 62.354,
+  "meta-llama/Meta-Llama-3-8B-Instruct": 66.87,
+  "mistralai/Mistral-7B-Instruct-v0.2": 65.713,
+  "openchat/openchat-3.5-0106-gemma": 69.421,
+  "yys/gemma-7B-it-firefly": 52.447
+ }
+}
