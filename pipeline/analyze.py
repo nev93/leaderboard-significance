@@ -148,7 +148,7 @@ def p2_resolution(benches, R, out):
             shares.append(sig[m].mean() if m.sum() >= 20 else np.nan)
         shares = np.array(shares)
 
-        def first_stable(th):
+        def first_stable(th, shares=shares):
             for i in range(len(fine)):
                 tail = shares[i:]
                 tail = tail[~np.isnan(tail)]
@@ -304,8 +304,7 @@ def p6_p7_calibration(benches, R, out):
         mm = benches["mmlu"]
         X = mm.X[R]
         mask = half_of_clusters(mm.clusters, rng)
-        h1, h2 = _halves(strat_fn, X, mask, mm.clusters), None
-        d1, s1, d2, s2 = h1
+        d1, s1, d2, s2 = _halves(strat_fn, X, mask, mm.clusters)
         records.append(_rec(sidx, "b_mmlu_subject", "mmlu", "stratified", replication_z(d1, s1, d2, s2), bins["mmlu"]))
         c1, cs1, c2, cs2 = _halves(cluster_sample_pairwise, X, mask, mm.clusters)
         records.append(_rec(sidx, "b_mmlu_subject", "mmlu", "cluster", replication_z(c1, cs1, c2, cs2), bins["mmlu"]))
@@ -314,7 +313,12 @@ def p6_p7_calibration(benches, R, out):
         # P7: sign replication
         for name, (a1, b1, a2, b2), pfun1, pfun2 in (
             ("stratified", (d1, s1, d2, s2), lambda d, s: z_pvalues(d, s), lambda d, s: z_pvalues(d, s)),
-            ("cluster", (c1, cs1, c2, cs2), lambda d, s: t_pvalues(d, s, G1 - 1), lambda d, s: t_pvalues(d, s, G2 - 1)),
+            (
+                "cluster",
+                (c1, cs1, c2, cs2),
+                lambda d, s, g=G1: t_pvalues(d, s, g - 1),
+                lambda d, s, g=G2: t_pvalues(d, s, g - 1),
+            ),
         ):
             sig1 = pfun1(a1, b1) < ALPHA
             sig2 = pfun2(a2, b2) < ALPHA

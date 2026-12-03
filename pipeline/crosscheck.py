@@ -166,7 +166,7 @@ def main() -> int:
     # 5. P3 MDE closed form vs bisection
     res = json.loads((RESULTS / "results.json").read_text())
     worst = 0.0
-    for target, e in res["P3_mde"].items():
+    for e in res["P3_mde"].values():
         if "sigma_d" in e:
             worst = max(worst, abs(100 * ref.mde_by_search(e["sigma_d"], e["n_items"]) - e["mde_pts_formula"]))
     checks["P3_mde_max_abs_dev_pts"] = worst
