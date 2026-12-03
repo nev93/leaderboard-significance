@@ -13,3 +13,7 @@ PREREG P2 asks for "the smallest gap at which ≥ 50% and ≥ 80% of pairs are s
 ## 3. Tolerance for the independent-bootstrap cross-check (3 Dec 2026, before the full analysis)
 
 PREREG §5 asks for a second implementation of the rank sets. Two checks are run: (i) the same bootstrap draws through a loop-based reference must give identical rank sets and critical values; (ii) an independently drawn bootstrap (index resampling, separate random stream) must give a critical value within 7.5% and identical rank sets for at least 80% of models. Tolerance (ii) allows for Monte Carlo error at B = 2,000 and was set after a debugging run on 14 models, before the full analysis.
+
+## 4. Positioning addendum (3 Dec 2026, before the full analysis)
+
+[PREREG-ADDENDUM-1.md](PREREG-ADDENDUM-1.md) cites Wang (2025) (arXiv:2512.21326), CollabEval (arXiv:2607.05046) and other prior work and states what this audit adds. It changes no analysis. It is stamped with OpenTimestamps separately; PREREG.md is untouched.

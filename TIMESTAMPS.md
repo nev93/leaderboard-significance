@@ -8,3 +8,8 @@ What each OpenTimestamps proof shows. Verify with `pip install opentimestamps-cl
 - Submitted to three public OpenTimestamps calendars on **3 Dec 2026 at 18:05 UTC**. The proof is pending until a Bitcoin block confirms it and will be upgraded in a later commit.
 - What it will prove: that this exact plan existed no later than the anchoring block.
 - What it does not prove: that no data were looked at before. `PREREG.md` §0 lists what had been looked at; the git history shows the plan was committed before any data-pull or analysis code.
+
+## Addendum 1 (`PREREG-ADDENDUM-1.md`)
+
+- SHA-256 `66ede7245d3c6245ed52f7ca5b1f818f203027ce51936d8aa5ece5e4fe10c8f5` (also in `PREREG-ADDENDUM-1.md.sha256`). Submitted to public OpenTimestamps calendars on 3 Dec 2026 (UTC evening). Pending until Bitcoin confirms it; upgraded in a later commit.
+- Written after most of the data had been downloaded and before any full-snapshot analysis; see the addendum's first paragraph.
