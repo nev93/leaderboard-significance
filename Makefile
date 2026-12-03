@@ -4,7 +4,7 @@ PY ?= python
 
 all: verify analysis crosscheck figures
 
-data:            ## re-fetch per-item scores from Hugging Face (about 1 hour, rate-limited)
+data:            ## re-fetch per-item scores from Hugging Face (about 1 hour)
 	$(PY) pipeline/fetch_oll_v1.py
 
 snapshot:        ## parity gate + item alignment -> data/snapshot/

@@ -4,7 +4,7 @@ Every change to what [PREREG.md](PREREG.md) specifies is listed here with its da
 
 ## 1. How "the latest run" is found (3 Dec 2026, before the full pull)
 
-PREREG §1 says the latest run per model and task is used, i.e. what the leaderboard displayed. The fetcher takes it from the `latest` split declared in each details dataset's card (README YAML), at a pinned commit (`X-Repo-Commit`). A first version listed files through the Hub API and took the newest timestamp; the shared API quota made that impractical, and the card's `latest` split is the more faithful definition. The 55 models fetched by the first version were deleted and re-fetched, so every model uses the same rule.
+PREREG §1 says the latest run per model and task is used, i.e. what the leaderboard displayed. The fetcher takes it from the `latest` split declared in each details dataset's card (README YAML), at a pinned commit (`X-Repo-Commit`). A first version listed files through the Hub API and took the newest timestamp; listing files through the Hub API was impractical at this volume, and the card's `latest` split is the more faithful definition. The 55 models fetched by the first version were deleted and re-fetched, so every model uses the same rule.
 
 ## 2. Operational definition of the P2 thresholds (3 Dec 2026, before the full analysis)
 

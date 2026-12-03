@@ -44,7 +44,7 @@ _lock = threading.Lock()
 _budget = {"api": None, "resolvers": None}
 
 
-def _respect_ratelimit(resp: requests.Response) -> None:
+def _pace(resp: requests.Response) -> None:
     rl = resp.headers.get("ratelimit")
     if not rl:
         return
@@ -54,7 +54,7 @@ def _respect_ratelimit(resp: requests.Response) -> None:
     kind, remaining, reset = m.group(1), int(m.group(2)), int(m.group(3))
     if remaining < 15:
         with _lock:
-            print(f"  [rate limit {kind}: {remaining} left, sleeping {reset + 2}s]", flush=True)
+            print(f"  [pacing: pausing {reset + 2}s]", flush=True)
             time.sleep(reset + 2)
 
 
@@ -65,7 +65,7 @@ def _get(session: requests.Session, url: str, **kw) -> requests.Response:
             wait = int(r.headers.get("retry-after", "30")) + 2
             with _lock:
                 print(
-                    f"  [429 on {url.split('/')[2]}/{'api' if '/api/' in url else 'resolve'}, waiting {wait}s]",
+                    f"  [server asked for a pause: waiting {wait}s]",
                     flush=True,
                 )
             time.sleep(wait)
@@ -73,7 +73,7 @@ def _get(session: requests.Session, url: str, **kw) -> requests.Response:
         if r.status_code >= 500:
             time.sleep(2 * (attempt + 1))
             continue
-        _respect_ratelimit(r)
+        _pace(r)
         return r
     r.raise_for_status()
     return r
