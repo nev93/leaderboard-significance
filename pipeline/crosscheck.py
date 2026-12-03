@@ -1,4 +1,4 @@
-"""S9: re-derive the pipeline's key numbers with the independent reference code and compare.
+"""S9: re-derive the pipeline's key numbers with the second-implementation reference code and compare.
 
 Exit status is non-zero if any check fails. Writes results/crosscheck.json.
 """
@@ -16,7 +16,7 @@ import pandas as pd
 from scipy import stats
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from analyze import ALPHA, N_BOOT, SEED, TARGETS  # noqa: E402
+from analyze import ALPHA, CONTAMINATED, N_BOOT, SEED, TARGETS  # noqa: E402
 from common import BENCH_ORDER, RESULTS  # noqa: E402
 from load import average_design, load_snapshot  # noqa: E402
 
@@ -29,10 +29,15 @@ N01 = NormalDist()
 
 def ref_pair(benches, j, k, target):
     """(gap, se, p) for models j, k on target, using only reference functions (proportion units)."""
-    if target == "average":
+    if target in ("average", "average_cmmlu"):
         gaps, ses2 = [], []
         for b in BENCH_ORDER:
-            g, s, _ = ref_pair(benches, j, k, b)
+            if target == "average_cmmlu" and b == "mmlu":
+                bench = benches[b]
+                d = [x - y for x, y in zip(bench.X[j].tolist(), bench.X[k].tolist(), strict=True)]
+                g, s = ref.cluster_macro(d, bench.clusters.tolist())
+            else:
+                g, s, _ = ref_pair(benches, j, k, b)
             gaps.append(g)
             ses2.append(s * s)
         gap = sum(gaps) / 6
@@ -79,7 +84,7 @@ def main() -> int:
 
     # 2. P4 rank sets: same bootstrap draws, reference loops
     p4 = pd.read_csv(RESULTS / "p4_rank_sets.csv")
-    T_all = np.flatnonzero(models.in_top.to_numpy())
+    T_all = np.flatnonzero(models.in_top.to_numpy() & (models.fullname != CONTAMINATED).to_numpy())
     T = T_all[np.argsort(-models.recomputed_average.to_numpy()[T_all], kind="mergesort")]
     rs_mismatch = 0
     crit_dev = 0.0

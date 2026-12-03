@@ -113,6 +113,16 @@ def load_contents(session: requests.Session) -> pd.DataFrame:
     return pd.read_parquet(path)
 
 
+def frame_ranks(contents: pd.DataFrame) -> pd.DataFrame:
+    """The sampling frame ordered by published Average (ties by eval_name), with 1-based ``frame_rank``."""
+    df = contents.copy()
+    df = df[df[[v[3] for v in BENCHMARKS.values()]].notna().all(axis=1)]
+    df = df[~df["fullname"].duplicated(keep=False)]
+    df = df.sort_values(["Average ⬆️", "eval_name"], ascending=[False, True]).reset_index(drop=True)
+    df["frame_rank"] = np.arange(1, len(df) + 1)
+    return df
+
+
 def draw_sample(contents: pd.DataFrame) -> pd.DataFrame:
     """The pre-registered sample (PREREG.md section 1)."""
     df = contents.copy()

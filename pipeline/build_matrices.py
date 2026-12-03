@@ -17,6 +17,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import BENCH_ORDER, BENCHMARKS, CONTENTS_REV, PARITY_TOL, RAW, SNAP  # noqa: E402
+from fetch_oll_v1 import frame_ranks  # noqa: E402
 
 
 def sha256_bytes(b: bytes) -> str:
@@ -49,6 +50,7 @@ def activity_label(example_head: str) -> str | None:
 
 def main() -> int:
     sample = pd.read_csv(RAW / "sample.csv")
+    fr = frame_ranks(pd.read_parquet(RAW / "contents.parquet")).set_index("eval_name")
     rows, frames = [], {}
     for _, r in sample.iterrows():
         name = r["eval_name"]
@@ -60,6 +62,8 @@ def main() -> int:
             "in_top": bool(r["in_top"]),
             "decile": int(r["decile"]),
             "published_average": float(r["Average ⬆️"]),
+            "frame_rank": int(fr.at[name, "frame_rank"]),
+            "available_on_hub": bool(r["Available on the hub"]),
         }
         for b in BENCH_ORDER:
             rec[f"published_{b}"] = float(r[BENCHMARKS[b][3]])
@@ -85,10 +89,12 @@ def main() -> int:
             rec[f"recomputed_{b}"] = rc[b]
         rec["recomputed_average"] = float(np.mean([rc[b] for b in BENCH_ORDER]))
         rec["status"] = f"parity_{bad[0]}" if bad else "ok"
+        rec["parity_failures"] = ";".join(bad)
         rows.append(rec)
         if not bad:
             frames[name] = df
     models = pd.DataFrame(rows)
+    models["itemset_failures"] = ""
 
     # modal item set per benchmark, among parity-passing models
     keysets = {}
@@ -107,6 +113,8 @@ def main() -> int:
                 i = models.index[models.eval_name == name][0]
                 if models.at[i, "status"] == "ok":
                     models.at[i, "status"] = f"itemset_{b}"
+                if models.at[i, "status"].startswith("itemset_"):
+                    models.at[i, "itemset_failures"] = ";".join([x for x in (models.at[i, "itemset_failures"], b) if x])
     ok = models[models.status == "ok"].sort_values("eval_name")
     names = ok.eval_name.tolist()
     SNAP.mkdir(parents=True, exist_ok=True)

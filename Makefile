@@ -1,6 +1,6 @@
 PY ?= python
 
-.PHONY: all data snapshot analysis crosscheck figures report test lint verify clean-results
+.PHONY: all data snapshot analysis crosscheck figures report test lint verify clean-results replicate rerun
 
 all: verify analysis crosscheck figures
 
@@ -19,7 +19,13 @@ verify-refetch:  ## also re-download 5% of models and compare content hashes
 analysis:        ## pre-registered analyses P1-P7 -> results/
 	$(PY) pipeline/analyze.py
 
-crosscheck:      ## independent re-derivation of key numbers -> results/crosscheck.json
+replicate:       ## compare with Kotawala / Kankaras / Vaatainen numbers (network for the five Kotawala models)
+	$(PY) pipeline/replicate_prior.py
+
+rerun:           ## run-to-run variation of archived runs (network)
+	$(PY) pipeline/rerun_noise.py
+
+crosscheck:      ## second-implementation re-derivation of key numbers -> results/crosscheck.json
 	$(PY) pipeline/crosscheck.py
 
 figures:

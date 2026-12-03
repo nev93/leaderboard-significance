@@ -7,6 +7,7 @@ from evalstats.design import (
     StratifiedDesign,
     cluster_sample_pairwise,
     cr1_pairwise,
+    cr3_pairwise,
     iid_pairwise,
     mcnemar_pairwise,
     upper,
@@ -81,3 +82,15 @@ def test_bootstrap_scores_centre_and_spread(data):
     D, SE = des.pairwise()
     bd = boot[:, 0] - boot[:, 1]
     assert bd.std(ddof=1) == pytest.approx(SE[0, 1], rel=0.1)
+
+
+def test_cr3_matches_bruteforce_jackknife():
+    rng = np.random.default_rng(3)
+    X = (rng.random((4, 60)) < 0.6).astype(float)
+    g = np.repeat(np.arange(6), [5, 10, 15, 8, 12, 10])
+    D, SE = cr3_pairwise(X, g)
+    j, k = 0, 2
+    dg = np.array([(X[j, g != c].mean() - X[k, g != c].mean()) for c in range(6)])
+    se = np.sqrt((6 - 1) / 6 * np.sum((dg - dg.mean()) ** 2))
+    assert np.isclose(SE[j, k], se)
+    assert np.isclose(D[j, k], X[j].mean() - X[k].mean())

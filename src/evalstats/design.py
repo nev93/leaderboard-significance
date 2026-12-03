@@ -115,6 +115,27 @@ def cr1_pairwise(X: np.ndarray, clusters) -> tuple[np.ndarray, np.ndarray]:
     return D, np.sqrt(V)
 
 
+def cr3_pairwise(X: np.ndarray, clusters) -> tuple[np.ndarray, np.ndarray]:
+    """Item-weighted mean with a leave-one-cluster-out (jackknife, CR3-type) SE, for all pairs: (D, SE).
+
+    SE^2 = (G-1)/G * sum_g (d_(-g) - mean_g d_(-g))^2, where d_(-g) is the pair's difference with cluster g removed.
+    """
+    clusters = np.asarray(clusters)
+    labels, inv = np.unique(clusters, return_inverse=True)
+    G = labels.size
+    n = X.shape[1]
+    tot = X.sum(axis=1)
+    n_g = np.bincount(inv, minlength=G)
+    S = np.stack([X[:, inv == g].sum(axis=1) for g in range(G)], axis=1)  # models x G
+    M = (tot[:, None] - S) / (n - n_g)[None, :]  # leave-one-cluster-out means, models x G
+    Mc = M - M.mean(axis=1, keepdims=True)
+    K = Mc @ Mc.T / G  # covariance over clusters (ddof 0)
+    dv = np.diag(K)
+    V = np.maximum((G - 1) * (dv[:, None] + dv[None, :] - 2 * K), 0.0)
+    xbar = tot / n
+    return xbar[:, None] - xbar[None, :], np.sqrt(V)
+
+
 def iid_pairwise(X: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     return StratifiedDesign.mean(X).pairwise()
 

@@ -40,6 +40,8 @@ def fig_resolution(res):
     labels = ["[0,0.5)", "[0.5,1)", "[1,2)", "[2,3)", "[3,5)", ">=5"]
     xs = np.arange(len(labels))
     for t, e in res["P2_resolution_random"].items():
+        if t not in COLORS:
+            continue
         ys = [e["bins"][lab]["share_sig"] for lab in labels]
         ax.plot(xs, ys, marker="o", ms=3, lw=2.2 if t == "average" else 1.2, color=COLORS[t], label=LABELS[t])
     ax.set_xticks(xs, ["<0.5", "0.5–1", "1–2", "2–3", "3–5", "≥5"])
@@ -93,7 +95,7 @@ def fig_calibration(res):
 
 def fig_mde(res):
     e = res["P3_mde"]
-    ts = [t for t in e if t != "average"]
+    ts = [t for t in e if t in COLORS and t != "average"]
     fig, ax = plt.subplots(figsize=(4.6, 2.6))
     ax.bar([LABELS[t] for t in ts], [e[t]["mde_pts"] for t in ts], color=[COLORS[t] for t in ts])
     ax.set_ylabel("MDE, 80% power (points)")

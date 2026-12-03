@@ -1,4 +1,4 @@
-"""Independent reference implementations, written separately from the vectorised code.
+"""Second implementations (separately coded, same session, same author), written apart from the vectorised code.
 
 They use plain Python loops, exact rational arithmetic where it is cheap, and textbook formulas, and
 share no helper code with the rest of the package (only the standard library, plus NumPy for the

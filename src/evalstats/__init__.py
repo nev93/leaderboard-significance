@@ -7,7 +7,7 @@ Main entry points:
 - :mod:`evalstats.power` gives minimum detectable effects and simulated power.
 - :mod:`evalstats.ranks` gives simultaneous rank confidence sets.
 - :mod:`evalstats.calibration` checks whether an error bar predicts held-out replication.
-- :mod:`evalstats.reference` holds independent, deliberately simple re-implementations used to
+- :mod:`evalstats.reference` holds second, deliberately simple implementations (separately coded) used to
   cross-check the vectorised code.
 """
 
