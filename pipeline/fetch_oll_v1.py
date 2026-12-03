@@ -210,24 +210,77 @@ def read_task(session: requests.Session, repo: str, rev: str, path: str, metric:
     return pd.DataFrame({"key": keys, "score": vals, "example_head": [(e or "")[:120] for e in ex]})
 
 
+def latest_from_readme(readme: str) -> dict[str, str]:
+    """Map task file stem ``details_harness|<task>|<shots>`` -> path pattern of its "latest" split.
+
+    The dataset card's YAML lists every config's data files; the "latest" split is the run the leaderboard
+    displayed. Reading the card goes through the resolver endpoint instead of the (stricter) Hub API.
+    """
+    import yaml
+
+    if not readme.startswith("---"):
+        return {}
+    meta = yaml.safe_load(readme.split("---", 2)[1]) or {}
+    out = {}
+    for cfg in meta.get("configs", []) or []:
+        for df in cfg.get("data_files", []) or []:
+            if df.get("split") == "latest":
+                paths = df.get("path") or []
+                paths = [paths] if isinstance(paths, str) else paths
+                for pth in paths:
+                    m = FILE_RE.search(pth)
+                    if m:
+                        out[f"{m.group('task')}|{m.group('shots')}"] = pth
+    return out
+
+
+def chosen_from_latest(latest: dict[str, str]) -> dict[str, list[tuple[str, str]]]:
+    out: dict[str, list[tuple[str, str]]] = {}
+    for bench, (pat, shots, _metric, _col) in BENCHMARKS.items():
+        rx = re.compile(rf"^{pat}$")
+        items = []
+        for key, pth in latest.items():
+            task, sh = key.rsplit("|", 1)
+            if int(sh) == shots and rx.match(task):
+                items.append((task, pth))
+        out[bench] = sorted(items)
+    return out
+
+
+def _candidates(pattern: str) -> list[str]:
+    """Concrete paths for a '**/details_...|_<ts>.parquet' pattern (the run folder is the timestamp)."""
+    fname = pattern.split("/")[-1]
+    if not pattern.startswith("**/"):
+        return [pattern]
+    ts = FILE_RE.search(fname).group("ts")
+    dirs = [ts]
+    if "T" in ts:
+        date, time_ = ts.split("T", 1)
+        dirs.append(date + "T" + time_.replace("-", ":", 2))
+    return [f"{d}/{fname}" for d in dirs] + [fname]
+
+
 def fetch_model(row: pd.Series, out_dir) -> dict:
     s = requests.Session()
     repo = row["details_repo"]
     meta_path = out_dir / f"{row['eval_name']}.json"
     data_path = out_dir / f"{row['eval_name']}.parquet"
-    if meta_path.exists() and data_path.exists():
-        return json.loads(meta_path.read_text())
+    if meta_path.exists():
+        old = json.loads(meta_path.read_text())
+        if old.get("status") == "ok" and data_path.exists():
+            return old
+        if old.get("status") == "no_details_repo":
+            return old
     meta = {"eval_name": row["eval_name"], "fullname": row["fullname"], "repo": repo, "status": "ok"}
-    r = _get(s, f"{HF}/api/datasets/{repo}")
+    r = _get(s, f"{HF}/datasets/{repo}/resolve/main/README.md")
     if r.status_code != 200:
         meta.update(status="no_details_repo", http=r.status_code)
         meta_path.write_text(json.dumps(meta, indent=1))
         return meta
-    info = r.json()
-    rev = info["sha"]
+    rev = r.headers.get("x-repo-commit")
     meta["revision"] = rev
-    files = [x["rfilename"] for x in info.get("siblings", [])]
-    chosen = pick_files(files)
+    meta["file_selection"] = "dataset card 'latest' split"
+    chosen = chosen_from_latest(latest_from_readme(r.text))
     meta["files"] = {}
     frames = []
     for bench, items in chosen.items():
@@ -236,17 +289,27 @@ def fetch_model(row: pd.Series, out_dir) -> dict:
             meta_path.write_text(json.dumps(meta, indent=1))
             return meta
         metric = BENCHMARKS[bench][2]
-        for task, path in items:
-            try:
-                df = read_task(s, repo, rev, path, metric)
-            except Exception as e:  # noqa: BLE001
-                meta.update(status=f"read_error_{bench}", error=repr(e)[:300], path=path)
+        for task, pattern in items:
+            df, err, used = None, None, None
+            for path in _candidates(pattern):
+                try:
+                    df = read_task(s, repo, rev, path, metric)
+                    used = path
+                    break
+                except requests.HTTPError as e:
+                    err = e
+                    continue
+                except Exception as e:  # noqa: BLE001
+                    err = e
+                    break
+            if df is None:
+                meta.update(status=f"read_error_{bench}", error=repr(err)[:300], path=pattern)
                 meta_path.write_text(json.dumps(meta, indent=1))
                 return meta
             df.insert(0, "task", task)
             df.insert(0, "bench", bench)
             frames.append(df)
-            meta["files"][task] = path
+            meta["files"][task] = used
     full = pd.concat(frames, ignore_index=True)
     full.to_parquet(data_path, index=False)
     meta["n_rows"] = int(len(full))

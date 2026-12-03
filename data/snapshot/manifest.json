@@ -1,0 +1,89 @@
+{
+ "arrays": {
+  "arc": {
+   "X_sha256": "251094a4c07a051b13bdd4940dba0996141863f2d79a6e3fadf155f3ccc29be0",
+   "dtype": "uint8",
+   "keys_sha256": "fd96d3bb1dc4eb413b65e10fdc19c7e30f0f97cf57c1644680bbf7c9aeb4e50d",
+   "shape": [
+    14,
+    1172
+   ]
+  },
+  "gsm8k": {
+   "X_sha256": "43c767a1a5cfacc9a7c59cf5e2ce820ef9d30cb3c3aeba00cc8c90cff3062786",
+   "dtype": "uint8",
+   "keys_sha256": "8ff34f0b7617f930c2830e8ebe147d8f6677e28afb1c8f5a2c1ddf08f08999b8",
+   "shape": [
+    14,
+    1319
+   ]
+  },
+  "hellaswag": {
+   "X_sha256": "4c6b6d12af332eb4b8f7bcdf19ea98ec00dc466c6cac64367198f8f7cd3b20de",
+   "dtype": "uint8",
+   "keys_sha256": "88ff3cc8a17572a8cf2702c99e30fe45e1435084efceddb81a48561646f6b1a2",
+   "shape": [
+    14,
+    10042
+   ]
+  },
+  "mmlu": {
+   "X_sha256": "ec0cfc26ffe41771e79183243c3211b4dca811a358cc3f1c5148b0bf672e3965",
+   "dtype": "uint8",
+   "keys_sha256": "84c463130c4c6820cd9aa8ceacc3ee218d2dece5f024baf652493a0026b9d317",
+   "shape": [
+    14,
+    14042
+   ]
+  },
+  "truthfulqa": {
+   "X_sha256": "78576d0dbc5305d068a3a4f25b4d10d19da691bc04245d52758cfc2a2efbaa98",
+   "dtype": "float64",
+   "keys_sha256": "7a1ae227e679398b03bf3cb8b79f7db9027cd690cf3317141b5a81dfb91ee18d",
+   "shape": [
+    14,
+    817
+   ]
+  },
+  "winogrande": {
+   "X_sha256": "180554668a033abee7e218d9509375e499da533c84abdb18f149503ddfb4e6f7",
+   "dtype": "uint8",
+   "keys_sha256": "4da941f346f6cd008dea0479940398cc807aa9adb12e7cb52406cff14130453b",
+   "shape": [
+    14,
+    1267
+   ]
+  }
+ },
+ "contents_revision": "791ca1c841030008c6c266562c2b88c9b7196550",
+ "files": {
+  "arc.npz": "cae052698c29162bc7a40bfa5ce4ba43a86f7fcb42b4f3c5e4a95f98b91a80f7",
+  "gsm8k.npz": "9f79d7a82a8a41064f274c8d723ec70c1484aff21d0bb5fef2a48efbf0f72301",
+  "hellaswag.npz": "8a81bca41ec1bbed6c69af28bd49e0ac8528ca44e33aa11234741ba8f7b64204",
+  "mmlu.npz": "e8af39c2f321ee57054211043e987756ab1a1df9295183b0a0780c4a09f7ef18",
+  "models.csv": "0cc1fd9a48ded34f59b699b2e9585043ad585d71db2003c751a18da9e5efc95a",
+  "truthfulqa.npz": "6fc94c9c1012bd47abacb87e4f308409e8b98c38372ee6e10e3a94792703fae9",
+  "winogrande.npz": "7e72f457769f1d84d3947be9108ced2b52cbf4c5dc66c393dd6ef9256738f7e9"
+ },
+ "hellaswag_activity_label_coverage": 1.0,
+ "n_models": 14,
+ "source": "huggingface.co/datasets/open-llm-leaderboard-old (details_* datasets, pinned per model)",
+ "status_counts": {
+  "missing_arc": 1,
+  "no_details_repo": 6,
+  "not_fetched": 473,
+  "ok": 14,
+  "parity_arc": 1
+ },
+ "status_counts_random": {
+  "missing_arc": 1,
+  "no_details_repo": 3,
+  "not_fetched": 421,
+  "ok": 14,
+  "parity_arc": 1
+ },
+ "status_counts_top": {
+  "no_details_repo": 3,
+  "not_fetched": 57
+ }
+}

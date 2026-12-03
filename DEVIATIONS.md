@@ -2,4 +2,14 @@
 
 Every change to what [PREREG.md](PREREG.md) specifies is listed here with its date and reason. PREREG.md itself is not edited after it was stamped.
 
-None yet.
+## 1. How "the latest run" is found (3 Dec 2026, before the full pull)
+
+PREREG §1 says the latest run per model and task is used, i.e. what the leaderboard displayed. The fetcher takes it from the `latest` split declared in each details dataset's card (README YAML), at a pinned commit (`X-Repo-Commit`). A first version listed files through the Hub API and took the newest timestamp; the shared API quota made that impractical, and the card's `latest` split is the more faithful definition. The 55 models fetched by the first version were deleted and re-fetched, so every model uses the same rule.
+
+## 2. Operational definition of the P2 thresholds (3 Dec 2026, before the full analysis)
+
+PREREG P2 asks for "the smallest gap at which ≥ 50% and ≥ 80% of pairs are significant". Operationalised as: split gaps into 0.25-point bins; report the lower edge of the first bin from which every later bin (with ≥ 20 pairs) has at least that share of significant pairs.
+
+## 3. Tolerance for the independent-bootstrap cross-check (3 Dec 2026, before the full analysis)
+
+PREREG §5 asks for a second implementation of the rank sets. Two checks are run: (i) the same bootstrap draws through a loop-based reference must give identical rank sets and critical values; (ii) an independently drawn bootstrap (index resampling, separate random stream) must give a critical value within 7.5% and identical rank sets for at least 80% of models. Tolerance (ii) allows for Monte Carlo error at B = 2,000 and was set after a debugging run on 14 models, before the full analysis.
