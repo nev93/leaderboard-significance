@@ -53,7 +53,7 @@ Stamped files keep their original wording, which the report corrects: `PREREG.md
 Added after external reviews of the results, and labelled post-hoc everywhere. None was in `PREREG.md`; no pre-registered number changes.
 (a) `independent/heldout.py`: decision-level replication on held-out MMLU subjects (pre-registered P7 reports the same quantity binned by the full-sample gap; this version bins by the half-1 gap, which is the gap a reader sees when making the claim). The script also evaluates small-cluster intervals for a pooled mean (iid, CR1 with z and t, leave-one-cluster-out jackknife, CR2 with Bell–McCaffrey df) on HellaSwag activity splits and on MMLU subject splits using all 57, 20 or 10 random subjects. Its own seed (20261203) and split routine mean its HellaSwag numbers differ from P6(c).
 (b) `independent/core_check.py`: a separately written implementation of the core statistics (exact McNemar, stratified and cluster SEs, adjacent census, max-|t| rank sets, P5), written by a separate AI agent session from `PREREG.md` without reading `src/evalstats/`.
-(c) `independent/gemma_run_noise.py`: the Gemma slice with a run-to-run allowance taken from the two leaderboard rows of `google/gemma-7b`.
+(c) Withdrawn in entry 13: `independent/gemma_run_noise.py` added a run-to-run allowance taken from the two leaderboard rows of `google/gemma-7b`; those rows are different precisions and revisions, not two runs. The script and its output were removed.
 (d) `pyyaml` declared in `pyproject.toml` and `requirements.lock` (a clean install failed one test without it).
 
 ## 13. Crossed problems × languages (MGSM) addendum; second round of post-hoc checks (3 Dec 2026, about 23:20, post-hoc)

@@ -1,0 +1,386 @@
+{
+  "design": {
+    "problems": 250,
+    "languages": 11,
+    "reps": 2000,
+    "seed": 20261205,
+    "beta": 0.5,
+    "delta": 0.2,
+    "sd_problem": 1.5,
+    "sd_language": 0.5
+  },
+  "A_exact": {
+    "min_exact_mcnemar_p_for_gap_of_k_problems": {
+      "1": 1.0,
+      "2": 0.5,
+      "3": 0.25,
+      "4": 0.125,
+      "5": 0.0625,
+      "6": 0.03125,
+      "7": 0.015625,
+      "8": 0.0078125,
+      "9": 0.00390625,
+      "10": 0.001953125
+    },
+    "mde_pts_one_language_pair_250_problems_by_discordance": {
+      "5%": 3.96,
+      "10%": 5.6,
+      "20%": 7.92,
+      "30%": 9.7
+    }
+  },
+  "B_monte_carlo": [
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.0,
+      "true_gap_new_languages": 0.03246839633123774,
+      "coverage_95": {
+        "these_languages": {
+          "iid_z": {
+            "coverage": 0.901,
+            "mc_se": 0.0066799559059512285
+          },
+          "problem_cluster_z": {
+            "coverage": 0.953,
+            "mc_se": 0.004733571944280116
+          },
+          "language_cluster_t10": {
+            "coverage": 0.8995,
+            "mc_se": 0.006724766631127177
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9605,
+            "mc_se": 0.004356531267228686
+          }
+        },
+        "new_languages": {
+          "iid_z": {
+            "coverage": 0.898,
+            "mc_se": 0.006769114451331696
+          },
+          "problem_cluster_z": {
+            "coverage": 0.951,
+            "mc_se": 0.004828162753862891
+          },
+          "language_cluster_t10": {
+            "coverage": 0.9015,
+            "mc_se": 0.006664914518789524
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9615,
+            "mc_se": 0.0043032701596615475
+          }
+        }
+      }
+    },
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.1,
+      "true_gap_new_languages": 0.03259103755117776,
+      "coverage_95": {
+        "these_languages": {
+          "iid_z": {
+            "coverage": 0.892,
+            "mc_se": 0.006942052725817055
+          },
+          "problem_cluster_z": {
+            "coverage": 0.94,
+            "mc_se": 0.005311695308799891
+          },
+          "language_cluster_t10": {
+            "coverage": 0.939,
+            "mc_se": 0.005352926948264541
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.977,
+            "mc_se": 0.0033527780362380298
+          }
+        },
+        "new_languages": {
+          "iid_z": {
+            "coverage": 0.846,
+            "mc_se": 0.008073077931845252
+          },
+          "problem_cluster_z": {
+            "coverage": 0.9135,
+            "mc_se": 0.0062871805540846235
+          },
+          "language_cluster_t10": {
+            "coverage": 0.916,
+            "mc_se": 0.0062041313350711235
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.955,
+            "mc_se": 0.004636620442149895
+          }
+        }
+      }
+    },
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.2,
+      "true_gap_new_languages": 0.0323392591337713,
+      "coverage_95": {
+        "these_languages": {
+          "iid_z": {
+            "coverage": 0.897,
+            "mc_se": 0.006798426972811603
+          },
+          "problem_cluster_z": {
+            "coverage": 0.9505,
+            "mc_se": 0.004851457855290596
+          },
+          "language_cluster_t10": {
+            "coverage": 0.9875,
+            "mc_se": 0.0024849471787626834
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9945,
+            "mc_se": 0.0016541593398342195
+          }
+        },
+        "new_languages": {
+          "iid_z": {
+            "coverage": 0.7365,
+            "mc_se": 0.00985304096246961
+          },
+          "problem_cluster_z": {
+            "coverage": 0.827,
+            "mc_se": 0.008459981420950132
+          },
+          "language_cluster_t10": {
+            "coverage": 0.9375,
+            "mc_se": 0.0054140124459944395
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9635,
+            "mc_se": 0.004194361850826396
+          }
+        }
+      }
+    },
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.4,
+      "true_gap_new_languages": 0.03202074857550875,
+      "coverage_95": {
+        "these_languages": {
+          "iid_z": {
+            "coverage": 0.901,
+            "mc_se": 0.00667995590595123
+          },
+          "problem_cluster_z": {
+            "coverage": 0.95,
+            "mc_se": 0.004874615978769019
+          },
+          "language_cluster_t10": {
+            "coverage": 1.0,
+            "mc_se": 0.0
+          },
+          "two_way_cgm_t10": {
+            "coverage": 1.0,
+            "mc_se": 0.0
+          }
+        },
+        "new_languages": {
+          "iid_z": {
+            "coverage": 0.525,
+            "mc_se": 0.011169148353275137
+          },
+          "problem_cluster_z": {
+            "coverage": 0.601,
+            "mc_se": 0.010952601505572541
+          },
+          "language_cluster_t10": {
+            "coverage": 0.937,
+            "mc_se": 0.005434175662652641
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9475,
+            "mc_se": 0.004988418302285734
+          }
+        }
+      }
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.0,
+      "true_gap_new_languages": 0.030935920697287383,
+      "coverage_95": {
+        "these_languages": {
+          "iid_z": {
+            "coverage": 0.7935,
+            "mc_se": 0.009053720778219582
+          },
+          "problem_cluster_z": {
+            "coverage": 0.947,
+            "mc_se": 0.0050107937521927095
+          },
+          "language_cluster_t10": {
+            "coverage": 0.7835,
+            "mc_se": 0.0092117481050871
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.964,
+            "mc_se": 0.004166614973833085
+          }
+        },
+        "new_languages": {
+          "iid_z": {
+            "coverage": 0.798,
+            "mc_se": 0.008979884139540989
+          },
+          "problem_cluster_z": {
+            "coverage": 0.9475,
+            "mc_se": 0.004988418302285734
+          },
+          "language_cluster_t10": {
+            "coverage": 0.787,
+            "mc_se": 0.009157370185503978
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.965,
+            "mc_se": 0.004110468096699815
+          }
+        }
+      }
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.1,
+      "true_gap_new_languages": 0.03061129533828665,
+      "coverage_95": {
+        "these_languages": {
+          "iid_z": {
+            "coverage": 0.785,
+            "mc_se": 0.009188564352358247
+          },
+          "problem_cluster_z": {
+            "coverage": 0.949,
+            "mc_se": 0.004920529016569402
+          },
+          "language_cluster_t10": {
+            "coverage": 0.8455,
+            "mc_se": 0.00808378307318963
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9725,
+            "mc_se": 0.003657671975743734
+          }
+        },
+        "new_languages": {
+          "iid_z": {
+            "coverage": 0.768,
+            "mc_se": 0.009441004516636011
+          },
+          "problem_cluster_z": {
+            "coverage": 0.935,
+            "mc_se": 0.005513864466114064
+          },
+          "language_cluster_t10": {
+            "coverage": 0.8315,
+            "mc_se": 0.008371912532971773
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9635,
+            "mc_se": 0.004194361850826396
+          }
+        }
+      }
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.2,
+      "true_gap_new_languages": 0.03062235100987016,
+      "coverage_95": {
+        "these_languages": {
+          "iid_z": {
+            "coverage": 0.784,
+            "mc_se": 0.009204040263850941
+          },
+          "problem_cluster_z": {
+            "coverage": 0.947,
+            "mc_se": 0.0050107937521927095
+          },
+          "language_cluster_t10": {
+            "coverage": 0.9425,
+            "mc_se": 0.005206767732010671
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9885,
+            "mc_se": 0.0023846841214675766
+          }
+        },
+        "new_languages": {
+          "iid_z": {
+            "coverage": 0.6905,
+            "mc_se": 0.010339648406236175
+          },
+          "problem_cluster_z": {
+            "coverage": 0.888,
+            "mc_se": 0.007053571892184775
+          },
+          "language_cluster_t10": {
+            "coverage": 0.878,
+            "mc_se": 0.007320163413216818
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9635,
+            "mc_se": 0.004194361850826396
+          }
+        }
+      }
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.4,
+      "true_gap_new_languages": 0.03032040799041633,
+      "coverage_95": {
+        "these_languages": {
+          "iid_z": {
+            "coverage": 0.7895,
+            "mc_se": 0.009117918798805504
+          },
+          "problem_cluster_z": {
+            "coverage": 0.9415,
+            "mc_se": 0.0052490619472114084
+          },
+          "language_cluster_t10": {
+            "coverage": 0.9935,
+            "mc_se": 0.0017973564602277873
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.998,
+            "mc_se": 0.0009992493430694925
+          }
+        },
+        "new_languages": {
+          "iid_z": {
+            "coverage": 0.5225,
+            "mc_se": 0.011171807357801149
+          },
+          "problem_cluster_z": {
+            "coverage": 0.7255,
+            "mc_se": 0.00998121672661564
+          },
+          "language_cluster_t10": {
+            "coverage": 0.9215,
+            "mc_se": 0.006015560529513615
+          },
+          "two_way_cgm_t10": {
+            "coverage": 0.9595,
+            "mc_se": 0.00440903558586214
+          }
+        }
+      }
+    }
+  ],
+  "implied_sd_of_true_per_language_gap_pts": {
+    "sa=0.5,sb=0.1": 2.38,
+    "sa=0.5,sb=0.2": 4.45,
+    "sa=0.5,sb=0.4": 8.99,
+    "sa=1.0,sb=0.1": 2.21,
+    "sa=1.0,sb=0.2": 4.32,
+    "sa=1.0,sb=0.4": 8.72
+  }
+}

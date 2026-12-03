@@ -1,35 +1,46 @@
 # leaderboard-significance
 
-A pre-registered **replication** of paired-resolution audits of the archived Open LLM Leaderboard v1 (Kotawala 2026, Kankaraš 2026, Väätäinen 2026), with a held-out check of how well item-level standard errors describe variation across MMLU subjects. This is a technical report and a reproducible codebase; it claims no new method.
+A **replication**, pre-registered for its core analyses, of paired-resolution audits of the archived Open LLM Leaderboard v1 (Kotawala 2026, Kankaraš 2026, Väätäinen 2026), with post-hoc checks of how well item-level and cluster standard errors describe variation across halves of MMLU's subjects. This is a technical report and a reproducible codebase; it claims no new method.
 
-**Report:** [`report/report.pdf`](report/report.pdf) (technical report, 8 pages). The analysis plan is [PREREG.md](PREREG.md), submitted to OpenTimestamps, Bitcoin confirmation pending ([TIMESTAMPS.md](TIMESTAMPS.md) says what the stamps do and do not show); every deviation is in [DEVIATIONS.md](DEVIATIONS.md).
+**Report:** [`report/report.pdf`](report/report.pdf) (technical report, 10 pages). The analysis plan is [PREREG.md](PREREG.md), submitted to OpenTimestamps, Bitcoin confirmation pending ([TIMESTAMPS.md](TIMESTAMPS.md) says what the stamps do and do not show); every deviation is in [DEVIATIONS.md](DEVIATIONS.md).
 
-## Held-out decisions and small-cluster intervals (added 3 Dec 2026, post-hoc: DEVIATIONS.md entry 12)
+## Held-out decisions, small-cluster intervals and a crossed-design check (post-hoc: DEVIATIONS.md entries 12–13)
 
-`python independent/heldout.py` → `results/heldout_decisions_smallcluster.json`. Random sample (335 models, all 55,945 pairs), 100 random splits, code independent of `src/evalstats`.
+`python independent/heldout.py` → `results/heldout_decisions_smallcluster.json`. Random sample (335 models, all 55,945 pairs), 100 random splits. Every rate below is a mean over splits ± its Monte Carlo SE (sd over splits / √100); 2.5–97.5 percentiles per split are in the JSON. This script and its estimators (`independent/smallcluster.py`, unit-tested against brute-force matrix formulas in `tests/test_smallcluster_bruteforce.py`) have one implementation, written by an AI coding agent, like the rest of the code.
 
-**Does the winner hold on held-out subjects?** MMLU subjects split 28 / 29. Among pairs significant on half 1, the share whose half-2 gap has the same sign:
+**Does a significant verdict hold on the other half of MMLU's subjects?** MMLU's own 57 subjects split 28 / 29 (both halves are subjects the benchmark sampled; this is not a test on unseen subjects). This re-bins pre-registered P7 by the half-1 gap and adds two columns; it is not a new analysis. Among pairs significant on half 1:
 
-| Half-1 gap (points) | Item-level SE, subjects fixed: significant pairs per split / same sign / opposite sign and significant | Subject-cluster SE (t, G−1 df): same columns |
-|---|---|---|
-| all | 48,938 / **99.26%** / 0.060% | 47,578 / **99.55%** / 0.008% |
-| < 1 | 179 / 81.1% / 0.62% | 170 / 82.6% / 0.49% |
-| 1–2 | 2,871 / 92.6% / 0.53% | 1,880 / 94.3% / 0.10% |
-| 2–5 | 7,983 / 98.6% / 0.16% | 7,625 / 99.0% / 0.015% |
-| ≥ 5 | 37,904 / 99.995% / 0.0007% | 37,904 / 99.995% / 0.00005% |
-
-Item-level significance decides almost every pair correctly on new subjects. The difference is concentrated in gaps under 2 points: there the item-level test declares about 1,000 more winners per split, and its significant reversals are five times as frequent (0.53% vs 0.10% for 1–2 points). Over all pairs, 1.7% are significant under the item-level SE but not under the cluster SE (`results.json` → `P5_mmlu_clustering`).
-
-**An interval that holds with 4–16 effective clusters.** Pooled (item-weighted) mean of paired differences, clusters split in halves; exceedance of the half-to-half test at nominal 5% (mean over 100 splits; 2.5–97.5 percentile range in the JSON):
-
-| Split (clusters per half; effective clusters per half, median) | iid | CR1, z | CR1, t (G−1) | Leave-one-cluster-out jackknife, z | **CR2 + Bell–McCaffrey df** |
+| Half-1 gap (points) | Significant pairs per split, item-level / cluster | Same sign | **Same sign and significant on half 2** | Predicted same sign from the method's own SEs (normal theory) | Opposite sign and significant, pairs per split |
 |---|---|---|---|---|---|
-| HellaSwag activities (96; 6.9) | 31.0% | 12.4% | 12.1% | 6.0% | **6.1%** (gaps < 5 pts: 5.1%) |
-| MMLU subjects, all 57 (28.5; 15.7) | 45.2% | 7.0% | 6.3% | 5.5% | **5.0%** |
-| MMLU, 20 random subjects (10; 6.8) | 41.0% | 12.4% | 9.7% | 9.2% | **6.9%** |
-| MMLU, 10 random subjects (5; 4.2) | 34.7% | 13.9% | 7.6% | 9.9% | **4.9%** |
+| < 1 | 179 / 170 | 81.1 / 82.6% | 18.1 / 20.9% | 93.9 / 93.7% | 1.1 / 0.8 |
+| **1–2** | 2,871 / 1,880 | 92.6 / 94.3% | **58.9 / 53.9%** | 96.1 / 95.7% | **15.3 / 1.8** |
+| 2–5 | 7,983 / 7,625 | 98.6 / 99.0% | 90.6 / 86.9% | 99.7 / 99.1% | 12.8 / 1.1 |
+| ≥ 5 | 37,904 / 37,904 | 99.99 / 99.99% | 99.96 / 99.83% | 100 / 100% | 0.3 / 0.0 |
+| all | 48,938 / 47,578 | 99.26 / 99.55% | 95.71 / 95.65% | 99.69 / 99.65% | 29.5 / 3.8 |
 
-CR2 with Bell–McCaffrey degrees of freedom (Bell & McCaffrey 2002; Imbens & Kolesár 2016) stays within 4.9–6.9% across these designs, where CR1 with a normal critical value reaches 12–14%. Per-split spread is wide for every method (CR2: 0.7–27% at 10 subjects), because all pairs in a split share one partition. These HellaSwag splits are random halves of the 192 activities drawn by this script; the pre-registered P6(c) splits (CR1 15.7%, leave-one-out 9.0%, below) come from the pipeline's own split routine.
+Item-level / subject-cluster SE (t, G−1 df). Monte Carlo SEs: ≤ 0.8 points for every cell of the first three rows (JSON). Reading: the cluster SE predicts the replication rate about right (1–2 points: 95.7% predicted, 94.3% observed); the item-level SE over-promises it (96.1% vs 92.6%; 2–5 points: 99.7% vs 98.6%). The cluster test does not pick better winners at a given gap; it declares fewer of them and states its error rate correctly. Sign failures under the item-level test: 59% in the 1–2-point bin, 31% in 2–5, 10% under 1. The "all" row is dominated by the 68% of pairs with gaps of 5 points or more. On the 37-model top set (666 pairs): same sign 97.45% item-level vs 97.58% cluster; 1–2-point bin 90.6% vs 92.4% (64 and 48 verdicts per split).
+
+**Which interval holds with few clusters?** Pooled (item-weighted, "micro") mean of paired differences, clusters split in halves; exceedance of the half-to-half test at a nominal 5%:
+
+| Split (clusters per half; effective) | iid | CR1, z | CR1, t | Jackknife, t | CR3, t | **CR2 + Bell–McCaffrey df** | Wild cluster bootstrap-t, Rademacher / Webb | Macro mean, cluster t |
+|---|---|---|---|---|---|---|---|---|
+| HellaSwag activities (96; 6.9) | 31.0 ± 1.2 | 12.4 ± 0.9 | 12.1 ± 0.9 | 5.8 ± 0.5 | 5.6 ± 0.5 | **6.1 ± 0.6** | 5.4 / 5.6 ± 0.5 | — |
+| MMLU subjects, all 57 (28.5; 15.7) | 45.2 ± 1.1 | 7.0 ± 0.8 | 6.3 ± 0.7 | 4.9 ± 0.7 | 4.5 ± 0.6 | **5.0 ± 0.7** | 4.9 / 5.0 ± 0.6 | 4.5 ± 0.5 |
+| MMLU, 20 random subjects (10; 6.8) | 41.0 ± 1.6 | 12.4 ± 1.2 | 9.7 ± 1.1 | 7.0 ± 0.9 | 5.8 ± 0.8 | **6.9 ± 0.9** | 7.1 / 7.2 ± 0.9 | 5.1 ± 0.7 |
+| MMLU, 10 random subjects (5; 4.2) | 34.7 ± 1.5 | 13.9 ± 1.2 | 7.6 ± 0.9 | 5.4 ± 0.7 | 3.6 ± 0.6 | **4.9 ± 0.7** | 6.4 / 6.9 ± 0.7 | 4.7 ± 0.6 |
+
+All in %, ± Monte Carlo SE. Wild bootstrap: restricted (null imposed), CR1 t statistic, 399 draws, on a random 10,000 of the pairs per split (CR2 on the same subsample gives the same means to 0.1 point). Reading: CR1 over-rejects at every design (6.3–12.1% with t, 7.0–13.9% with z). CR2 + Bell–McCaffrey df, CR3 with t, the jackknife with t and the wild cluster bootstrap all land within about 2 points of nominal, and at 20 subjects all but CR3 sit near 7%; no single small-sample method dominates, which is what the econometrics literature reports (Bell & McCaffrey 2002; Cameron, Gelbach & Miller 2008; Imbens & Kolesár 2016; Pustejovsky & Tipton 2018). Every method's per-split rate is wide (CR2: 0.7–27% at 10 subjects) because all pairs in a split share one partition, and a reader has one partition. The micro mean is not the leaderboard's MMLU score (a macro mean over subjects); the macro column, the estimand of P6, holds at 4.5–5.1%. The HellaSwag splits are this script's own; the pre-registered P6(c) splits come from the pipeline.
+
+**Crossed problems × languages (MGSM's design; simulation, not real outputs).** Stated in [`PREREG-ADDENDUM-2-MGSM.md`](PREREG-ADDENDUM-2-MGSM.md) before the code was written; `python independent/mgsm_crossed.py` → `results/mgsm_crossed.json`. No ungated per-item MGSM outputs for several models were found, so this is a Monte Carlo on MGSM's 250 problems × 11 languages with two models, plus exact arithmetic. Coverage of 95% intervals for a gap claim about *languages in general* (2,000 replications, MC SE ≤ 1.1 points), model × problem SD 0.5 / 1.0 logits:
+
+| SD of the true per-language gap | iid | Problem-clustered (250) | Language-clustered (11, t) | **Two-way, t(10)** |
+|---|---|---|---|---|
+| none (model × language SD 0) | 89.8 / 79.8 | 95.1 / 94.8 | 90.1 / 78.7 | **96.2 / 96.5** |
+| about 2.4 / 2.2 points | 84.6 / 76.8 | 91.3 / 93.5 | 91.6 / 83.2 | **95.5 / 96.4** |
+| about 4.5 / 4.3 points | 73.7 / 69.0 | 82.7 / 88.8 | 93.8 / 87.8 | **96.4 / 96.4** |
+| about 9.0 / 8.7 points | 52.5 / 52.2 | 60.1 / 72.5 | 93.7 / 92.2 | **94.8 / 96.0** |
+
+For a claim about *these 11 languages*, problem clustering covers 94–95% in every setting, and two-way clustering is conservative (up to 99.8%). So the unit depends on the claim: a gap "on MGSM" is a problem-level quantity; a gap "across languages" needs both units, and the usual problem-clustered interval under-covers as soon as models differ by language. One pre-stated prediction failed: language clustering alone is not close to nominal (79–94%), because the languages share the same problems. Exact facts on the design: a paired gap of k problems out of 250 cannot reach p < 0.05 under any discordance for k ≤ 5 (smallest exact McNemar p: 0.25 at k = 3, 0.0625 at k = 5); the minimum detectable gap for one language pair is 4.0–9.7 points at 5–30% discordance (80% power). How large the model × language variance is in real MGSM outputs is the open question; the code runs unchanged on a long table of real outputs.
 
 ## Replication: our numbers against theirs
 
@@ -47,7 +58,7 @@ Two rows match (Kotawala's 11 of 40 exactly; Kankaraš's 93.5% within one point)
 ## Results on our sample (335 random-sample + 37 top-set models, six benchmarks)
 
 - **Far-apart pairs are resolved; close ones are not.** 95.9% of 55,945 pairs in the random sample differ significantly on the Average, but only 5.1% of pairs have a gap under one point. Half of pairs are resolved from a gap of about 0.75 points, 80% from 1.0 point (2–3 points on the 800–1,300-item benchmarks). Using the cluster standard error for MMLU: 95.9% (95.85%).
-- **Top of the table.** Among the 37 highest-Average models with public per-item data (board positions 5–60; positions 1–4 have no per-item data and the reason is unknown), 1 of 36 adjacent orderings is supported on the Average (median gap 0.03 points, median SE 0.38); 9 models cannot be excluded from first place; median rank set 26 of 37 positions. One contaminated demonstration model (position 7) is excluded; with it, 1 of 37 and 10 models. Restricting to the 20 models still available on the hub: 2 of 19, 2 could be first.
+- **Top of the table.** Among the 37 highest-Average models with public per-item data (board positions 5–60; positions 1–4 have no per-item data and the reason is unknown), 1 of 36 adjacent orderings is supported on the Average (the 37 models span 4.1 points; median adjacent gap 0.03 points, median SE 0.38); 9 models cannot be excluded from first place; median rank set 26 of 37 positions. One contaminated demonstration model (position 7) is excluded; with it, 1 of 37 and 10 models. Restricting to the 20 models still available on the hub: 2 of 19, 2 could be first.
 - **Minimum detectable gap (80% power) between adjacent top models:** 1.07 points on the Average; 0.47 HellaSwag; 0.55 MMLU; 2.0–3.0 on ARC, TruthfulQA, Winogrande, GSM8K. (Normal approximation; Monte Carlo power at this MDE is about 0.78.)
 - **Item-level error bars and held-out subjects.** The standard error that treats MMLU subjects as fixed is a median 1.50 times (IQR 1.24–2.46) smaller than the one that treats them as a sample. In a held-out-subject split it is exceeded 25.9% of the time at a nominal 5%: 8.5–12.4% for gaps under 5 points and 33.3% for gaps of 5 points or more (which are most pairs, and are significant either way). This follows largely from the definitions (a fixed-subjects SE claims nothing about unseen subjects); random item splits hold at about 5% by construction. For HellaSwag activities the CR1 standard error is exceeded 15.7% of the time; an exploratory leave-one-cluster-out SE gives 9.0% (the clusters are very unequal, effective number 11.1).
 - **Re-run variation:** among 23 random-sample models with two runs of a small benchmark, most re-runs reproduce every item; where they differ the score moves by a median 0.2–2 points.
@@ -57,7 +68,7 @@ Limitations are in the report (single pass per item, v1 archive only, missing to
 
 ## Gemma slice (exploratory)
 
-[`APPENDIX-GEMMA.md`](APPENDIX-GEMMA.md) re-uses the same tests on the two official Google checkpoints (`google/gemma-7b`, `-it`), seven Gemma fine-tunes from the snapshot and three reference models. 35 of 36 Gemma-family pairs are resolved on the Average (median gap 15.6 points, median SE 0.50); the one unresolved pair is two near-identical fine-tunes (gap 0.21). The nearest fine-tunes to Gemma-7B and Gemma-7B-it are 0.90 and 1.11 points away and are resolved (p = 0.0009, 0.0096). Not pre-registered and chosen after the main results were seen (DEVIATIONS.md, entry 11). These intervals cover item sampling only. `google/gemma-7b` has two leaderboard rows 0.54 points apart. Taking that difference as run-to-run noise (one observation), 33 of 36 family pairs stay resolved, but the two near-official gaps do not (0.90 points: SE 0.60, p = 0.14; 1.11 points: SE 0.69, p = 0.11; `independent/gemma_run_noise.py`). `python pipeline/gemma_slice.py`.
+[`APPENDIX-GEMMA.md`](APPENDIX-GEMMA.md) re-uses the same tests on the two official Google checkpoints (`google/gemma-7b`, `-it`), seven Gemma fine-tunes from the snapshot and three reference models. 35 of 36 Gemma-family pairs are resolved on the Average (median gap 15.6 points, median SE 0.50); the one unresolved pair is two near-identical fine-tunes (gap 0.21). The nearest fine-tunes to Gemma-7B and Gemma-7B-it are 0.90 and 1.11 points away and are resolved (p = 0.0009, 0.0096). Not pre-registered and chosen after the main results were seen (DEVIATIONS.md, entry 11). With a family spread of about 40 points, near-complete resolution is expected. These intervals cover item sampling only. The two leaderboard rows of `google/gemma-7b` are a bfloat16 row and a float16 row of different revisions, 0.53 points apart: one observation of precision sensitivity, of the same order as the two near-official gaps (not a run-to-run estimate; DEVIATIONS.md, entry 13). `python pipeline/gemma_slice.py`.
 
 ## Authorship
 
@@ -65,8 +76,8 @@ Michał Łacina specified the research question and the pre-registered analysis 
 
 ## What is new here, and what is not
 
-- **Not new.** Paired per-question tests, clustered standard errors and power (Miller 2024). Paired resolution on the archived Open LLM Leaderboard (Kotawala 2026: 11 of 40; Kankaraš 2026). Subject-level variation in MMLU rankings and rank confidence intervals (Neuhof & Benjamini 2026). Prediction vs data noise (Wang 2025). CR2 with Bell–McCaffrey degrees of freedom (Bell & McCaffrey 2002; Imbens & Kolesár 2016). The held-out-subject exceedance of the item-level SE (25.9%) follows from the definitions of the two standard errors.
-- **What this repository adds.** (1) Decision-level replication on held-out subjects across all 55,945 pairs of a 335-model sample: item-level verdicts keep their sign 99.26% of the time (cluster 99.55%), and the difference sits in gaps under 2 points. (2) A validation, on real held-out splits of LLM benchmarks, of which small-sample cluster interval holds at 4–16 effective clusters: CR2 with Bell–McCaffrey df at 4.9–6.9% vs CR1 at 12–14%. (3) The six-benchmark Average treated as a stratified estimand. (4) An open pipeline whose core numbers have been reproduced by a separately written implementation.
+- **Not new.** Paired per-question tests, clustered standard errors and power (Miller 2024). Paired resolution on the archived Open LLM Leaderboard (Kotawala 2026: 11 of 40; Kankaraš 2026). Subject-level variation in MMLU rankings and rank confidence intervals, and the point that an item-level test supports no inference to new subjects (Neuhof & Benjamini 2026). Prediction vs data noise (Wang 2025). Small-sample cluster corrections and the wild cluster bootstrap (Bell & McCaffrey 2002; Cameron, Gelbach & Miller 2008; Imbens & Kolesár 2016; Pustejovsky & Tipton 2018); multiway clustering (Cameron, Gelbach & Miller 2011). The held-out-subject exceedance of the item-level SE (25.9%) follows from the definitions of the two standard errors, and decision replication within a gap bin follows from gap/SE.
+- **What this repository adds.** Applied checks, not methods: (1) the decision table above (re-binned P7, post-hoc), showing by gap how far item-level SEs over-promise replication on the other half of the subjects and that cluster SEs predict it; (2) the same small-sample ordering as the econometrics literature on binary paired LLM-benchmark differences with very unequal clusters; (3) a crossed problems × languages simulation on MGSM's design, pre-stated, showing when the usual problem-clustered interval under-covers a cross-language claim; (4) the six-benchmark Average as a stratified estimand; (5) an open pipeline whose core numbers a separately written implementation reproduces (`independent/core_check.py`; it does not re-derive the held-out tables, which have one implementation plus unit tests).
 
 ## Relation to prior work
 
