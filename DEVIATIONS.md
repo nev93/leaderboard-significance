@@ -55,3 +55,7 @@ Added after external reviews of the results, and labelled post-hoc everywhere. N
 (b) `independent/core_check.py`: a separately written implementation of the core statistics (exact McNemar, stratified and cluster SEs, adjacent census, max-|t| rank sets, P5), written by a separate AI agent session from `PREREG.md` without reading `src/evalstats/`.
 (c) `independent/gemma_run_noise.py`: the Gemma slice with a run-to-run allowance taken from the two leaderboard rows of `google/gemma-7b`.
 (d) `pyyaml` declared in `pyproject.toml` and `requirements.lock` (a clean install failed one test without it).
+
+## 13. Crossed problems × languages (MGSM) addendum; second round of post-hoc checks (3 Dec 2026, about 23:20, post-hoc)
+
+`PREREG-ADDENDUM-2-MGSM.md` states a crossed-variance analysis on MGSM's design before any code for it was written. No real MGSM model outputs are analysed (availability is set out in the addendum). In the same round, after a second set of external reviews: the held-out script gains Monte Carlo SEs, CR3 with t, and a restricted wild cluster bootstrap-t (Rademacher and Webb weights) on the same splits, with unit tests against brute-force matrix formulas; the Gemma "run-to-run" allowance is withdrawn (entry 12(c) was wrong: the two `google/gemma-7b` rows are a bfloat16 row and a float16 row with different model revisions, not two runs).
