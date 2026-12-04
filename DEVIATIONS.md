@@ -59,3 +59,7 @@ Added after external reviews of the results, and labelled post-hoc everywhere. N
 ## 13. Crossed problems × languages (MGSM) addendum; second round of post-hoc checks (3 Dec 2026, about 23:20, post-hoc)
 
 `PREREG-ADDENDUM-2-MGSM.md` states a crossed-variance analysis on MGSM's design before any code for it was written. No real MGSM model outputs are analysed (availability is set out in the addendum). In the same round, after a second set of external reviews: the held-out script gains Monte Carlo SEs, CR3 with t, and a restricted wild cluster bootstrap-t (Rademacher and Webb weights) on the same splits, with unit tests against brute-force matrix formulas; the Gemma "run-to-run" allowance is withdrawn (entry 12(c) was wrong: the two `google/gemma-7b` rows are a bfloat16 row and a float16 row with different model revisions, not two runs).
+
+## 14. Real MGSM outputs: addendum 3 (4 Dec 2026, about 06:20, post-hoc)
+
+`PREREG-ADDENDUM-3-MGSM-REAL.md` states predictions and the analysis before any Meta data file was opened; it is stamped with OpenTimestamps (proof pending, as for earlier stamps; `TIMESTAMPS.md`). `independent/mgsm_real.py` runs the entry-13 crossed analysis on Meta's Llama-3.1 Instruct per-item MGSM details. Meta's data is not stored in the repository.

@@ -13,3 +13,7 @@ What each OpenTimestamps proof shows. Verify with `pip install opentimestamps-cl
 
 - SHA-256 `66ede7245d3c6245ed52f7ca5b1f818f203027ce51936d8aa5ece5e4fe10c8f5` (also in `PREREG-ADDENDUM-1.md.sha256`). Submitted to public OpenTimestamps calendars on 3 Dec 2026 (UTC evening). Pending until Bitcoin confirms it; upgraded in a later commit.
 - Written after most of the data had been downloaded and before any full-snapshot analysis; see the addendum's first paragraph.
+
+## Addendum 3 (`PREREG-ADDENDUM-3-MGSM-REAL.md`)
+
+- SHA-256 `32d5c71fe4dffc460c8f489cec2a1fdfafd7d7f491ac16faf81e9c24b5bc14d6` (also in the `.sha256` file). Submitted to public OpenTimestamps calendars on 4 Dec 2026 at about 06:20 Europe/Warsaw; pending until Bitcoin confirms. Written before any Meta data file was opened (the addendum says what had been seen).
