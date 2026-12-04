@@ -1,0 +1,3 @@
+Llama 3.1 is licensed under the Llama 3.1 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
+
+Built with Llama. `independent/mgsm_real.py` and `results/mgsm_real.json` use the per-item evaluation details published by Meta in meta-llama/Llama-3.1-{405B,70B,8B}-Instruct-evals. The details themselves are not part of this repository.

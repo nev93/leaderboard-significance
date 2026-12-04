@@ -64,7 +64,7 @@ def read_frames():
     out = {}
     for tag in REPOS:
         fs = sorted((DATA / tag).rglob("*mgsm*Details*")) or sorted((DATA / tag).rglob("Details_mgsm*"))
-        fs = [f for f in fs if f.is_file() and "metrics_details" not in f.name.lower()]
+        fs = [f for f in fs if f.is_file() and ".cache" not in f.parts and f.name.endswith(".gzip") and "metrics_details" not in f.name.lower()]
         if not fs:
             sys.exit(f"No MGSM details file under {DATA / tag}; run --download first.")
         out[tag] = pd.concat([pd.read_parquet(f) for f in fs], ignore_index=True)
@@ -87,42 +87,57 @@ def schema_report(frames):
                 print("  ", c, "values:", df[c].value_counts().to_dict())
 
 
+PUBLIC = DATA / "public_mgsm"
+PUBLIC_URL = "https://raw.githubusercontent.com/google-research/url-nlp/main/mgsm/mgsm_{lang}.tsv"
+
+
+def norm(s):
+    return " ".join(str(s).split())
+
+
+def public_questions(lang):
+    f = PUBLIC / f"mgsm_{lang}.tsv"
+    if not f.exists():
+        import urllib.request
+        PUBLIC.mkdir(parents=True, exist_ok=True)
+        urllib.request.urlretrieve(PUBLIC_URL.format(lang=lang), f)
+    return [norm(x.split("\t")[0]) for x in f.read_text(encoding="utf-8").split("\n") if x]
+
+
 def build_matrices(frames):
-    """Return {model: (P, L) 0/1 array}, languages list, log. Problems aligned by row order within language."""
+    """Return {model: (P, L) 0/1 array}, languages list, log.
+
+    DEVIATIONS entry 14b (written before any outcome was read): rows are shuffled differently in each model's file,
+    so row order cannot align problems. A problem is identified by the index of its (whitespace-normalised) question
+    text in the public MGSM file of that language (google-research/url-nlp). A language is kept only if all 250
+    questions of every model match distinct public questions; otherwise it is dropped and logged.
+    """
     log, per_model = [], {}
     for tag, df in frames.items():
         lc = pick(df.columns, LANG_CANDIDATES, "language")
-        cc = pick(df.columns, CORRECT_CANDIDATES, "correct") if any(c in df.columns for c in CORRECT_CANDIDATES) else None
-        ec = pick(df.columns, EXPECTED_CANDIDATES, "expected answer")
+        cc = pick(df.columns, CORRECT_CANDIDATES, "correct")
         per_model[tag] = {}
         for lang, g in df.groupby(lc, sort=True):
-            g = g.reset_index(drop=True)
-            if len(g) != P_EXPECTED:
-                log.append(f"{tag}/{lang}: {len(g)} rows, dropped")
+            pub = public_questions(lang)
+            idx = {q: i for i, q in enumerate(pub)}
+            pos = np.array([idx.get(norm(q), -1) for q in g["input_question"]])
+            if len(g) != P_EXPECTED or (pos < 0).any() or len(set(pos)) != P_EXPECTED or len(pub) != P_EXPECTED:
+                log.append(f"{tag}/{lang}: questions do not map one-to-one onto the public file, dropped")
                 continue
-            if cc is not None:
-                corr = g[cc].astype(float).to_numpy()
-            else:
-                pc = pick(df.columns, PARSED_CANDIDATES, "parsed answer")
-                corr = (g[pc].astype(str).str.strip() == g[ec].astype(str).str.strip()).astype(float).to_numpy()
-            per_model[tag][lang] = (corr, g[ec].astype(str).str.strip().to_numpy())
+            corr = np.empty(P_EXPECTED)
+            corr[pos] = g[cc].astype(float).to_numpy()
+            ans = np.empty(P_EXPECTED, dtype=object)
+            ans[pos] = [tuple(x) if hasattr(x, "__iter__") and not isinstance(x, str) else (str(x),)
+                        for x in g["input_correct_responses"]]
+            per_model[tag][lang] = (corr, ans)
     langs = sorted(set.intersection(*[set(v) for v in per_model.values()]))
-    keep = []
-    for lang in langs:
-        ref = per_model["405B"][lang][1]
-        ok = all((per_model[t][lang][1] == ref).all() for t in per_model)
-        if ok:
-            keep.append(lang)
-        else:
-            log.append(f"{lang}: expected answers differ across models, dropped")
-    # answers must also agree across languages (same problem at same index)
-    base = per_model["405B"][keep[0]][1] if keep else None
     final = []
-    for lang in keep:
-        if (per_model["405B"][lang][1] == base).all():
+    ref = per_model["405B"][langs[0]][1] if langs else None
+    for lang in langs:
+        if all((per_model[t][lang][1] == ref).all() for t in per_model):
             final.append(lang)
         else:
-            log.append(f"{lang}: expected answers differ from {keep[0]} at some index, dropped")
+            log.append(f"{lang}: accepted answers differ from {langs[0]} at some problem index (or across models), dropped")
     if len(final) < 2:
         sys.exit(f"Fewer than 2 usable languages after checks: {log}")
     mats = {t: np.stack([per_model[t][lang][0] for lang in final], 1) for t in per_model}
