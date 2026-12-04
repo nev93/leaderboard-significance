@@ -1,0 +1,567 @@
+{
+  "attribution": "Built with Llama. Per-item data (c) Meta, used under Meta's licence; not redistributed here.",
+  "addendum": "PREREG-ADDENDUM-3-MGSM-REAL.md",
+  "languages": [
+    "bn",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ru",
+    "sw",
+    "te",
+    "th",
+    "zh"
+  ],
+  "problems": 250,
+  "load_log": [],
+  "mean_accuracy_pct": {
+    "405B": 91.63636363636364,
+    "70B": 86.87272727272727,
+    "8B": 68.94545454545454
+  },
+  "accuracy_by_language_pct": {
+    "405B": {
+      "bn": 90.8,
+      "de": 92.4,
+      "en": 98.0,
+      "es": 94.39999999999999,
+      "fr": 89.60000000000001,
+      "ja": 90.0,
+      "ru": 94.8,
+      "sw": 90.4,
+      "te": 85.2,
+      "th": 91.2,
+      "zh": 91.2
+    },
+    "70B": {
+      "bn": 84.39999999999999,
+      "de": 89.2,
+      "en": 94.8,
+      "es": 90.0,
+      "fr": 87.6,
+      "ja": 83.2,
+      "ru": 90.0,
+      "sw": 84.39999999999999,
+      "te": 79.2,
+      "th": 84.8,
+      "zh": 88.0
+    },
+    "8B": {
+      "bn": 56.39999999999999,
+      "de": 77.2,
+      "en": 85.6,
+      "es": 75.6,
+      "fr": 75.6,
+      "ja": 56.39999999999999,
+      "ru": 77.2,
+      "sw": 56.00000000000001,
+      "te": 54.800000000000004,
+      "th": 70.0,
+      "zh": 73.6
+    }
+  },
+  "matrix_sha256": {
+    "405B": "6cca93e76ea889b9a5ee10bfea59a0d2212f739512a5d0331dcd135f7b0f37f1",
+    "70B": "a9ac36d139598fadcf77639e55a013d24b48b185a107426cf653a4bbc4a657ff",
+    "8B": "93c2e7dd7273fd04dd88114c6116cddeed1c098e7ec516861eda6d30a93e1f9a"
+  },
+  "pairs": {
+    "405B-70B": {
+      "gap_pts": 4.763636363636364,
+      "languages": 11,
+      "problems": 250,
+      "estimators": {
+        "iid_z": {
+          "se_pts": 0.5850521090083763,
+          "ci95_pts": [
+            3.6169553009007442,
+            5.910317426371983
+          ],
+          "excludes_zero": true
+        },
+        "problem_cluster_z": {
+          "se_pts": 0.7254046837862662,
+          "ci95_pts": [
+            3.3418693091986156,
+            6.185403418074112
+          ],
+          "excludes_zero": true
+        },
+        "language_cluster_t": {
+          "se_pts": 0.5015018765980894,
+          "ci95_pts": [
+            3.6462205480441345,
+            5.881052179228593
+          ],
+          "excludes_zero": true
+        },
+        "two_way_t": {
+          "se_pts": 0.6598712883853253,
+          "ci95_pts": [
+            3.2933515086747813,
+            6.233921218597946
+          ],
+          "excludes_zero": true
+        }
+      },
+      "se_ratio_two_way_over_problem": 0.9096595364412483,
+      "se_ratio_iid_over_problem": 0.8065182402113584,
+      "widest_interval": "two_way_t",
+      "per_language": [
+        {
+          "language": "bn",
+          "gap_pts": 6.4,
+          "se_pts": 2.157493711802163,
+          "problems_a_only": 23,
+          "problems_b_only": 7,
+          "exact_mcnemar_p": 0.005222879350185395,
+          "abs_gap_problems": 16
+        },
+        {
+          "language": "de",
+          "gap_pts": 3.2,
+          "se_pts": 1.688325136657113,
+          "problems_a_only": 13,
+          "problems_b_only": 5,
+          "exact_mcnemar_p": 0.09625244140625,
+          "abs_gap_problems": 8
+        },
+        {
+          "language": "en",
+          "gap_pts": 3.2,
+          "se_pts": 1.4858908055250115,
+          "problems_a_only": 11,
+          "problems_b_only": 3,
+          "exact_mcnemar_p": 0.057373046875,
+          "abs_gap_problems": 8
+        },
+        {
+          "language": "es",
+          "gap_pts": 4.3999999999999995,
+          "se_pts": 1.9018486039771445,
+          "problems_a_only": 17,
+          "problems_b_only": 6,
+          "exact_mcnemar_p": 0.03468966484069824,
+          "abs_gap_problems": 11
+        },
+        {
+          "language": "fr",
+          "gap_pts": 2.0,
+          "se_pts": 1.7424536086545466,
+          "problems_a_only": 12,
+          "problems_b_only": 7,
+          "exact_mcnemar_p": 0.359283447265625,
+          "abs_gap_problems": 5
+        },
+        {
+          "language": "ja",
+          "gap_pts": 6.800000000000001,
+          "se_pts": 1.9571309219832804,
+          "problems_a_only": 21,
+          "problems_b_only": 4,
+          "exact_mcnemar_p": 0.0009105205535888672,
+          "abs_gap_problems": 17
+        },
+        {
+          "language": "ru",
+          "gap_pts": 4.8,
+          "se_pts": 1.7664431168708936,
+          "problems_a_only": 16,
+          "problems_b_only": 4,
+          "exact_mcnemar_p": 0.01181793212890625,
+          "abs_gap_problems": 12
+        },
+        {
+          "language": "sw",
+          "gap_pts": 6.0,
+          "se_pts": 2.1989409645240223,
+          "problems_a_only": 23,
+          "problems_b_only": 8,
+          "exact_mcnemar_p": 0.010673840530216694,
+          "abs_gap_problems": 15
+        },
+        {
+          "language": "te",
+          "gap_pts": 6.0,
+          "se_pts": 2.3404938894571647,
+          "problems_a_only": 25,
+          "problems_b_only": 10,
+          "exact_mcnemar_p": 0.016673847800120715,
+          "abs_gap_problems": 15
+        },
+        {
+          "language": "th",
+          "gap_pts": 6.4,
+          "se_pts": 2.003049883388173,
+          "problems_a_only": 21,
+          "problems_b_only": 5,
+          "exact_mcnemar_p": 0.002493917942047119,
+          "abs_gap_problems": 16
+        },
+        {
+          "language": "zh",
+          "gap_pts": 3.2,
+          "se_pts": 1.9530225776357564,
+          "problems_a_only": 16,
+          "problems_b_only": 8,
+          "exact_mcnemar_p": 0.15158963203430176,
+          "abs_gap_problems": 8
+        }
+      ],
+      "n_languages_abs_gap_le_5_problems": 1,
+      "n_languages_significant_exact_mcnemar_5pct": 7,
+      "observed_sd_of_language_gaps_pts": 1.6632935563349767,
+      "noise_corrected_between_language_sd_pts": 0.0,
+      "leave_one_language_out_gap_range_pts": [
+        4.5600000000000005,
+        5.04
+      ],
+      "variance_shares_of_two_way": {
+        "problem": 5.262119552590529e-05,
+        "language": 2.515041322314053e-05,
+        "cell": 3.4228597025514914e-05,
+        "two_way_total": 4.354301172353091e-05
+      }
+    },
+    "405B-8B": {
+      "gap_pts": 22.69090909090909,
+      "languages": 11,
+      "problems": 250,
+      "estimators": {
+        "iid_z": {
+          "se_pts": 0.8517231701519374,
+          "ci95_pts": [
+            21.021562352613017,
+            24.36025582920517
+          ],
+          "excludes_zero": true
+        },
+        "problem_cluster_z": {
+          "se_pts": 1.4114160702792535,
+          "ci95_pts": [
+            19.924584425960703,
+            25.457233755857484
+          ],
+          "excludes_zero": true
+        },
+        "language_cluster_t": {
+          "se_pts": 2.62745831367173,
+          "ci95_pts": [
+            16.83656714024277,
+            28.545251041575415
+          ],
+          "excludes_zero": true
+        },
+        "two_way_t": {
+          "se_pts": 2.858356198053622,
+          "ci95_pts": [
+            16.322094593210046,
+            29.05972358860814
+          ],
+          "excludes_zero": true
+        }
+      },
+      "se_ratio_two_way_over_problem": 2.025169089571218,
+      "se_ratio_iid_over_problem": 0.6034529350253331,
+      "widest_interval": "two_way_t",
+      "per_language": [
+        {
+          "language": "bn",
+          "gap_pts": 34.4,
+          "se_pts": 3.115346132631876,
+          "problems_a_only": 88,
+          "problems_b_only": 2,
+          "exact_mcnemar_p": 6.617444900424222e-24,
+          "abs_gap_problems": 86
+        },
+        {
+          "language": "de",
+          "gap_pts": 15.2,
+          "se_pts": 2.541984804633564,
+          "problems_a_only": 42,
+          "problems_b_only": 4,
+          "exact_mcnemar_p": 5.100190492157708e-09,
+          "abs_gap_problems": 38
+        },
+        {
+          "language": "en",
+          "gap_pts": 12.4,
+          "se_pts": 2.0886382258673257,
+          "problems_a_only": 31,
+          "problems_b_only": 0,
+          "exact_mcnemar_p": 9.313225746154785e-10,
+          "abs_gap_problems": 31
+        },
+        {
+          "language": "es",
+          "gap_pts": 18.8,
+          "se_pts": 2.781580262192714,
+          "problems_a_only": 52,
+          "problems_b_only": 5,
+          "exact_mcnemar_p": 6.401865149108231e-11,
+          "abs_gap_problems": 47
+        },
+        {
+          "language": "fr",
+          "gap_pts": 14.000000000000002,
+          "se_pts": 2.538063645433872,
+          "problems_a_only": 40,
+          "problems_b_only": 5,
+          "exact_mcnemar_p": 7.878384167270269e-08,
+          "abs_gap_problems": 35
+        },
+        {
+          "language": "ja",
+          "gap_pts": 33.6,
+          "se_pts": 3.046520169071959,
+          "problems_a_only": 85,
+          "problems_b_only": 1,
+          "exact_mcnemar_p": 2.248897290378544e-24,
+          "abs_gap_problems": 84
+        },
+        {
+          "language": "ru",
+          "gap_pts": 17.599999999999998,
+          "se_pts": 2.4790204050541207,
+          "problems_a_only": 45,
+          "problems_b_only": 1,
+          "exact_mcnemar_p": 1.3358203432289883e-12,
+          "abs_gap_problems": 44
+        },
+        {
+          "language": "sw",
+          "gap_pts": 34.4,
+          "se_pts": 3.0633472518704337,
+          "problems_a_only": 87,
+          "problems_b_only": 1,
+          "exact_mcnemar_p": 5.751490196657771e-25,
+          "abs_gap_problems": 86
+        },
+        {
+          "language": "te",
+          "gap_pts": 30.4,
+          "se_pts": 3.278161890682966,
+          "problems_a_only": 83,
+          "problems_b_only": 7,
+          "exact_mcnemar_p": 1.3151874833452022e-17,
+          "abs_gap_problems": 76
+        },
+        {
+          "language": "th",
+          "gap_pts": 21.2,
+          "se_pts": 2.711392001600912,
+          "problems_a_only": 55,
+          "problems_b_only": 2,
+          "exact_mcnemar_p": 2.295386103412511e-14,
+          "abs_gap_problems": 53
+        },
+        {
+          "language": "zh",
+          "gap_pts": 17.599999999999998,
+          "se_pts": 2.7259278660529,
+          "problems_a_only": 49,
+          "problems_b_only": 5,
+          "exact_mcnemar_p": 3.8913883226854296e-10,
+          "abs_gap_problems": 44
+        }
+      ],
+      "n_languages_abs_gap_le_5_problems": 0,
+      "n_languages_significant_exact_mcnemar_5pct": 11,
+      "observed_sd_of_language_gaps_pts": 8.714293378749023,
+      "noise_corrected_between_language_sd_pts": 8.258769267057817,
+      "leave_one_language_out_gap_range_pts": [
+        21.52,
+        23.72
+      ],
+      "variance_shares_of_two_way": {
+        "problem": 0.00019920953234425304,
+        "language": 0.0006903537190082692,
+        "cell": 7.254323585736661e-05,
+        "two_way_total": 0.0008170200154951556
+      }
+    },
+    "70B-8B": {
+      "gap_pts": 17.92727272727273,
+      "languages": 11,
+      "problems": 250,
+      "estimators": {
+        "iid_z": {
+          "se_pts": 0.8580747435725644,
+          "ci95_pts": [
+            16.24547713382706,
+            19.609068320718396
+          ],
+          "excludes_zero": true
+        },
+        "problem_cluster_z": {
+          "se_pts": 1.2751783626679638,
+          "ci95_pts": [
+            15.427969062578764,
+            20.42657639196669
+          ],
+          "excludes_zero": true
+        },
+        "language_cluster_t": {
+          "se_pts": 2.213885556255861,
+          "ci95_pts": [
+            12.9944283055278,
+            22.860117149017654
+          ],
+          "excludes_zero": true
+        },
+        "two_way_t": {
+          "se_pts": 2.406465633924106,
+          "ci95_pts": [
+            12.56533315235665,
+            23.289212302188805
+          ],
+          "excludes_zero": true
+        }
+      },
+      "se_ratio_two_way_over_problem": 1.8871600274719462,
+      "se_ratio_iid_over_problem": 0.6729056645670152,
+      "widest_interval": "two_way_t",
+      "per_language": [
+        {
+          "language": "bn",
+          "gap_pts": 28.000000000000004,
+          "se_pts": 3.166085340849515,
+          "problems_a_only": 76,
+          "problems_b_only": 6,
+          "exact_mcnemar_p": 1.5686991122453906e-16,
+          "abs_gap_problems": 70
+        },
+        {
+          "language": "de",
+          "gap_pts": 12.0,
+          "se_pts": 2.483681682260264,
+          "problems_a_only": 36,
+          "problems_b_only": 6,
+          "exact_mcnemar_p": 2.8288777684792876e-06,
+          "abs_gap_problems": 30
+        },
+        {
+          "language": "en",
+          "gap_pts": 9.2,
+          "se_pts": 2.154065922853802,
+          "problems_a_only": 27,
+          "problems_b_only": 4,
+          "exact_mcnemar_p": 3.39532271027565e-05,
+          "abs_gap_problems": 23
+        },
+        {
+          "language": "es",
+          "gap_pts": 14.399999999999999,
+          "se_pts": 2.800344212921576,
+          "problems_a_only": 45,
+          "problems_b_only": 9,
+          "exact_mcnemar_p": 7.288430776686282e-07,
+          "abs_gap_problems": 36
+        },
+        {
+          "language": "fr",
+          "gap_pts": 12.0,
+          "se_pts": 2.609836197909684,
+          "problems_a_only": 38,
+          "problems_b_only": 8,
+          "exact_mcnemar_p": 9.24769992138863e-06,
+          "abs_gap_problems": 30
+        },
+        {
+          "language": "ja",
+          "gap_pts": 26.8,
+          "se_pts": 2.97361894642777,
+          "problems_a_only": 70,
+          "problems_b_only": 3,
+          "exact_mcnemar_p": 1.3742686052727396e-17,
+          "abs_gap_problems": 67
+        },
+        {
+          "language": "ru",
+          "gap_pts": 12.8,
+          "se_pts": 2.655720505931018,
+          "problems_a_only": 40,
+          "problems_b_only": 8,
+          "exact_mcnemar_p": 3.3052667092192682e-06,
+          "abs_gap_problems": 32
+        },
+        {
+          "language": "sw",
+          "gap_pts": 28.4,
+          "se_pts": 3.325355915969218,
+          "problems_a_only": 80,
+          "problems_b_only": 9,
+          "exact_mcnemar_p": 2.3063087011549717e-15,
+          "abs_gap_problems": 71
+        },
+        {
+          "language": "te",
+          "gap_pts": 24.4,
+          "se_pts": 3.107601769052805,
+          "problems_a_only": 68,
+          "problems_b_only": 7,
+          "exact_mcnemar_p": 1.1671767873150363e-13,
+          "abs_gap_problems": 61
+        },
+        {
+          "language": "th",
+          "gap_pts": 14.799999999999999,
+          "se_pts": 2.76303773228672,
+          "problems_a_only": 45,
+          "problems_b_only": 8,
+          "exact_mcnemar_p": 2.3683513772354559e-07,
+          "abs_gap_problems": 37
+        },
+        {
+          "language": "zh",
+          "gap_pts": 14.399999999999999,
+          "se_pts": 2.7423789982934723,
+          "problems_a_only": 44,
+          "problems_b_only": 8,
+          "exact_mcnemar_p": 4.0393217393130953e-07,
+          "abs_gap_problems": 36
+        }
+      ],
+      "n_languages_abs_gap_le_5_problems": 0,
+      "n_languages_significant_exact_mcnemar_5pct": 11,
+      "observed_sd_of_language_gaps_pts": 7.34262771888796,
+      "noise_corrected_between_language_sd_pts": 6.781020266339049,
+      "leave_one_language_out_gap_range_pts": [
+        16.88,
+        18.8
+      ],
+      "variance_shares_of_two_way": {
+        "problem": 0.00016260798566165489,
+        "language": 0.0004901289256198322,
+        "cell": 7.362922655571223e-05,
+        "two_way_total": 0.0005791076847257749
+      }
+    }
+  },
+  "predictions": {
+    "P0": {
+      "405B": true,
+      "70B": true,
+      "8B": true
+    },
+    "P1": true,
+    "P2": true,
+    "P3": {
+      "ratio_ge_1.2": false,
+      "two_way_includes_zero_problem_does_not": false
+    },
+    "P4": true,
+    "P5": false,
+    "P6": true,
+    "P7": {
+      "language_never_widest": true,
+      "two_way_widest_in_at_least_2_of_3": true
+    }
+  },
+  "design_fact": {
+    "smallest_exact_mcnemar_p_gap_of_5_of_250": 0.0625,
+    "gap_of_6": 0.03125
+  }
+}
