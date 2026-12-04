@@ -4,6 +4,10 @@ A **replication**, pre-registered for its core analyses, of paired-resolution au
 
 **Report:** [`report/report.pdf`](report/report.pdf) (technical report, 10 pages). The analysis plan is [PREREG.md](PREREG.md), anchored in Bitcoin block 978684 on 4 Dec 2026, 01:14 UTC (a block time after the data pull proves existence by then, not that the plan came first; [TIMESTAMPS.md](TIMESTAMPS.md) says what the stamps do and do not show); every deviation is in [DEVIATIONS.md](DEVIATIONS.md).
 
+## Case study: the public PLE dev leaderboard and the harness effect (post-hoc, DEVIATIONS.md entry 15)
+
+[`case-studies/ple/`](case-studies/ple/README.md) applies the paired, small-cluster and wild-bootstrap tools to the 29-task dev board of Physical-Engineering's Last Exam, from public per-task tables (predictions stamped first: [`PREREG-ADDENDUM-4-PLE.md`](PREREG-ADDENDUM-4-PLE.md)). Hy4 (34.9) leads the next two entries by 7.1 and 7.6 points (95% intervals [0.8, 13.5] and [0.2, 15.1]), but the gaps are fragile and do not pass the pre-stated deny-by-default rule; no adjacent rank below it is distinguishable. The harness moves a model's score by −12.1 to +5.5 points and reverses the order of two models (difference of differences +16.8, p = 0.0001); on the official 56-task board the model × harness interaction replicates on disjoint tasks (r = 0.82). Code AI-written, as everywhere here.
+
 ## Held-out decisions, small-cluster intervals and a crossed-design check (post-hoc: DEVIATIONS.md entries 12–13)
 
 `python independent/heldout.py` → `results/heldout_decisions_smallcluster.json`. Random sample (335 models, all 55,945 pairs), 100 random splits. Every rate below is a mean over splits ± its Monte Carlo SE (sd over splits / √100); 2.5–97.5 percentiles per split are in the JSON. This script and its estimators (`independent/smallcluster.py`, unit-tested against brute-force matrix formulas in `tests/test_smallcluster_bruteforce.py`) have one implementation, written by an AI coding agent, like the rest of the code.

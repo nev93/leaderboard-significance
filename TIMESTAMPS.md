@@ -21,3 +21,8 @@ What each OpenTimestamps proof shows. Verify with `pip install opentimestamps-cl
 ## What a confirmed stamp does and does not prove
 
 A confirmed stamp proves that a file existed no later than the block's time. It does **not** prove that the plan came before the data. The block times (4 Dec 01:14 and 04:03 UTC) are *after* the per-item data pull (3 Dec, about 19:10–20:44 Europe/Warsaw) and after the first analysis, so the order "plan, then data" rests on commit order, which is set by the committer's clock and is not tamper-evident. The same holds for addendum 3: its P0–P2 are published numbers recalled from memory (accuracies; two gaps of at least 12 points follow from them), not independent predictions; only P3–P7 carry information, and they were written after the addendum-2 simulation was known. That the addendum was written before any Meta file was opened is the author's statement, supported by the commit order (addendum 06:16:53, loader 06:16:54, data downloaded at about 06:40 after access was approved) and, once confirmed, a date for the file.
+
+## Addendum 4 (`PREREG-ADDENDUM-4-PLE.md`)
+
+- SHA-256 `163c4ae18617bbb710ceffbc2c15e89c3bf002cbcc548e78c3eb8570acdd39c8` (also in the `.sha256` file). Submitted to public OpenTimestamps calendars on 4 Dec 2026 at about 06:40 Europe/Warsaw; pending until Bitcoin confirms. Written after the public tables had been extracted and before any test statistic was computed; the addendum lists what had been seen.
+
