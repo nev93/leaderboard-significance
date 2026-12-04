@@ -1,0 +1,361 @@
+{
+  "design": {
+    "reps": 1000,
+    "seed": 20261206,
+    "wild_draws": 199,
+    "weights": "webb",
+    "note": "exploratory, DEVIATIONS 16 (E1, E2, E4)"
+  },
+  "settings": [
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.0,
+      "true_gap_new_languages": 0.03238067052115615,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.903,
+          "mc_se": 0.009363689373248062
+        },
+        "problem_cluster_z": {
+          "coverage": 0.949,
+          "mc_se": 0.006960420062571471
+        },
+        "language_cluster_t10": {
+          "coverage": 0.901,
+          "mc_se": 0.009449248027662744
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.962,
+          "mc_se": 0.0060491811505849775
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.957,
+          "mc_se": 0.006418114379799739
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 0.18241890891299545,
+        "naive_mean": 0.8647977672398521,
+        "anova_mean": 0.9586410132343803,
+        "naive_bias_pts": 0.6823788583268565,
+        "anova_bias_pts": 0.7762221043213849
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.077,
+      "true_gap_new_languages": 0.032457340827191664,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.873,
+          "mc_se": 0.010534798620855644
+        },
+        "problem_cluster_z": {
+          "coverage": 0.926,
+          "mc_se": 0.0082820645127041
+        },
+        "language_cluster_t10": {
+          "coverage": 0.908,
+          "mc_se": 0.009144376393151129
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.962,
+          "mc_se": 0.0060491811505849775
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.959,
+          "mc_se": 0.006273624021118764
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 1.758118539797343,
+        "naive_mean": 1.4697723612054132,
+        "anova_mean": 1.576227234740245,
+        "naive_bias_pts": -0.2883461785919293,
+        "anova_bias_pts": -0.18189130505709794
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.2,
+      "true_gap_new_languages": 0.03246180801741481,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.746,
+          "mc_se": 0.01377220656516862
+        },
+        "problem_cluster_z": {
+          "coverage": 0.818,
+          "mc_se": 0.012207580637662196
+        },
+        "language_cluster_t10": {
+          "coverage": 0.92,
+          "mc_se": 0.008583336977753679
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.944,
+          "mc_se": 0.007274401481697098
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.944,
+          "mc_se": 0.007274401481697098
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 4.440551192685558,
+        "naive_mean": 4.115515483921183,
+        "anova_mean": 4.200311149200664,
+        "naive_bias_pts": -0.3250357087643747,
+        "anova_bias_pts": -0.2402400434848936
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.31,
+      "true_gap_new_languages": 0.032062383505200506,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.627,
+          "mc_se": 0.015300493622922927
+        },
+        "problem_cluster_z": {
+          "coverage": 0.704,
+          "mc_se": 0.014442734941575042
+        },
+        "language_cluster_t10": {
+          "coverage": 0.927,
+          "mc_se": 0.008230354715243976
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.938,
+          "mc_se": 0.0076298239962802675
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.936,
+          "mc_se": 0.007743640226919377
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 6.823286308058076,
+        "naive_mean": 6.582496218923035,
+        "anova_mean": 6.632702024262774,
+        "naive_bias_pts": -0.24079008913504077,
+        "anova_bias_pts": -0.19058428379530176
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 0.5,
+      "sd_model_x_language": 0.38,
+      "true_gap_new_languages": 0.03230262310605248,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.55,
+          "mc_se": 0.015740004693383918
+        },
+        "problem_cluster_z": {
+          "coverage": 0.636,
+          "mc_se": 0.015222868840522007
+        },
+        "language_cluster_t10": {
+          "coverage": 0.93,
+          "mc_se": 0.008072494358323525
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.944,
+          "mc_se": 0.007274401481697097
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.946,
+          "mc_se": 0.007150883521295473
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 8.41108449872053,
+        "naive_mean": 8.249557655201547,
+        "anova_mean": 8.287587675300133,
+        "naive_bias_pts": -0.16152684351898317,
+        "anova_bias_pts": -0.12349682342039807
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.0,
+      "true_gap_new_languages": 0.03045742400461503,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.797,
+          "mc_se": 0.01272607374459825
+        },
+        "problem_cluster_z": {
+          "coverage": 0.95,
+          "mc_se": 0.006895472974897919
+        },
+        "language_cluster_t10": {
+          "coverage": 0.779,
+          "mc_se": 0.013127502859696178
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.966,
+          "mc_se": 0.0057338361396953854
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.956,
+          "mc_se": 0.0064889217984273875
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 0.13952638295445802,
+        "naive_mean": 0.5758021620493807,
+        "anova_mean": 0.8705770369672694,
+        "naive_bias_pts": 0.4362757790949227,
+        "anova_bias_pts": 0.7310506540128112
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.077,
+      "true_gap_new_languages": 0.030315552674134383,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.779,
+          "mc_se": 0.013127502859696178
+        },
+        "problem_cluster_z": {
+          "coverage": 0.936,
+          "mc_se": 0.007743640226919376
+        },
+        "language_cluster_t10": {
+          "coverage": 0.803,
+          "mc_se": 0.012583693787968198
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.956,
+          "mc_se": 0.0064889217984273875
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.945,
+          "mc_se": 0.0072129762946392005
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 1.6276702733793722,
+        "naive_mean": 1.0392099293577974,
+        "anova_mean": 1.3919520885948484,
+        "naive_bias_pts": -0.5884603440215748,
+        "anova_bias_pts": -0.23571818478452344
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.2,
+      "true_gap_new_languages": 0.030417584546018166,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.694,
+          "mc_se": 0.0145800060554369
+        },
+        "problem_cluster_z": {
+          "coverage": 0.889,
+          "mc_se": 0.009938701010583717
+        },
+        "language_cluster_t10": {
+          "coverage": 0.861,
+          "mc_se": 0.010945263761042892
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.965,
+          "mc_se": 0.005814534272734904
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.955,
+          "mc_se": 0.006558812241406064
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 4.203054006455159,
+        "naive_mean": 3.5620078159273145,
+        "anova_mean": 3.8783257325690172,
+        "naive_bias_pts": -0.6410461905278446,
+        "anova_bias_pts": -0.3247282738861413
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.31,
+      "true_gap_new_languages": 0.030316418455160914,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.64,
+          "mc_se": 0.015186527932039985
+        },
+        "problem_cluster_z": {
+          "coverage": 0.823,
+          "mc_se": 0.012075463420375087
+        },
+        "language_cluster_t10": {
+          "coverage": 0.923,
+          "mc_se": 0.00843458014024066
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.961,
+          "mc_se": 0.006125072776426131
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.96,
+          "mc_se": 0.006199874066337029
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 6.515075442758998,
+        "naive_mean": 6.271713560980385,
+        "anova_mean": 6.461908517017689,
+        "naive_bias_pts": -0.24336188177861345,
+        "anova_bias_pts": -0.053166925741307526
+      },
+      "twoway_fallback_share": 0.0
+    },
+    {
+      "sd_model_x_problem": 1.0,
+      "sd_model_x_language": 0.38,
+      "true_gap_new_languages": 0.030331535021523616,
+      "coverage_95_new_languages": {
+        "iid_z": {
+          "coverage": 0.521,
+          "mc_se": 0.015805341148131185
+        },
+        "problem_cluster_z": {
+          "coverage": 0.734,
+          "mc_se": 0.013979965645145177
+        },
+        "language_cluster_t10": {
+          "coverage": 0.924,
+          "mc_se": 0.008384169266796462
+        },
+        "two_way_cgm_t10": {
+          "coverage": 0.961,
+          "mc_se": 0.006125072776426131
+        },
+        "two_way_wild_webb": {
+          "coverage": 0.952,
+          "mc_se": 0.006763264133666652
+        }
+      },
+      "between_language_sd_pts": {
+        "true_realised_mean": 7.960733538505965,
+        "naive_mean": 7.722078288331084,
+        "anova_mean": 7.869557251971455,
+        "naive_bias_pts": -0.23865525017488182,
+        "anova_bias_pts": -0.0911762865345107
+      },
+      "twoway_fallback_share": 0.0
+    }
+  ]
+}

@@ -120,3 +120,53 @@ def test_twoway_cgm_reduces_to_sum_minus_cell():
     assert vr == pytest.approx(30 / 29 * np.sum(E.sum(1) ** 2) / n**2)
     assert vc == pytest.approx(6 / 5 * np.sum(E.sum(0) ** 2) / n**2)
     assert V == pytest.approx(vr + vc - ve) or V == pytest.approx(max(vr, vc))
+
+
+def test_twoway_fallback_fires_and_is_flagged():
+    # 2 x 2 checkerboard: all row and column sums are zero, so V_rows = V_cols = 0 while V_cells > 0 and
+    # V = -V_cells <= 0: the fallback max(V_rows, V_cols) is used (here 0) and flagged.
+    D = np.array([[1.0, -1.0], [-1.0, 1.0]])
+    m, V, vr, vc, ve, flag = sc.twoway_cgm(D, return_flag=True)
+    assert ve > 0 and vr == pytest.approx(0) and vc == pytest.approx(0) and flag and V == pytest.approx(0)
+    # a table with a large column effect and small noise: the formula is used, no fallback
+    rng = np.random.default_rng(0)
+    D2 = rng.normal(0, 0.1, (30, 5)) + np.array([0, 0.5, 1, 1.5, 2])
+    _, V2, vr2, vc2, ve2, flag2 = sc.twoway_cgm(D2, return_flag=True)
+    assert not flag2 and V2 == pytest.approx(vr2 + vc2 - ve2)
+
+
+def test_fallback_uses_the_larger_one_way_variance():
+    # negative V with non-zero one-way terms: rows have a small effect, the cell variance is large
+    rng = np.random.default_rng(3)
+    D = rng.normal(0, 1, (4, 3))
+    D = D - D.mean(1, keepdims=True) + rng.normal(0, 0.01, (4, 1))  # row means almost equal
+    D = D - D.mean(0, keepdims=True) + rng.normal(0, 0.01, (1, 3))  # column means almost equal
+    _, V, vr, vc, ve, flag = sc.twoway_cgm(D, return_flag=True)
+    assert flag and V == pytest.approx(max(vr, vc)) and V > 0
+
+
+def test_naive_between_language_sd_is_biased_low_with_shared_problems():
+    """Languages share problems, so the per-language sampling errors are positively correlated and subtracting
+    the mean per-language sampling variance over-corrects: the naive SD is below the truth, the crossed-ANOVA
+    SD is not (up to Monte Carlo error)."""
+    rng = np.random.default_rng(11)
+    P, L, reps = 250, 11, 400
+    b = np.linspace(-0.11, 0.11, L)                     # true language effects (SD about 0.07)
+    true_sd = b.std(ddof=1)
+    naive, anova = [], []
+    for _ in range(reps):
+        a = rng.normal(0, 0.6, (P, 1))                 # shared problem effect (row effect)
+        D = a + b[None, :] + rng.normal(0, 0.3, (P, L))
+        naive.append(sc.naive_between_sd(D))
+        anova.append(sc.anova_between_sd(D))
+    # the naive estimator subtracts the full per-column variance (incl. the shared problem variance)
+    assert np.mean(naive) < 0.9 * true_sd
+    assert abs(np.mean(anova) - true_sd) < 0.1 * true_sd
+
+
+def test_wild_twoway_p_is_uniform_under_null_and_small_under_effect():
+    rng = np.random.default_rng(5)
+    W = sc.wild_weights(rng, 199, 8, "webb")
+    ps = [sc.wild_twoway_p(rng.normal(0, 1, (40, 8)) + rng.normal(0, 0.3, (1, 8)), 0.0, W) for _ in range(60)]
+    assert 0.2 < np.mean(ps) < 0.8
+    assert sc.wild_twoway_p(rng.normal(1.0, 0.3, (40, 8)), 0.0, W) < 0.05

@@ -92,11 +92,19 @@ def wcr_two_sample_p(S1, n1, S2, n2, W1, W2):
     return np.where(np.isfinite(t_obs), p, 1.0)
 
 
-def twoway_cgm(D):
+def twoway_cgm(D, return_flag=False):
     """Two-way (rows x columns) Cameron-Gelbach-Miller variance of the grand mean of a full P x L table.
 
     V = V_rows + V_cols - V_cells, each a CR1-type sandwich with its own G/(G-1) factor; returns
-    (mean, V, V_rows, V_cols, V_cells). If V <= 0 it falls back to max(V_rows, V_cols).
+    (mean, V, V_rows, V_cols, V_cells).
+
+    Fallback (documented; tested in tests/test_smallcluster_bruteforce.py): V can be <= 0 because the
+    subtracted cell term is not guaranteed to be smaller than the sum of the other two. CGM software repairs a
+    non-positive-semidefinite matrix by zeroing negative eigenvalues; for a scalar that would be V = 0, which
+    gives a zero-width interval. Here V is instead replaced by max(V_rows, V_cols), a one-way variance that is
+    never zero unless both one-way variances are. This is conservative relative to CGM's repair, not equal to
+    it. With return_flag=True a sixth element, a boolean array that is True where the fallback was used, is
+    returned so callers can count how often it fires.
     """
     P, L = D.shape[-2:]
     n = P * L
@@ -106,5 +114,43 @@ def twoway_cgm(D):
     vc = L / (L - 1) * np.sum(E.sum(-2) ** 2, -1) / n**2
     ve = n / (n - 1) * np.sum(E**2, (-2, -1)) / n**2
     V = vr + vc - ve
-    V = np.where(V > 0, V, np.maximum(vr, vc))
-    return m, V, vr, vc, ve
+    fell_back = ~(V > 0)
+    V = np.where(fell_back, np.maximum(vr, vc), V)
+    return (m, V, vr, vc, ve, fell_back) if return_flag else (m, V, vr, vc, ve)
+
+
+def anova_between_sd(D):
+    """Exploratory: SD (same units as D) of the true column (language) effects in a P x L table, from the
+    crossed ANOVA component (MS_col - MS_resid) / P, floored at 0. Unlike subtracting the mean per-column
+    sampling variance, it removes the row (problem) effects before estimating the residual variance, so it does
+    not over-correct when column errors share the rows."""
+    P, L = D.shape[-2:]
+    col = D.mean(-2)
+    row = D.mean(-1)
+    m = D.mean((-2, -1))
+    res = D - row[..., :, None] - col[..., None, :] + m[..., None, None]
+    ms_col = P * np.sum((col - m[..., None]) ** 2, -1) / (L - 1)
+    ms_res = np.sum(res**2, (-2, -1)) / ((P - 1) * (L - 1))
+    return np.sqrt(np.maximum((ms_col - ms_res) / P, 0))
+
+
+def naive_between_sd(D):
+    """The estimator of mgsm_real.analyse_pair: observed variance of column means minus the mean per-column
+    sampling variance (rows treated as independent within a column), floored at 0."""
+    P, L = D.shape[-2:]
+    col = D.mean(-2)
+    se2 = D.var(-2, ddof=1) / P
+    return np.sqrt(np.maximum(col.var(-1, ddof=1) - se2.mean(-1), 0))
+
+
+def wild_twoway_p(D, m0, W):
+    """Restricted wild cluster bootstrap-t for H0: grand mean = m0 along the column (language) dimension, with
+    the three-term two-way variance (MacKinnon, Nielsen & Webb 2021). W: (B, L) weights. Returns the p-value."""
+    P, L = D.shape
+    u = D - m0
+    _, V, *_ = twoway_cgm(D)
+    t_obs = (D.mean() - m0) / np.sqrt(V)
+    Db = u[None, :, :] * W[:, None, :]
+    _, Vb, *_ = twoway_cgm(Db)
+    tb = Db.mean((1, 2)) / np.sqrt(Vb)
+    return float(np.mean(np.abs(tb) >= abs(t_obs)))

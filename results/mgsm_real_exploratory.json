@@ -1,0 +1,221 @@
+{
+  "note": "exploratory, DEVIATIONS 16 (E2, E3, E4); aggregates only",
+  "languages": [
+    "bn",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "ja",
+    "ru",
+    "sw",
+    "te",
+    "th",
+    "zh"
+  ],
+  "pairs": {
+    "405B-70B": {
+      "naive_between_language_sd_pts": 0.0,
+      "anova_between_language_sd_pts": 0.0,
+      "twoway_fallback_used": false
+    },
+    "405B-8B": {
+      "naive_between_language_sd_pts": 8.258769267057817,
+      "anova_between_language_sd_pts": 8.344184246158784,
+      "twoway_fallback_used": false
+    },
+    "70B-8B": {
+      "naive_between_language_sd_pts": 6.781020266339049,
+      "anova_between_language_sd_pts": 6.854030135490436,
+      "twoway_fallback_used": false
+    }
+  },
+  "within_model_vs_english": {
+    "405B": {
+      "bn": {
+        "en_minus_lang_pts": 7.199999999999996,
+        "en_only": 20,
+        "lang_only": 2,
+        "exact_mcnemar_p": 0.00012111663818359375
+      },
+      "de": {
+        "en_minus_lang_pts": 5.599999999999994,
+        "en_only": 15,
+        "lang_only": 1,
+        "exact_mcnemar_p": 0.000518798828125
+      },
+      "es": {
+        "en_minus_lang_pts": 3.600000000000003,
+        "en_only": 12,
+        "lang_only": 3,
+        "exact_mcnemar_p": 0.03515625
+      },
+      "fr": {
+        "en_minus_lang_pts": 8.399999999999997,
+        "en_only": 22,
+        "lang_only": 1,
+        "exact_mcnemar_p": 5.7220458984375e-06
+      },
+      "ja": {
+        "en_minus_lang_pts": 7.9999999999999964,
+        "en_only": 22,
+        "lang_only": 2,
+        "exact_mcnemar_p": 3.5881996154785156e-05
+      },
+      "ru": {
+        "en_minus_lang_pts": 3.200000000000003,
+        "en_only": 11,
+        "lang_only": 3,
+        "exact_mcnemar_p": 0.057373046875
+      },
+      "sw": {
+        "en_minus_lang_pts": 7.599999999999996,
+        "en_only": 21,
+        "lang_only": 2,
+        "exact_mcnemar_p": 6.604194641113281e-05
+      },
+      "te": {
+        "en_minus_lang_pts": 12.8,
+        "en_only": 34,
+        "lang_only": 2,
+        "exact_mcnemar_p": 1.941225491464138e-08
+      },
+      "th": {
+        "en_minus_lang_pts": 6.799999999999995,
+        "en_only": 19,
+        "lang_only": 2,
+        "exact_mcnemar_p": 0.00022125244140625
+      },
+      "zh": {
+        "en_minus_lang_pts": 6.799999999999995,
+        "en_only": 18,
+        "lang_only": 1,
+        "exact_mcnemar_p": 7.62939453125e-05
+      }
+    },
+    "70B": {
+      "bn": {
+        "en_minus_lang_pts": 10.399999999999999,
+        "en_only": 30,
+        "lang_only": 4,
+        "exact_mcnemar_p": 6.16488978266716e-06
+      },
+      "de": {
+        "en_minus_lang_pts": 5.599999999999994,
+        "en_only": 20,
+        "lang_only": 6,
+        "exact_mcnemar_p": 0.009355306625366211
+      },
+      "es": {
+        "en_minus_lang_pts": 4.799999999999994,
+        "en_only": 19,
+        "lang_only": 7,
+        "exact_mcnemar_p": 0.028959274291992188
+      },
+      "fr": {
+        "en_minus_lang_pts": 7.199999999999996,
+        "en_only": 26,
+        "lang_only": 8,
+        "exact_mcnemar_p": 0.0029350556433200836
+      },
+      "ja": {
+        "en_minus_lang_pts": 11.6,
+        "en_only": 32,
+        "lang_only": 3,
+        "exact_mcnemar_p": 4.176981747150421e-07
+      },
+      "ru": {
+        "en_minus_lang_pts": 4.799999999999994,
+        "en_only": 17,
+        "lang_only": 5,
+        "exact_mcnemar_p": 0.01690053939819336
+      },
+      "sw": {
+        "en_minus_lang_pts": 10.399999999999999,
+        "en_only": 31,
+        "lang_only": 5,
+        "exact_mcnemar_p": 1.2913485988974571e-05
+      },
+      "te": {
+        "en_minus_lang_pts": 15.59999999999999,
+        "en_only": 41,
+        "lang_only": 2,
+        "exact_mcnemar_p": 2.1532287064474076e-10
+      },
+      "th": {
+        "en_minus_lang_pts": 9.999999999999998,
+        "en_only": 29,
+        "lang_only": 4,
+        "exact_mcnemar_p": 1.0928604751825333e-05
+      },
+      "zh": {
+        "en_minus_lang_pts": 6.799999999999995,
+        "en_only": 23,
+        "lang_only": 6,
+        "exact_mcnemar_p": 0.002315700054168701
+      }
+    },
+    "8B": {
+      "bn": {
+        "en_minus_lang_pts": 29.200000000000003,
+        "en_only": 80,
+        "lang_only": 7,
+        "exact_mcnemar_p": 8.255809114227991e-17
+      },
+      "de": {
+        "en_minus_lang_pts": 8.399999999999997,
+        "en_only": 34,
+        "lang_only": 13,
+        "exact_mcnemar_p": 0.0030876764615186394
+      },
+      "es": {
+        "en_minus_lang_pts": 9.999999999999998,
+        "en_only": 37,
+        "lang_only": 12,
+        "exact_mcnemar_p": 0.0004697573180081349
+      },
+      "fr": {
+        "en_minus_lang_pts": 9.999999999999998,
+        "en_only": 41,
+        "lang_only": 16,
+        "exact_mcnemar_p": 0.001263559472435463
+      },
+      "ja": {
+        "en_minus_lang_pts": 29.200000000000003,
+        "en_only": 80,
+        "lang_only": 7,
+        "exact_mcnemar_p": 8.255809114227991e-17
+      },
+      "ru": {
+        "en_minus_lang_pts": 8.399999999999997,
+        "en_only": 35,
+        "lang_only": 14,
+        "exact_mcnemar_p": 0.003801654409748778
+      },
+      "sw": {
+        "en_minus_lang_pts": 29.599999999999994,
+        "en_only": 82,
+        "lang_only": 8,
+        "exact_mcnemar_p": 1.3838495394081657e-16
+      },
+      "te": {
+        "en_minus_lang_pts": 30.799999999999994,
+        "en_only": 85,
+        "lang_only": 8,
+        "exact_mcnemar_p": 2.2644944585064495e-17
+      },
+      "th": {
+        "en_minus_lang_pts": 15.600000000000003,
+        "en_only": 50,
+        "lang_only": 11,
+        "exact_mcnemar_p": 4.588831219506234e-07
+      },
+      "zh": {
+        "en_minus_lang_pts": 12.0,
+        "en_only": 43,
+        "lang_only": 13,
+        "exact_mcnemar_p": 7.333218396948782e-05
+      }
+    }
+  }
+}
