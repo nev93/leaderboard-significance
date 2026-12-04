@@ -30,3 +30,7 @@ A confirmed stamp proves that a file existed no later than the block's time. It 
 ## Addendum 5 (`PREREG-ADDENDUM-5-NEON-MGSM.md`)
 
 - SHA-256 in `PREREG-ADDENDUM-5-NEON-MGSM.md.sha256`. Submitted to public OpenTimestamps calendars on 4 Dec 2026 (see the commit time for the record); pending. Written before any call to the model.
+
+## Note on addendum 3's licence wording
+
+`PREREG-ADDENDUM-3-MGSM-REAL.md` (stamped, not edited) says the author "accepted Meta's licence". When it was committed (06:16:53, 4 Dec 2026, Europe/Warsaw) access to the gated datasets was still pending. Meta approved it at about 06:35 and the per-item details were downloaded at about 06:40 (DEVIATIONS.md 16). The stamp proves the text existed by its block time; the order relative to the data rests on those commit times and the first file listing, which are not tamper-evident.
