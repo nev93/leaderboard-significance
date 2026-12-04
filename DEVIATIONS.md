@@ -89,3 +89,7 @@ Nothing else is computed on the Llama data.
 ## 17. Neon pilot on the hardest MGSM problems (4 Dec 2026, addendum written before any call to the model)
 
 `PREREG-ADDENDUM-5-NEON-MGSM.md` fixes the selection rule (20 problems with the fewest correct Llama cells), the scoring rule, a go/no-go for the full run (≥ 90% of the pilot's 220 cells correct and ≥ 98% clean parses) and predictions N1–N7; it is stamped with OpenTimestamps (pending). The selection computes one aggregate per problem from the Llama data, declared there. The prompt layer's text and hash stay out of the repository; only aggregates and per-item correctness are published.
+
+## 18. Neon pilot reduced to five cells (4 Dec 2026, declared before any call to the model)
+
+Hand runs in a web interface make 220 cells impractical. The pilot is reduced to the **5 hardest problems** of addendum 5's list (public English indices 87, 119, 12, 162, 236), **English only**, one fresh chat per cell, the prompt layer as system instruction and the cell's prompt file as the user turn, one sample each, scored with addendum 5's rule. The go/no-go becomes **5 of 5 correct with clean parses**; anything less means no full run. With five cells the pilot only checks that the model understands the task; it says nothing about language effects, and addendum 5's predictions N1–N7 are not evaluated on it.
