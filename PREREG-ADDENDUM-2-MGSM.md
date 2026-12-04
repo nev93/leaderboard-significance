@@ -30,3 +30,6 @@ Reported: coverage of each interval for each estimand, each with its Monte Carlo
 
 ## What it can and cannot show
 It shows which unit governs a cross-language claim under a crossed model with MGSM's dimensions. It cannot say how large the model × language variance is in real MGSM outputs; that needs per-item outputs. The code reads a long table (model, problem, language, correct) so it runs unchanged on real outputs when they are available.
+
+## Update, 4 Dec 2026
+The availability statement above describes what was found on 3 Dec. On 4 Dec Meta approved access to its gated Llama 3.1 per-item details, which include MGSM for three models; they are analysed in `PREREG-ADDENDUM-3-MGSM-REAL.md`. The simulation here checks the estimators; the real-data result is the finding.
