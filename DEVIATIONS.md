@@ -85,3 +85,7 @@ Addendum 3 says no further analysis would be run on the Llama data. The followin
 - **E3. Within-model language gaps** (Peter's estimand): for each of the three models, English against each other language on the same 250 problems, gap and exact McNemar p, computed once from the already-loaded correctness matrices (`independent/mgsm_real_exploratory.py`). Not corrected for multiplicity; descriptive.
 - **E4. The `max(V_problem, V_language)` fallback of the two-way variance** (used when V_problem + V_language − V_cell ≤ 0): documented in `smallcluster.twoway_cgm`, unit-tested, and its firing frequency reported in E1 and for the real pairs in E2/E3's output. It does not fire in any real pair if the count is 0.
 Nothing else is computed on the Llama data.
+
+## 17. Neon pilot on the hardest MGSM problems (4 Dec 2026, addendum written before any call to the model)
+
+`PREREG-ADDENDUM-5-NEON-MGSM.md` fixes the selection rule (20 problems with the fewest correct Llama cells), the scoring rule, a go/no-go for the full run (≥ 90% of the pilot's 220 cells correct and ≥ 98% clean parses) and predictions N1–N7; it is stamped with OpenTimestamps (pending). The selection computes one aggregate per problem from the Llama data, declared there. The prompt layer's text and hash stay out of the repository; only aggregates and per-item correctness are published.

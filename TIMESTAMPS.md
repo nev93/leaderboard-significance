@@ -26,3 +26,7 @@ A confirmed stamp proves that a file existed no later than the block's time. It 
 
 - SHA-256 `163c4ae18617bbb710ceffbc2c15e89c3bf002cbcc548e78c3eb8570acdd39c8` (also in the `.sha256` file). Submitted to public OpenTimestamps calendars on 4 Dec 2026 at about 06:40 Europe/Warsaw; pending until Bitcoin confirms. Written after the public tables had been extracted and before any test statistic was computed; the addendum lists what had been seen.
 
+
+## Addendum 5 (`PREREG-ADDENDUM-5-NEON-MGSM.md`)
+
+- SHA-256 in `PREREG-ADDENDUM-5-NEON-MGSM.md.sha256`. Submitted to public OpenTimestamps calendars on 4 Dec 2026 (see the commit time for the record); pending. Written before any call to the model.
