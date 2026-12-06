@@ -4,7 +4,8 @@
 
 Starting from exact score totals, an adaptive audit recovered the same Holm-adjusted decisions as full disclosure across **320 archived comparisons**, after requesting **33 paired disagreement summaries**. A fixed-order baseline with the same stopping rule needed **149**. A separate exact-arithmetic replay checked the decisions and stopping certificates.
 
-[Read the case study and run the replay](case-studies/targeted-disclosure/README.md). This is an exploratory archive simulation: it certifies decisions for the specified comparison families, not every p-value, future accuracy, or the original rankings.
+[Read the case study and run the replay](case-studies/targeted-disclosure/README.md).
+[Clean-checkout replay on GitHub Actions](https://github.com/nev93/leaderboard-significance/actions/workflows/targeted-disclosure.yml). This is an exploratory archive simulation: it certifies decisions for the specified comparison families, not every p-value, future accuracy, or the original rankings.
 
 A **replication**, pre-registered for its core analyses, of paired-resolution audits of the archived Open LLM Leaderboard v1 (Kotawala 2026, Kankaraš 2026, Väätäinen 2026), with post-hoc checks of how well item-level and cluster standard errors describe variation across halves of MMLU's subjects. This is a technical report and a reproducible codebase; it claims no new method.
 
