@@ -11,6 +11,7 @@ cp paired-audit.json output.json
 "$py" "$here/verify.py"
 "$py" "$here/holm_disclosure.py" > holm-output.json
 "$py" "$here/verify_full.py"
+"$py" -B "$here/sealed_replay.py"
 diff -u "$here/expected-summary.json" holm-output.json
 "$py" - <<'PY'
 import json

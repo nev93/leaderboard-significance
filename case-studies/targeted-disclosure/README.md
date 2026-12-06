@@ -23,6 +23,8 @@ sh case-studies/targeted-disclosure/run.sh
 
 The script uses the committed public archive, checks the headline HellaSwag paired bounds, then checks all 320 full-information decisions and all 16 stopping certificates with a separate exact-arithmetic implementation. It compares the result to [the committed summary](expected-summary.json) and leaves tracked files unchanged. No API key or model inference is required.
 
+An additional [process-separated replay](sealed_replay.py) gives the policy only the initial intervals and requested answers, not the archive input. It checks that all 16 request sequences and final decisions match the ordinary replay, including 33 requests from exact totals and 46 from rounded scores. This checks the information passed through the policy interface; it is not an OS sandbox, a prospective replication, or a privacy claim.
+
 [Snapshot manifest](../../data/snapshot/manifest.json) · [Audit source](audit.py) · [Online and retrospective policies](holm_disclosure.py) · [Exact replay](verify_full.py) · [Holm’s original paper](https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf)
 
 ## Limits and next useful test
