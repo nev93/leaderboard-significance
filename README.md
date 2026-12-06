@@ -1,8 +1,31 @@
 # leaderboard-significance
 
+## Audit a leaderboard without publishing every prediction
+
+Starting from exact score totals, an adaptive audit recovered the same Holm-adjusted decisions as full disclosure across **320 archived comparisons**, after requesting **33 paired disagreement summaries**. A fixed-order baseline with the same stopping rule needed **149**. A separate exact-arithmetic replay checked the decisions and stopping certificates.
+
+[Read the case study and run the replay](case-studies/targeted-disclosure/README.md). This is an exploratory archive simulation: it certifies decisions for the specified comparison families, not every p-value, future accuracy, or the original rankings.
+
 A **replication**, pre-registered for its core analyses, of paired-resolution audits of the archived Open LLM Leaderboard v1 (Kotawala 2026, Kankaraš 2026, Väätäinen 2026), with post-hoc checks of how well item-level and cluster standard errors describe variation across halves of MMLU's subjects. This is a technical report and a reproducible codebase; it claims no new method.
 
 **Report:** [`report/report.pdf`](report/report.pdf) (technical report, 10 pages). The analysis plan is [PREREG.md](PREREG.md), anchored in Bitcoin block 978684 on 4 Dec 2026, 01:14 UTC (a block time after the data pull proves existence by then, not that the plan came first; [TIMESTAMPS.md](TIMESTAMPS.md) says what the stamps do and do not show); every deviation is in [DEVIATIONS.md](DEVIATIONS.md).
+
+## Start here: how much of the ranking is resolved?
+
+Among 37 high-ranked models with public per-item scores, **1 of 36 adjacent pairs** passed an unadjusted 5% test on the six-benchmark average. Nine models could not be excluded from first place by the rank-set procedure. This describes the archived sample, not all models, and failure to resolve a pair is not evidence of a tie.
+
+**Why paired counts matter:** On one 10,042-item HellaSwag comparison, 249 vs. 295 discordant outcomes give unadjusted two-sided McNemar p = .049 (asymptotic, no continuity correction) vs. .054 (exact). Neither value establishes a tie. [Paired result table](results/replication_kotawala_pairs.csv).
+
+**Inspect:** [adjacent-pair table](results/p1_adjacent_top.csv) · [independent check](results/independent_core_check.json) · [technical report](report/report.pdf).
+
+**Reproduce from the committed snapshot** (Python 3.10+):
+
+```sh
+python -m pip install -e '.[pipeline]'
+python independent/core_check.py
+```
+
+Look for `n_top: 37`, `adjacent_supported_unadjusted: 1`, and `could_be_first: 9`. The check requires no API key and does not run inference. Read the report for sampling and analysis limits; the separately written check is not an external review.
 
 ## Case study: the public PLE dev leaderboard and the harness effect (post-hoc, DEVIATIONS.md entry 15)
 
