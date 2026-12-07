@@ -102,3 +102,87 @@ for (let witness = -1; witness < n; witness++) {
   }
 }
 console.log(`Exact paired witness: ${n} comparisons sharing one anchor, one-record certificate, randomized lower bound ${(n + 1)/2} queries.`);
+
+// Change the interface, not the hypotheses or item vectors.
+// An extra leaf-leaf exact-count query tests equality. Two high leaves
+// MUST be identical: the complement of A has exactly 11 keys. Therefore
+// one unequal pair certifies all anchor rejections. An equal pair does
+// not certify high; two low leaves might coincide.
+//
+// Uniformly shuffle the 40 leaves and pair adjacent leaves. With one low
+// its pair index is uniform from 1 to 20. Query the pairs until unequal.
+// If all are equal, check one representative of each pair against A.
+// This fallback makes the policy always correct beyond the one-low family.
+// To lower-bound any randomized policy, fix its random tape and run it
+// on all-high. A singleton low at an as-yet untouched leaf changes no
+// answers. Each query can first touch at most two leaves. The average
+// first-touch rank is therefore at least (1+...+20)/20 = 10.5, which
+// remains true averaged over random tapes and gives one fixed hard leaf.
+//
+// On all-high every leaf must connect to A in the undirected query graph.
+// Otherwise replace all leaves of any disconnected component by the same
+// low vector: every observed count is unchanged. Forty edges are needed
+// and pairing plus representative queries attains forty.
+//
+// If extra queries reveal only exact two-sided McNemar p-values (not
+// counts), every extra leaf-leaf answer is 1 because the success totals
+// are equal. Their counts can still differ. The original 20.5 bound
+// survives; random-order anchor queries attain it on singleton inputs.
+//
+// Exhaust all binary placements through 10 leaves and every overlap and
+// rotation on the 40-leaf fixture. Integer arithmetic checks the premise
+// that overlap >= 1 passes the first cutoff, on which the reduction rests.
+function counts(x, y) {
+  return [[...x].filter(item => !y.has(item)).length,
+          [...y].filter(item => !x.has(item)).length];
+}
+function classifyByPairs(models, order) {
+  let q = 0;
+  for (let j = 0; j < order.length; j += 2) {
+    q++;
+    const [bLeft, bRight] = counts(models[order[j]], models[order[j + 1]]);
+    if (bLeft || bRight) return { rejectAll: true, q };
+  }
+  for (let j = 0; j < order.length; j += 2) {
+    q++;
+    const [aOnly] = counts(setA, models[order[j]]);
+    if (aOnly < a) return { rejectAll: true, q };
+  }
+  return { rejectAll: false, q };
+}
+for (let k = 1; k <= b; k++) {
+  check(!gt(exactMcNemar(a, b, k), { num: 1n, den: 800n }),
+        'every non-complement leaf passes cutoff one');
+  const current = leaf(k);
+  const [d1, d2] = counts(current, leaf(0));
+  const p = exactMcNemar(b, b, b - d1);
+  check(d1 === d2 && d1 > 0 && p.num === p.den, 'equal p-value does not mean equal vectors');
+  check(counts(current, current).every(x => x === 0), 'identical lows yield zero counts');
+}
+let placements = 0;
+for (let m = 2; m <= 10; m += 2) {
+  const order = Array.from({ length: m }, (_, i) => i);
+  for (let mask = 0; mask < (1 << m); mask++) {
+    const models = order.map(i => leaf((mask >> i) & 1));
+    const result = classifyByPairs(models, order);
+    check(result.rejectAll === (mask !== 0) && result.q <= m, 'exhaustive binary placement');
+    if (!mask) check(result.q === m, 'all-high cost');
+    placements++;
+  }
+}
+let singleLowChecks = 0;
+for (let k = 1; k <= b; k++) {
+  for (let witness = 0; witness < n; witness++) {
+    const models = Array.from({ length: n }, (_, i) => leaf(i === witness ? k : 0));
+    let total = 0;
+    for (let start = 0; start < n; start++) {
+      const order = Array.from({ length: n }, (_, i) => (i + start) % n);
+      const r = classifyByPairs(models, order);
+      check(r.rejectAll && r.q <= n / 2, 'singleton found in pairing stage');
+      total += r.q;
+      singleLowChecks++;
+    }
+    check(4 * total === n * (n + 2), 'exact mean over rotations');
+  }
+}
+console.log(`Extra count interface: 10.5 singleton mean, 40 all-high; checked ${placements} binary cases and ${singleLowChecks} singleton placements/rotations.`);
