@@ -9,3 +9,5 @@ python eligibility_audit.py
 No packages or credentials required. The script reads only nine small run specifications from [Stanford CRFM's public storage](https://crfm-helm.readthedocs.io/en/latest/downloading_raw_results/), pinning the exact object versions and checking content hashes. It should name the excluded run and the three fields that differed, then report a pass for the second roster. It cannot certify prompt/answer consistency by itself: that is checked separately before scoring in the [full replay](README.md).
 
 A methodological influence is Luo, Kasirzadeh & Shah's work on [auditing the scientific workflow rather than only the final paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC13663820/). This is an independent portfolio example, not a replication of their study or an affiliated project.
+
+For a separate observed example of why configuration matters, see the [PLE harness-mix audit](../../ple/HARNESS-MIX.md). It does not estimate an effect of the excluded HELM run.

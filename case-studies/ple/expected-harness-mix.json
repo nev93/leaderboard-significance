@@ -1,0 +1,132 @@
+{
+  "data_sha256": "1d6e808b620d8ae90cfabaa1e30b842a97e15e99fbb3282ec696668b5924de82",
+  "complete_models": 21,
+  "model_pairs": 210,
+  "grid_oracle_tests": 1125,
+  "equal_weight_same_direction_both_splits": 200,
+  "split_summaries": {
+    "dev": {
+      "reversal": 30,
+      "robust_all_mixtures": 173,
+      "robust_at_10pct": 203,
+      "not_robust_at_10pct": 4,
+      "equal_weight_rounding_uncertain": 3
+    },
+    "test": {
+      "reversal": 22,
+      "robust_all_mixtures": 177,
+      "robust_at_10pct": 204,
+      "not_robust_at_10pct": 6,
+      "equal_weight_rounding_uncertain": 0
+    }
+  },
+  "same_harness_reversal_both_splits": 15,
+  "same_harness_reversal_with_equal_weight_agreement": 8,
+  "top_reproduced_witnesses": [
+    {
+      "models": [
+        "DeepSeek-V4.1-Flash",
+        "Gemini 3.1 Pro"
+      ],
+      "witness_harness_pairs": 8,
+      "minimum_gap_minus_rounding": 0.083,
+      "harnesses": [
+        "hermes",
+        "opencode"
+      ],
+      "dev_gaps": [
+        -0.084,
+        0.103
+      ],
+      "test_gaps": [
+        -0.095,
+        0.084
+      ],
+      "equal_weight_direction_agrees": true
+    },
+    {
+      "models": [
+        "Claude Fable 5.1",
+        "Gemini 4 Carbon"
+      ],
+      "witness_harness_pairs": 4,
+      "minimum_gap_minus_rounding": 0.06,
+      "harnesses": [
+        "agy",
+        "openhands"
+      ],
+      "dev_gaps": [
+        -0.122,
+        0.109
+      ],
+      "test_gaps": [
+        -0.061,
+        0.161
+      ],
+      "equal_weight_direction_agrees": false
+    },
+    {
+      "models": [
+        "Claude Fable 5",
+        "Gemini 4 Carbon"
+      ],
+      "witness_harness_pairs": 6,
+      "minimum_gap_minus_rounding": 0.055,
+      "harnesses": [
+        "opencode",
+        "openhands"
+      ],
+      "dev_gaps": [
+        -0.139,
+        0.056
+      ],
+      "test_gaps": [
+        -0.071,
+        0.094
+      ],
+      "equal_weight_direction_agrees": true
+    },
+    {
+      "models": [
+        "Claude Opus 5",
+        "Gemini 4 Carbon"
+      ],
+      "witness_harness_pairs": 4,
+      "minimum_gap_minus_rounding": 0.052,
+      "harnesses": [
+        "agy",
+        "openhands"
+      ],
+      "dev_gaps": [
+        -0.092,
+        0.124
+      ],
+      "test_gaps": [
+        -0.053,
+        0.188
+      ],
+      "equal_weight_direction_agrees": false
+    },
+    {
+      "models": [
+        "GLM 5.2",
+        "Gemini 3.8 Flash"
+      ],
+      "witness_harness_pairs": 5,
+      "minimum_gap_minus_rounding": 0.051,
+      "harnesses": [
+        "claude-code",
+        "hermes"
+      ],
+      "dev_gaps": [
+        -0.072,
+        0.052
+      ],
+      "test_gaps": [
+        -0.054,
+        0.066
+      ],
+      "equal_weight_direction_agrees": true
+    }
+  ]
+}
