@@ -13,6 +13,10 @@ A **replication**, pre-registered for its core analyses, of paired-resolution au
 
 **Report:** [`report/report.pdf`](report/report.pdf) (technical report, 10 pages). The analysis plan is [PREREG.md](PREREG.md), anchored in Bitcoin block 978684 on 4 Dec 2026, 01:14 UTC (a block time after the data pull proves existence by then, not that the plan came first; [TIMESTAMPS.md](TIMESTAMPS.md) says what the stamps do and do not show); every deviation is in [DEVIATIONS.md](DEVIATIONS.md).
 
+## Swedish benchmark: which rows can actually be compared?
+
+A [read-only SuperLim coverage check](case-studies/superlim-coverage/) shows how to distinguish missing scores from valid zero scores, and why two published averages need not measure the same tasks.
+
 ## Start here: how much of the ranking is resolved?
 
 Among 37 high-ranked models with public per-item scores, **1 of 36 adjacent pairs** passed an unadjusted 5% test on the six-benchmark average. Nine models could not be excluded from first place by the rank-set procedure. This describes the archived sample, not all models, and failure to resolve a pair is not evidence of a tie.

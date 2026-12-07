@@ -1,0 +1,95 @@
+{
+  "dev": {
+    "rows": 18,
+    "nonempty_rows": 13,
+    "affected_rows": [],
+    "coverage_counts": [
+      0,
+      8
+    ],
+    "unequal_coverage_pair_count": 0,
+    "total_nonempty_pairs": 78,
+    "no_common_tasks": 0,
+    "overlap_min3_reversals": 0,
+    "reversal_examples": [],
+    "top_candidates": [
+      [
+        "KBLab/megatron-bert-large-swedish-cased-165k",
+        8,
+        0.6733774763086738
+      ],
+      [
+        "AI-Nordics/bert-large-swedish-cased",
+        8,
+        0.6493679771474352
+      ],
+      [
+        "KB/bert-base-swedish-cased",
+        8,
+        0.6409513001344955
+      ],
+      [
+        "KBLab/megatron-bert-base-swedish-cased-600k",
+        8,
+        0.6348882753633696
+      ],
+      [
+        "xlm-roberta-large",
+        8,
+        0.6339091035758697
+      ],
+      [
+        "NbAiLab/nb-bert-base",
+        8,
+        0.6063353218482875
+      ]
+    ]
+  },
+  "test": {
+    "rows": 18,
+    "nonempty_rows": 18,
+    "affected_rows": [],
+    "coverage_counts": [
+      2,
+      9,
+      10
+    ],
+    "unequal_coverage_pair_count": 109,
+    "total_nonempty_pairs": 153,
+    "no_common_tasks": 69,
+    "overlap_min3_reversals": 0,
+    "reversal_examples": [],
+    "top_candidates": [
+      [
+        "gpt-sw3-6.7b",
+        2,
+        0.8164926332730893
+      ],
+      [
+        "gpt-sw3-1.3b",
+        2,
+        0.6989453121844349
+      ],
+      [
+        "gpt-sw3-356m",
+        2,
+        0.503170871922276
+      ],
+      [
+        "KBLab/megatron-bert-large-swedish-cased-165k",
+        10,
+        0.4366910414105968
+      ],
+      [
+        "AI-Nordics/bert-large-swedish-cased",
+        10,
+        0.41330294151770786
+      ],
+      [
+        "xlm-roberta-large",
+        10,
+        0.40544256866923295
+      ]
+    ]
+  }
+}
