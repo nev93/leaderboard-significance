@@ -25,6 +25,8 @@ The script uses the committed public archive, checks the headline HellaSwag pair
 
 An additional [process-separated replay](sealed_replay.py) gives the policy only the initial intervals and requested answers, not the archive input. It checks that all 16 request sequences and final decisions match the ordinary replay, including 33 requests from exact totals and 46 from rounded scores. This checks the information passed through the policy interface; it is not an OS sandbox, a prospective replication, or a privacy claim.
 
+Two [synthetic checks](synthetic_limits.py) run alongside the archive replay. The first constructs a false inferred rejection by mixing model runs with identical item IDs and correct totals; it shows why a shared-model inference needs the same item-keyed score vector, not just matching aggregates. This is an illustrative check, not a production provenance verifier. The second exhausts a toy interval fixture: the unique one-record certificate costs 10 units, while a two-record certificate costs 2. These are arbitrary fixture costs, not measured archive or inference costs.
+
 [Snapshot manifest](../../data/snapshot/manifest.json) · [Audit source](audit.py) · [Online and retrospective policies](holm_disclosure.py) · [Exact replay](verify_full.py) · [Holm’s original paper](https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf)
 
 ## Limits and next useful test
