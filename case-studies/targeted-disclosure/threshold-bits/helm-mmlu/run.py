@@ -67,14 +67,18 @@ def run_one(subject,roster):
             print(subject,family,mode,a['decisions'],len(a['rejected']),a['adaptive']['bits'],a['fixed']['bits'],a['random_fixed_bits'],a['full_record_queries'],flush=True)
     return out
 
-spec=json.loads(LOCK.read_text())
-out=dict(protocol_sha256=sha(LOCK.read_bytes()),panels={},failures={})
-for subject,roster in spec['roster'].items():
-    try:
-        out['panels'][subject]=run_one(subject,roster)
-    except Exception as e:
-        import traceback
-        traceback.print_exc()
-        out['failures'][subject]=type(e).__name__+': '+str(e)
-(D/'result.json').write_text(json.dumps(out,indent=2)+'\n')
-assert out['panels'],out['failures']
+def main():
+    spec=json.loads(LOCK.read_text())
+    out=dict(protocol_sha256=sha(LOCK.read_bytes()),panels={},failures={})
+    for subject,roster in spec['roster'].items():
+        try:
+            out['panels'][subject]=run_one(subject,roster)
+        except Exception as e:
+            import traceback
+            traceback.print_exc()
+            out['failures'][subject]=type(e).__name__+': '+str(e)
+    (D/'result.json').write_text(json.dumps(out,indent=2)+'\n')
+    assert out['panels'],out['failures']
+
+if __name__=='__main__':
+    main()
