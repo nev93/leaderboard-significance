@@ -1,0 +1,95 @@
+{
+  "design": "No item-level outcomes read before lock. IFEval prompt-level strict binary accuracy. Fixed metadata-only roster; one file per model, earliest lexicographic IFEval JSONL path at the pinned dataset revision. No substitutions or dropping models based on outputs.",
+  "frozen_policy": "8992699b4fed438b9b9b1a6d4b1d9d4dd6556353:case-studies/targeted-disclosure/threshold-bits/check.py, style=next. No retuning.",
+  "roster": [
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/HuggingFaceTB__SmolLM2-1.7B-Instruct-details",
+      "revision": "fe1c833d11264bee46b890165f2e68128985f86f",
+      "path": "HuggingFaceTB__SmolLM2-1.7B-Instruct/samples_leaderboard_ifeval_2024-11-06T16-45-58.982157.jsonl"
+    },
+    {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/Qwen__Qwen2.5-0.5B-Instruct-details",
+      "revision": "4721da58318d33ba2ca9ff4d6d62ffe958719061",
+      "path": "Qwen__Qwen2.5-0.5B-Instruct/samples_leaderboard_ifeval_2024-09-19T15-33-58.517908.jsonl"
+    },
+    {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/Qwen__Qwen2.5-1.5B-Instruct-details",
+      "revision": "801e825efda393dafd601fc9f9fa85646050f3b5",
+      "path": "Qwen__Qwen2.5-1.5B-Instruct/samples_leaderboard_ifeval_2024-09-19T16-22-58.240552.jsonl"
+    },
+    {
+      "model": "Qwen/Qwen2.5-14B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/Qwen__Qwen2.5-14B-Instruct-details",
+      "revision": "2701cdcd15de5ea44cf54390e0024c8fa22dbe45",
+      "path": "Qwen__Qwen2.5-14B-Instruct/samples_leaderboard_ifeval_2024-09-19T08-51-03.564190.jsonl"
+    },
+    {
+      "model": "Qwen/Qwen2.5-32B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/Qwen__Qwen2.5-32B-Instruct-details",
+      "revision": "ce4158e5b934917c7bb03d74b80506191a4b90a5",
+      "path": "Qwen__Qwen2.5-32B-Instruct/samples_leaderboard_ifeval_2024-09-19T12-58-54.557932.jsonl"
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/Qwen__Qwen2.5-3B-Instruct-details",
+      "revision": "f5b005e407b8546e16de9349a82bbd40b0133abe",
+      "path": "Qwen__Qwen2.5-3B-Instruct/samples_leaderboard_ifeval_2024-09-19T10-05-30.339220.jsonl"
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/Qwen__Qwen2.5-7B-Instruct-details",
+      "revision": "98dea3336d741d4433976eeaf9e5125f39c45d5b",
+      "path": "Qwen__Qwen2.5-7B-Instruct/samples_leaderboard_ifeval_2024-09-19T08-24-07.576642.jsonl"
+    },
+    {
+      "model": "google/gemma-2-2b-it",
+      "hub_dataset": "open-llm-leaderboard/google__gemma-2-2b-it-details",
+      "revision": "be3e66fcb98cfbac9cac97150c7f84fbe603126c",
+      "path": "gg-hf__gemma-2-2b-it/samples_leaderboard_ifeval_2024-07-29T14-30-54.049834.jsonl"
+    },
+    {
+      "model": "google/gemma-2-9b-it",
+      "hub_dataset": "open-llm-leaderboard/google__gemma-2-9b-it-details",
+      "revision": "266b91b5514a9b8c768f2a5beb10681666bd2e40",
+      "path": "google__gemma-2-9b-it/samples_leaderboard_ifeval_2024-07-18T14-55-18.779703.jsonl"
+    },
+    {
+      "model": "meta-llama/Llama-3.2-1B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/meta-llama__Llama-3.2-1B-Instruct-details",
+      "revision": "1e5bafda0aae72d351dbc1ed542f7f63ae3080cf",
+      "path": "meta-llama__Llama-3.2-1B-Instruct/samples_leaderboard_ifeval_2024-09-23T09-44-39.710857.jsonl"
+    },
+    {
+      "model": "meta-llama/Llama-3.2-3B-Instruct",
+      "hub_dataset": "open-llm-leaderboard/meta-llama__Llama-3.2-3B-Instruct-details",
+      "revision": "1298247067f53fb3b1de7376ce5798dbeaae20b3",
+      "path": "meta-llama__Llama-3.2-3B-Instruct/samples_leaderboard_ifeval_2024-09-23T09-53-31.373398.jsonl"
+    },
+    {
+      "model": "microsoft/Phi-3.5-mini-instruct",
+      "hub_dataset": "open-llm-leaderboard/microsoft__Phi-3.5-mini-instruct-details",
+      "revision": "05bc52ace7ec07845f80cce509c9f4eb646b9e43",
+      "path": "microsoft__Phi-3.5-mini-instruct/samples_leaderboard_ifeval_2024-08-21T14-30-23.941628.jsonl"
+    }
+  ],
+  "input_guard": "All 12 files must have unique integer doc_id, expected public IFEval count of 541 and identical doc_id-keyed prompt, instruction IDs, and kwargs. Accept only bool or exact 0/1 for prompt_level_strict_acc. A missing file or mismatch stops both panels; no intersection or fallback.",
+  "panels": [
+    "primary: all unordered pairs in ascending model ID order (66)",
+    "secondary: adjacent in descending exact prompt-level total order, ties by model ID, oriented as encountered (11)"
+  ],
+  "channels": [
+    "primary: exact model totals",
+    "sensitivity: model totals rounded to tenths of a percentage point, same pair family"
+  ],
+  "comparisons": [
+    "frozen online yes/no policy",
+    "midpoint binary search, one pair at a time, manifest panel order and same endpoint stopping certificate after each answer",
+    "distribution over 257 pseudorandom fixed orders (Python Random(661247) freshly initialized per panel and channel); report min/median/max with same binary search and stop",
+    "decision-directed full paired records, earliest lower cutoff then pair ID; report records separately"
+  ],
+  "acceptance": "Independent exact McNemar p-values and full Holm vectors at alpha=0.05. Every arm must match every decision. Count answer bits, distinct queried pairs, and full records separately. Fixed-order speedup relative to median is descriptive not guaranteed. Show both wins and losses, even trivial or null result.",
+  "separation": "Worker process receives only interval bins implied by starting totals and one Boolean per requested threshold. Custodian holds item-level scores. No claim of OS sandbox or encrypted privacy. No new model inference."
+}
