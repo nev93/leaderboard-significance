@@ -59,11 +59,12 @@ for (let n = 2; n <= 12; n++) {
 console.log(`Verified ${prefixes} all-high query subsets and ${singletons} singleton certificates.`);
 
 // Paired-data witness at the archive's family size (40 comparisons).
-// Forty *disjoint* model pairs share 44 item IDs; every A has 33 correct
-// and every B has 11. The aggregate totals leave the overlap unconstrained
-// from 0 through 11, independently across pairs. Overlap 0 is high,
-// overlap 11 is low. The exact feasible maximum is below cutoff two.
-// This construction does not assert the same bound for shared-model pairs.
+// One fixed anchor A (33 correct) is compared with 40 leaf models B_j
+// (11 correct each) on the same 44 item IDs. Each leaf's overlap with A
+// can be chosen independently from 0 through 11, while A never changes.
+// Overlap 0 is high and overlap 11 is low. All feasible p-values pass
+// cutoff two. Only the 40 prespecified anchor-leaf records can be queried.
+// This is not a bound for a protocol that also queries leaf-leaf records.
 function exactMcNemar(a, b, overlap) {
   const left = a - overlap, right = b - overlap, d = left + right;
   let c = 1n, tail = 1n;
@@ -81,13 +82,23 @@ const h = exactMcNemar(a, b, 0), l = exactMcNemar(a, b, 11);
 check(gt(h, { num: 1n, den: 800n }), 'high must fail threshold one');
 check(!gt(h, { num: 1n, den: 780n }), 'high must pass threshold two');
 check(!gt(l, { num: 1n, den: 800n }), 'low must pass threshold one');
+const setA = new Set(Array.from({ length: a }, (_, j) => j));
+const leaf = overlap => new Set([...Array.from({ length: overlap }, (_, j) => j),
+                                ...Array.from({ length: b - overlap }, (_, j) => a + j)]);
 for (let overlap = 0; overlap <= b; overlap++) {
-  const setA = new Set(Array.from({ length: a }, (_, j) => j));
-  const setB = new Set([...Array.from({ length: overlap }, (_, j) => j),
-                        ...Array.from({ length: b - overlap }, (_, j) => a + j)]);
+  const setB = leaf(overlap);
   check(setA.size === a && setB.size === b && Math.max(...setB) < 44, 'same margins/items');
   check([...setB].filter(j => setA.has(j)).length === overlap, 'attainable overlap');
   const p = exactMcNemar(a, b, overlap);
   check(!gt(p, h) && !gt(l, p), 'exact range from the same margins');
 }
-console.log(`Exact paired witness: ${n} disjoint comparisons, one-record certificate, randomized lower bound ${(n + 1)/2} queries.`);
+for (let witness = -1; witness < n; witness++) {
+  const leaves = Array.from({ length: n }, (_, j) => leaf(j === witness ? b : 0));
+  for (let j = 0; j < leaves.length; j++) {
+    const overlap = [...leaves[j]].filter(item => setA.has(item)).length;
+    const p = exactMcNemar(setA.size, leaves[j].size, overlap);
+    check(gt(p, {num: 1n, den: 800n}) === (j !== witness),
+          `same anchored run, witness=${witness}, leaf=${j}`);
+  }
+}
+console.log(`Exact paired witness: ${n} comparisons sharing one anchor, one-record certificate, randomized lower bound ${(n + 1)/2} queries.`);
