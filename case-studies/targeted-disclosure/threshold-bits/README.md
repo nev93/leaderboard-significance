@@ -1,5 +1,7 @@
 # Auditing a leaderboard with yes/no answers
 
+**New frozen test:** [Two fresh HELM MMLU panels](helm-mmlu/) reproduced all 132 full-family decisions with 85 yes/no answers versus 446 for the declared fixed order. On adjacent ranks the method tied the best sampled fixed order.
+
 **Question.** Starting only from public model totals, can an auditor reproduce Holm's complete reject/hold vector without receiving any paired outcome counts or exact p-values?
 
 **Archive result.** On the existing eight families of 40 comparisons, a fixed threshold policy reproduced all 320 decisions with 43 yes/no answers starting from exact totals. On the same archive starting from tenths-of-a-percentage-point scores it took 59. For the four near-rank families alone: 4 and 15. **Separate transfer check:** after selecting the policy on that archive, the unchanged policy matched all 28 decisions (24 rejections) on the repository's Stanford HELM Lite cohort with four yes/no answers, versus 13 for a fixed-order binary-search baseline with the same stop rule. The cohort was already used for the previous full-record study; this is a cross-archive replay, not a prospective or blind replication.
