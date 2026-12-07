@@ -1,0 +1,109 @@
+{
+  "strategyqa": {
+    "gemma3_12b": {
+      "flips": 12,
+      "changed_decisions": [
+        [
+          "gemma3_12b",
+          "gpt35_turbo"
+        ]
+      ]
+    },
+    "gemma3_27b": {
+      "flips": 4,
+      "changed_decisions": [
+        [
+          "gemma3_27b",
+          "gpt5_1"
+        ]
+      ]
+    },
+    "gpt35_turbo": {
+      "flips": 6,
+      "changed_decisions": [
+        [
+          "gpt35_turbo",
+          "qwen3_32b"
+        ]
+      ]
+    },
+    "gpt5": {
+      "flips": 3,
+      "changed_decisions": [
+        [
+          "gpt5",
+          "gpt5_2"
+        ]
+      ]
+    },
+    "gpt5_1": {
+      "flips": 4,
+      "changed_decisions": [
+        [
+          "gemma3_27b",
+          "gpt5_1"
+        ],
+        [
+          "gpt5_1",
+          "gpt_4o"
+        ]
+      ]
+    },
+    "gpt5_2": {
+      "flips": 3,
+      "changed_decisions": [
+        [
+          "gpt5",
+          "gpt5_2"
+        ]
+      ]
+    },
+    "gpt_4o": {
+      "flips": 8,
+      "changed_decisions": [
+        [
+          "gpt5_2",
+          "gpt_4o"
+        ]
+      ]
+    },
+    "qwen3_32b": {
+      "flips": 6,
+      "changed_decisions": [
+        [
+          "gpt35_turbo",
+          "qwen3_32b"
+        ]
+      ]
+    }
+  },
+  "svamp": {
+    "gemma3_27b": {
+      "flips": 4,
+      "changed_decisions": [
+        [
+          "gemma3_27b",
+          "qwen3_32b"
+        ]
+      ]
+    },
+    "gpt_4o": {
+      "flips": 2,
+      "changed_decisions": [
+        [
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      ]
+    },
+    "qwen3_32b": {
+      "flips": 2,
+      "changed_decisions": [
+        [
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      ]
+    }
+  }
+}

@@ -9,6 +9,8 @@ An exploratory replay on two datasets released with [Google DeepMind's ProEval p
 
 The primary result is negative: without target totals, both orderings required nearly all items. In the separate exact-totals simulation, source disagreement beat all 32 seeded random orders on both panels. Those totals already summarize all target outcomes. This result concerns disclosure of existing item records, not a reduction in inference or data collection. Two selected panels, no claim of statistical significance against random ordering or a winning policy on other archives.
 
+[Selective-precision follow-up](SELECTIVE.md): on SVAMP the adaptive verifier needed only 3 of 8 exact model totals, while StrategyQA needed all 8 at the specified row budget. Feasible counterfactual completions show which totals are necessary.
+
 ## Protocol
 
 One query reveals binary outcomes of eight target models on one item. The ordering rule was fixed before inspecting the target outcomes. It computes the item order using only disagreement of eight disjoint source models on those items. Source and target rosters were set by the documented model names, splitting the list after sorting lexicographically. The protocol reports all 28 target-pair decisions per panel. It uses the archived binary labels as provided, not raw responses, model reasoning, or a re-evaluation of ProEval's estimator.

@@ -1,0 +1,233 @@
+{
+  "lock_sha256": "2f5d1463d303931a4aee016b40bb218830c87dbb966086be29454717083a48f6",
+  "outcomes": {
+    "strategyqa": [
+      {
+        "rows": 1274,
+        "oracle_min": 8,
+        "num_optimal_subsets": 1,
+        "greedy": 8,
+        "greedy_models": [
+          "gpt5_1",
+          "gemma3_27b",
+          "gpt_4o",
+          "gemma3_12b",
+          "gpt35_turbo",
+          "qwen3_32b",
+          "gpt5",
+          "gpt5_2"
+        ],
+        "lex": 8,
+        "random_median": 8.0,
+        "random_min": 8,
+        "random_max": 8,
+        "optimal_subset": [
+          "gemma3_12b",
+          "gemma3_27b",
+          "gpt35_turbo",
+          "gpt5",
+          "gpt5_1",
+          "gpt5_2",
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      },
+      {
+        "rows": 1355,
+        "oracle_min": 8,
+        "num_optimal_subsets": 1,
+        "greedy": 8,
+        "greedy_models": [
+          "gpt5_1",
+          "gemma3_27b",
+          "gpt5_2",
+          "gpt5",
+          "gpt_4o",
+          "gemma3_12b",
+          "gpt35_turbo",
+          "qwen3_32b"
+        ],
+        "lex": 8,
+        "random_median": 8.0,
+        "random_min": 8,
+        "random_max": 8,
+        "optimal_subset": [
+          "gemma3_12b",
+          "gemma3_27b",
+          "gpt35_turbo",
+          "gpt5",
+          "gpt5_1",
+          "gpt5_2",
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      },
+      {
+        "rows": 1437,
+        "oracle_min": 8,
+        "num_optimal_subsets": 1,
+        "greedy": 8,
+        "greedy_models": [
+          "gpt5_1",
+          "gemma3_27b",
+          "gpt5_2",
+          "gpt5",
+          "gpt_4o",
+          "gemma3_12b",
+          "gpt35_turbo",
+          "qwen3_32b"
+        ],
+        "lex": 8,
+        "random_median": 8.0,
+        "random_min": 8,
+        "random_max": 8,
+        "optimal_subset": [
+          "gemma3_12b",
+          "gemma3_27b",
+          "gpt35_turbo",
+          "gpt5",
+          "gpt5_1",
+          "gpt5_2",
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      },
+      {
+        "rows": 1519,
+        "oracle_min": 8,
+        "num_optimal_subsets": 1,
+        "greedy": 8,
+        "greedy_models": [
+          "gpt5_1",
+          "gemma3_27b",
+          "gpt5_2",
+          "gpt5",
+          "gpt_4o",
+          "gpt35_turbo",
+          "gemma3_12b",
+          "qwen3_32b"
+        ],
+        "lex": 8,
+        "random_median": 8.0,
+        "random_min": 8,
+        "random_max": 8,
+        "optimal_subset": [
+          "gemma3_12b",
+          "gemma3_27b",
+          "gpt35_turbo",
+          "gpt5",
+          "gpt5_1",
+          "gpt5_2",
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      },
+      {
+        "rows": 1601,
+        "oracle_min": 0,
+        "num_optimal_subsets": 1,
+        "greedy": 0,
+        "greedy_models": [],
+        "lex": 0,
+        "random_median": 0.0,
+        "random_min": 0,
+        "random_max": 0,
+        "optimal_subset": []
+      }
+    ],
+    "svamp": [
+      {
+        "rows": 272,
+        "oracle_min": 3,
+        "num_optimal_subsets": 1,
+        "greedy": 3,
+        "greedy_models": [
+          "gemma3_27b",
+          "gpt_4o",
+          "qwen3_32b"
+        ],
+        "lex": 8,
+        "random_median": 7.0,
+        "random_min": 3,
+        "random_max": 8,
+        "optimal_subset": [
+          "gemma3_27b",
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      },
+      {
+        "rows": 378,
+        "oracle_min": 3,
+        "num_optimal_subsets": 1,
+        "greedy": 3,
+        "greedy_models": [
+          "gemma3_27b",
+          "gpt_4o",
+          "qwen3_32b"
+        ],
+        "lex": 8,
+        "random_median": 7.0,
+        "random_min": 3,
+        "random_max": 8,
+        "optimal_subset": [
+          "gemma3_27b",
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      },
+      {
+        "rows": 485,
+        "oracle_min": 3,
+        "num_optimal_subsets": 1,
+        "greedy": 3,
+        "greedy_models": [
+          "gemma3_27b",
+          "gpt_4o",
+          "qwen3_32b"
+        ],
+        "lex": 8,
+        "random_median": 7.0,
+        "random_min": 3,
+        "random_max": 8,
+        "optimal_subset": [
+          "gemma3_27b",
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      },
+      {
+        "rows": 592,
+        "oracle_min": 3,
+        "num_optimal_subsets": 1,
+        "greedy": 3,
+        "greedy_models": [
+          "gemma3_27b",
+          "gpt_4o",
+          "qwen3_32b"
+        ],
+        "lex": 8,
+        "random_median": 7.0,
+        "random_min": 3,
+        "random_max": 8,
+        "optimal_subset": [
+          "gemma3_27b",
+          "gpt_4o",
+          "qwen3_32b"
+        ]
+      },
+      {
+        "rows": 699,
+        "oracle_min": 0,
+        "num_optimal_subsets": 1,
+        "greedy": 0,
+        "greedy_models": [],
+        "lex": 0,
+        "random_median": 0.0,
+        "random_min": 0,
+        "random_max": 0,
+        "optimal_subset": []
+      }
+    ]
+  }
+}

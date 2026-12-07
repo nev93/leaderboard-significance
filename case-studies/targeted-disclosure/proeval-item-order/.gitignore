@@ -1,3 +1,5 @@
 *.csv
 __pycache__/
 result.json
+selective_result.json
+joint_result.json

@@ -1,0 +1,10 @@
+{
+ "status":"same two known public panels; exploratory follow-up, fixed before selectively unrounding models",
+ "rounding":"nearest whole percentage point with ties up, compared to exact correct count",
+ "prefix_rule":"use frozen source disagreement order and two earlier observed endpoints; exact-to-coarse interpolations at q=0,.25,.5,.75,1 rounded down",
+ "endpoints":{"strategyqa":[1274,1601],"svamp":[272,699]},
+ "primary":"midpoint for each dataset; minimize number of exact target totals in hindsight subject to an exact rectangular Holm certificate; enumerate every subset",
+ "online":"at the same rows compare lex model order, 32 fixed seeded model orders, and greedy reveal looking one request ahead: pick smallest worst ambiguity count over its current possible whole totals; ties smallest equally weighted mean count then model index. Use nothing beyond rounded totals, the fixed labeled prefix, and true counts already explicitly requested.",
+ "decision":"all 28 exact McNemar Holm endpoints at alpha=1/20; compare to full-data oracle; report every budget including all eight/no savings",
+ "scope":"record and aggregate request counts reported separately, no arbitrary conversion to model cost or privacy guarantee"
+}
