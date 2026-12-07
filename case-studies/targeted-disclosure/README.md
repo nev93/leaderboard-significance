@@ -9,6 +9,8 @@ These are two different information settings replayed on the same eight families
 
 A [separate Stanford HELM Lite replay](helm-lite-replay/) used 3 exact requests versus 28 fixed-order for all 28 decisions (median 23 across 1,000 fixed random orders). This is one additional archived family, with a metadata-matched cohort.
 
+A [replay on two ProEval panels](proeval-item-order/) asks a different question: when can the order of disclosed item records help? Without exact target totals it offered no median savings; with those totals it reduced item requests on both constructed disclosure simulations.
+
 ## Decision rule
 With each p-value in [L_i, U_i], Holm is coordinatewise monotone: decisions at the upper endpoints are guaranteed rejections and decisions absent even at the lower endpoints cannot become rejections. If the endpoint rejection sets agree, no possible p-vector inside the box changes the answer. Otherwise, ask for directional discordance counts on a pair whose membership differs at the two endpoints, preferring the lowest current lower bound. In this simulation the custodian returns the counts and the oracle-equivalent p is computed from them. The code has a defensive fallback to prevent an accidental infinite loop.
 

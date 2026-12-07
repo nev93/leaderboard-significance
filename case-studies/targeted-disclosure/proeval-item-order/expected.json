@@ -1,0 +1,56 @@
+{
+  "protocol_sha256": "548df7db123c2f22816f849138658096b848c3bd9db244ee9506c5b7fac25314",
+  "bounds_tests": 10388,
+  "results": {
+    "strategyqa": {
+      "items": 1603,
+      "full_holm_rejections": 22,
+      "source_order_prefix": [
+        1601,
+        1274
+      ],
+      "random_min": [
+        1600,
+        1416
+      ],
+      "random_median": [
+        1601.0,
+        1479.5
+      ],
+      "random_max": [
+        1602,
+        1538
+      ],
+      "random_at_or_below_source": [
+        28,
+        0
+      ],
+      "raw_sha256": "58d5c71732bded0a4b9ea43146e41f3408e29dc03af4245236ce52bf24975b32"
+    },
+    "svamp": {
+      "items": 700,
+      "full_holm_rejections": 18,
+      "source_order_prefix": [
+        699,
+        272
+      ],
+      "random_min": [
+        698,
+        433
+      ],
+      "random_median": [
+        699.0,
+        553.5
+      ],
+      "random_max": [
+        699,
+        654
+      ],
+      "random_at_or_below_source": [
+        32,
+        0
+      ],
+      "raw_sha256": "64e38a7b1fd26033154a1aa0912c29cf37fcaa785f48f786e5c1653ee5f02908"
+    }
+  }
+}

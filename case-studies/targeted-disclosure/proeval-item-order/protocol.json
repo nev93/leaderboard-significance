@@ -1,0 +1,9 @@
+{
+  "source_commit": "2b8fbcfb1a8262c1acccb10fa1f2d4707a2d2296",
+  "datasets": {"strategyqa": 1603, "svamp": 700},
+  "source_models": ["claude35_haiku", "claude37_sonnet", "claude45_opus", "claude45_sonnet", "gemini25_flash", "gemini25_pro", "gemini3_flash", "gemini3_pro"],
+  "target_models": ["gemma3_12b", "gemma3_27b", "gpt35_turbo", "gpt5", "gpt5_1", "gpt5_2", "gpt_4o", "qwen3_32b"],
+  "design": "Two fixed binary public historical panels chosen for backing item IDs and distinct reasoning domains. The documented 16 models are split by ASCII lexical order (not measured performance). A query reveals binary correctness of all 8 targets on one item. To choose source order, use only first eight columns of historical labels; rank items by descending min(number of source failures, source successes), tie by ascending item index. Compare to 32 uniform fixed permutations, seeds 20261207 through 20261238.",
+  "endpoint": "Minimum item-prefix length that certifies the full 28 exact two-sided McNemar Holm decisions (alpha=1/20) for all compatible completions; no target totals given in primary. Secondary include published full-panel per-target correct totals as a separate simulation. Verify the preceding prefix is not a certificate, and every returned decision vector matches exact exhaustive full-panel baseline. Primary reports both datasets without selecting a winner.",
+  "integrity": "Pin raw file hashes prior to parsing; unique documented dense index; every frozen target/source column present with all binary finite labels; no row filtering and no replacement. Only index and binary labels are inspected for analysis, not raw responses, prompts or reasoning. Public primary dataset, no new inference. Not a reproduction of ProEval's estimator nor a population error-control claim."
+}
