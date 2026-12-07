@@ -1,0 +1,79 @@
+{
+  "first": [
+    "01-ai_yi-34b",
+    "01-ai_yi-6b",
+    "01-ai_yi-large-preview",
+    "AlephAlpha_luminous-base",
+    "AlephAlpha_luminous-extended",
+    "AlephAlpha_luminous-supreme",
+    "ai21_j2-grande",
+    "ai21_j2-jumbo"
+  ],
+  "matched": [
+    "01-ai_yi-34b",
+    "01-ai_yi-6b",
+    "AlephAlpha_luminous-base",
+    "AlephAlpha_luminous-extended",
+    "AlephAlpha_luminous-supreme",
+    "ai21_j2-grande",
+    "ai21_j2-jumbo",
+    "cohere_command"
+  ],
+  "objects": {
+    "01-ai_yi-34b": {
+      "generation": "1781128869984014",
+      "sha256": "6c4c5a5facf992cd0e142a9a4714e4c6cbca159ff0b75b1cb10967caf9da123c",
+      "size": 1659,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-34b/run_spec.json?generation=1781128869984014"
+    },
+    "01-ai_yi-6b": {
+      "generation": "1781128870320092",
+      "sha256": "f495afabae380e0b74a4ede783389cf607a2b518aa40e204a66a81ac1ad7cae2",
+      "size": 1656,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-6b/run_spec.json?generation=1781128870320092"
+    },
+    "01-ai_yi-large-preview": {
+      "generation": "1781129359051093",
+      "sha256": "00ef9825186245316480a984a182589dc99915cab398e480e630324a20be9316",
+      "size": 2002,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-large-preview/run_spec.json?generation=1781129359051093"
+    },
+    "AlephAlpha_luminous-base": {
+      "generation": "1781128869966685",
+      "sha256": "039f5d68514a7303becc411a371e7cde750dac2fdd6313d92740757a8f467989",
+      "size": 1692,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-base/run_spec.json?generation=1781128869966685"
+    },
+    "AlephAlpha_luminous-extended": {
+      "generation": "1781128870546047",
+      "sha256": "98a1eca2c86d77898c939b9224da990ed2c5cee5cb57bdbbc22d31f9bc27b633",
+      "size": 1704,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-extended/run_spec.json?generation=1781128870546047"
+    },
+    "AlephAlpha_luminous-supreme": {
+      "generation": "1781128870794703",
+      "sha256": "c1c2cbe4a99ffd834cd50b3bdf0f62ab1749866c9e1b87876a736408d5ca2a43",
+      "size": 1701,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-supreme/run_spec.json?generation=1781128870794703"
+    },
+    "ai21_j2-grande": {
+      "generation": "1781128870579737",
+      "sha256": "4bc2af6cc10bcadc229a8a271241bd0438b4b3a02979df6c2271d1f3681dc54c",
+      "size": 1662,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_j2-grande/run_spec.json?generation=1781128870579737"
+    },
+    "ai21_j2-jumbo": {
+      "generation": "1781128871755377",
+      "sha256": "1bbcf11b11aeb57bec7daddafba33b07ae784734851c832e106278d8d47604d2",
+      "size": 1659,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_j2-jumbo/run_spec.json?generation=1781128871755377"
+    },
+    "cohere_command": {
+      "generation": "1781128872474556",
+      "sha256": "7a8589960383d4425fab9d9c8b362bd92f1c2d68c0f2023f5980eb6dced38715",
+      "size": 1662,
+      "url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dcohere_command/run_spec.json?generation=1781128872474556"
+    }
+  },
+  "source": "Stanford CRFM HELM Lite release v1.13.0, OpenBookQA multiple_choice_joint"
+}
