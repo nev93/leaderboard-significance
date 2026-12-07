@@ -1,5 +1,13 @@
 # leaderboard-significance
 
+## How much evidence does it take to verify a leaderboard?
+
+Two frozen HELM MMLU replays reproduced all **132 Holm-adjusted decisions** with **85 yes/no answers**, versus **446 in the declared fixed order** and **117 for the best additional adaptive policy tested afterward**.
+
+[Run the replay](case-studies/targeted-disclosure/threshold-bits/helm-mmlu/) · [See exactly where the method fails](case-studies/targeted-disclosure/threshold-bits/adaptive-redteam/)
+
+The 85 counts answers, not total communication or model compute. On the adjacent-rank families, the policy tied the best sampled fixed order. In a synthetic score table, reversing the input order changed the same 40 decisions from 820 answers to 40.
+
 ## Audit a leaderboard without publishing every prediction
 
 Starting from exact score totals, an adaptive audit recovered the same Holm-adjusted decisions as full disclosure across **320 archived comparisons**, after requesting **33 paired disagreement summaries**. A fixed-order baseline with the same stopping rule needed **149**. A separate exact-arithmetic replay checked the decisions and stopping certificates.
@@ -38,7 +46,7 @@ Look for `n_top: 37`, `adjacent_supported_unadjusted: 1`, and `could_be_first: 9
 
 ## Case study: the public PLE dev leaderboard and the harness effect (post-hoc, DEVIATIONS.md entry 15)
 
-[`case-studies/ple/`](case-studies/ple/README.md) applies the paired, small-cluster and wild-bootstrap tools to the 29-task dev board of Physical-Engineering's Last Exam, from public per-task tables (predictions stamped first: [`PREREG-ADDENDUM-4-PLE.md`](PREREG-ADDENDUM-4-PLE.md)). Hy4 (34.9) leads the next two entries by 7.1 and 7.6 points (95% intervals [0.8, 13.5] and [0.2, 15.1]), but the gaps are fragile and do not pass the pre-stated deny-by-default rule; no adjacent rank below it is distinguishable. The harness moves a model's score by −12.1 to +5.5 points and reverses the order of two models (difference of differences +16.8, p = 0.0001); on the official 56-task board the model × harness interaction replicates on disjoint tasks (r = 0.82). Code AI-written, as everywhere here.
+[`case-studies/ple/`](case-studies/ple/README.md) applies the paired, small-cluster and wild-bootstrap tools to the 29-task dev board of Physical-Engineering's Last Exam, from public per-task tables (predictions stamped first: [`PREREG-ADDENDUM-4-PLE.md`](PREREG-ADDENDUM-4-PLE.md)). Hy4 (34.9) leads the next two entries by 7.1 and 7.6 points (95% intervals [0.8, 13.5] and [0.2, 15.1]), but the gaps are fragile and do not pass the pre-stated deny-by-default rule; no adjacent rank below it is distinguishable. The published runs differ by −12.1 to +5.5 points between harness configurations and reverse the order of two models. The model-by-harness interaction correlates across the disjoint dev and test tasks (r = 0.82); provider and run configuration also vary, so the comparison does not isolate the harness. Code AI-written, as everywhere here.
 
 ## Held-out decisions, small-cluster intervals and a crossed-design check (post-hoc: DEVIATIONS.md entries 12–13)
 
