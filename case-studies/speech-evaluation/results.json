@@ -1,0 +1,71 @@
+{
+  "public_report_directions": [
+    "de>en",
+    "en>ar",
+    "en>cs",
+    "en>hi",
+    "en>ja",
+    "en>ko",
+    "en>pt",
+    "es>en",
+    "fr>en",
+    "id>en",
+    "ru>en",
+    "zh>en"
+  ],
+  "requested_directions_not_listed": [
+    "pl>en",
+    "en>pl",
+    "sv>en",
+    "en>sv"
+  ],
+  "public_pooled_latency_3_5_then_4_seconds": {
+    "initial": [
+      3.2,
+      1.83
+    ],
+    "ongoing": [
+      4.0,
+      4.81
+    ]
+  },
+  "synthetic_controls": {
+    "149 clean per direction": "ILLUSTRATIVE_GATE_CLEAR",
+    "148 clean per direction": "HOLD",
+    "known row missing": "NOT_EVALUABLE",
+    "duplicate session": "NOT_EVALUABLE",
+    "unrepresentative source design": "NOT_EVALUABLE",
+    "completion": "HOLD",
+    "lag_ms": "HOLD",
+    "critical_error": "HOLD",
+    "setup": "NOT_EVALUABLE",
+    "ref": "NOT_EVALUABLE",
+    "start_ms": "NOT_EVALUABLE"
+  },
+  "single_global_claim_sessions_per_direction": 149,
+  "four_simultaneous_separate_claims_bonferroni_per_direction": 217,
+  "fleurs_metadata_preflight": {
+    "recordings_distinct_ids_ids_recorded_multiple_times": {
+      "en_us": [
+        647,
+        350,
+        297
+      ],
+      "pl_pl": [
+        758,
+        330,
+        273
+      ],
+      "sv_se": [
+        759,
+        341,
+        285
+      ]
+    },
+    "matched_underlying_sentence_ids": {
+      "en_pl": 330,
+      "en_sv": 341,
+      "all_three": 322
+    }
+  }
+}

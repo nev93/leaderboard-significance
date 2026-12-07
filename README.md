@@ -17,6 +17,8 @@ A **replication**, pre-registered for its core analyses, of paired-resolution au
 
 A [read-only SuperLim coverage check](case-studies/superlim-coverage/) shows how to distinguish missing scores from valid zero scores, and why two published averages need not measure the same tasks.
 
+A [speech translation evidence check](case-studies/speech-evaluation/) matches **322 test sentence IDs** across English, Polish and Swedish, then replays a decision rule that does not let faster startup hide slower ongoing translation or missing attempts. It does not measure live product quality.
+
 ## Start here: how much of the ranking is resolved?
 
 Among 37 high-ranked models with public per-item scores, **1 of 36 adjacent pairs** passed an unadjusted 5% test on the six-benchmark average. Nine models could not be excluded from first place by the rank-set procedure. This describes the archived sample, not all models, and failure to resolve a pair is not evidence of a tie.
