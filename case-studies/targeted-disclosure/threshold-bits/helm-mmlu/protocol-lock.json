@@ -1,0 +1,308 @@
+{
+  "initial_blocked": "The frozen IFEval plan failed acquisition; all 12 endpoints required authentication, so zero outcome files were obtained. No replacement was made within IFEval.",
+  "freeze": "This new HELM family and cohort are locked before downloading scenario states or outcomes. Screen every model appearing in both subjects (initial metadata-only 22-model screen had no group of eight; no outcome files were fetched). Match on run-spec protocol hashes within each subject, ignoring model and deployment only. Take up to first 12 models from largest common cohort, ties by list order; minimum eight.",
+  "source_release": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/releases/v1.13.0/runs_to_run_suites.json",
+  "source_sha256": "37b60376a0e7b1427965d0b71d6a4704693f14a5179552dddd9d5ec96de66ed6",
+  "subjects": [
+    "abstract_algebra",
+    "econometrics"
+  ],
+  "roster": {
+    "abstract_algebra": [
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=ai21_jamba-1.5-large",
+        "model": "ai21_jamba-1.5-large",
+        "spec_generation": "1781129483299335",
+        "spec_digest": "9825cd63a6286972874bdbbd0a19dfd2ad5c858014ac6fe643c0e9cb0789226b",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-large",
+        "objects": {
+          "scenario_state.json": "1781129483233471",
+          "per_instance_stats.json": "1781129482760476"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=ai21_jamba-1.5-mini",
+        "model": "ai21_jamba-1.5-mini",
+        "spec_generation": "1781129482794478",
+        "spec_digest": "f4f0221bed71ee62ff87666ec851725d1eeb5f8cedfb5b01b9c1da4b8480a0e3",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-mini",
+        "objects": {
+          "scenario_state.json": "1781129482752268",
+          "per_instance_stats.json": "1781129482798883"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=ai21_jamba-instruct",
+        "model": "ai21_jamba-instruct",
+        "spec_generation": "1781129427804904",
+        "spec_digest": "ab901d99088dcbfdfe5599399b2b2c3dcb79a5c9ecf345e5e1d1ddfd629e64be",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-instruct",
+        "objects": {
+          "scenario_state.json": "1781129427796210",
+          "per_instance_stats.json": "1781129427825524"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.0-pro-002",
+        "model": "google_gemini-1.0-pro-002",
+        "spec_generation": "1781129376454045",
+        "spec_digest": "9e42729f4de74b92ed130a324a1aa64dd55268c8bfcae314388d5f0e89254663",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.0-pro-002",
+        "objects": {
+          "scenario_state.json": "1781129376556655",
+          "per_instance_stats.json": "1781129376523524"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.5-flash-001",
+        "model": "google_gemini-1.5-flash-001",
+        "spec_generation": "1781129376981373",
+        "spec_digest": "d1c4c74abf2e89dff5aa2975684c4fe0c0da119a5d5438c99f5ac15425802060",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-001",
+        "objects": {
+          "scenario_state.json": "1781129377695287",
+          "per_instance_stats.json": "1781129376548421"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.5-flash-002",
+        "model": "google_gemini-1.5-flash-002",
+        "spec_generation": "1781129099797019",
+        "spec_digest": "1a03c1d06420ed2b9de47bdf3eb05e2a703f90e4617f01b1fc324e0f38c1db3f",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-002",
+        "objects": {
+          "scenario_state.json": "1781129100079828",
+          "per_instance_stats.json": "1781129099569185"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.5-pro-001",
+        "model": "google_gemini-1.5-pro-001",
+        "spec_generation": "1781129377566661",
+        "spec_digest": "3e086baeab00c038b58b19cf8701eb8fb4a6e631d9df34d0c6c7ee42783242c3",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-001",
+        "objects": {
+          "scenario_state.json": "1781129377764650",
+          "per_instance_stats.json": "1781129377738975"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.5-pro-002",
+        "model": "google_gemini-1.5-pro-002",
+        "spec_generation": "1781129100232569",
+        "spec_digest": "311d3ff10cb94d103ee22c8aedea592725780234f9dbfd74eaa9a71b6bc336df",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-002",
+        "objects": {
+          "scenario_state.json": "1781129100072406",
+          "per_instance_stats.json": "1781129100467166"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemma-2-27b-it",
+        "model": "google_gemma-2-27b-it",
+        "spec_generation": "1781129427764726",
+        "spec_digest": "62eb686c563a4b5e6d453d2b13a68c5947bdb886a18683050f21f710e050f462",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-27b-it",
+        "objects": {
+          "scenario_state.json": "1781129427738359",
+          "per_instance_stats.json": "1781129427561825"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemma-2-9b-it",
+        "model": "google_gemma-2-9b-it",
+        "spec_generation": "1781129427803157",
+        "spec_digest": "3d0af8c73da86d609635063f3291483f28e75a1a2a5f9668da533dc0eb52f5f7",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-9b-it",
+        "objects": {
+          "scenario_state.json": "1781129430075118",
+          "per_instance_stats.json": "1781129427752370"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=meta_llama-3.1-405b-instruct-turbo",
+        "model": "meta_llama-3.1-405b-instruct-turbo",
+        "spec_generation": "1781129460238765",
+        "spec_digest": "b1e58f3402fed0cfecf6bbb53e8a2901e4caa5937893503927f4fbbe8c0bda0f",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-405b-instruct-turbo",
+        "objects": {
+          "scenario_state.json": "1781129460347376",
+          "per_instance_stats.json": "1781129460237932"
+        }
+      },
+      {
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=meta_llama-3.1-70b-instruct-turbo",
+        "model": "meta_llama-3.1-70b-instruct-turbo",
+        "spec_generation": "1781129460296325",
+        "spec_digest": "837937b2ea857cecd3c8fdbb9d1063de9ae6091552baaed2c4ce3cdada75789f",
+        "key": "6d880ee18802953996cfe1da289a39b77ce24ebf001289e36b05b0a688e7b8d0",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-70b-instruct-turbo",
+        "objects": {
+          "scenario_state.json": "1781129460345594",
+          "per_instance_stats.json": "1781129460243049"
+        }
+      }
+    ],
+    "econometrics": [
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=ai21_jamba-1.5-large",
+        "model": "ai21_jamba-1.5-large",
+        "spec_generation": "1781129485296157",
+        "spec_digest": "32da3fbd6ff9f5bfd427b6a1009e79498cb3a288f5b0c0d24f15a189f075a4b9",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-large",
+        "objects": {
+          "scenario_state.json": "1781129485227876",
+          "per_instance_stats.json": "1781129485533438"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=ai21_jamba-1.5-mini",
+        "model": "ai21_jamba-1.5-mini",
+        "spec_generation": "1781129485004025",
+        "spec_digest": "fc4d390cf9efe8dda4d8ff4e589538572b865dd40b90d72ed292108bc2ae090f",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-mini",
+        "objects": {
+          "scenario_state.json": "1781129485290889",
+          "per_instance_stats.json": "1781129485224482"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=ai21_jamba-instruct",
+        "model": "ai21_jamba-instruct",
+        "spec_generation": "1781129433295983",
+        "spec_digest": "0e0737b8601b2235a77c1ac82deccc4d457b6c20995b6e098a727e4cd48c631b",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-instruct",
+        "objects": {
+          "scenario_state.json": "1781129433307853",
+          "per_instance_stats.json": "1781129433296591"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.0-pro-002",
+        "model": "google_gemini-1.0-pro-002",
+        "spec_generation": "1781129380479703",
+        "spec_digest": "e74b64d1974c8a7ec9a937090a06d7a7f642c1b6ae4e7a8bb476b0a29d867977",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.0-pro-002",
+        "objects": {
+          "scenario_state.json": "1781129380496962",
+          "per_instance_stats.json": "1781129380081924"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.5-flash-001",
+        "model": "google_gemini-1.5-flash-001",
+        "spec_generation": "1781129380559266",
+        "spec_digest": "a4418e7054ae936813f35bc365bd073f41a9026b44e96247199a91b6cdb52dbe",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-001",
+        "objects": {
+          "scenario_state.json": "1781129380800443",
+          "per_instance_stats.json": "1781129380568711"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.5-flash-002",
+        "model": "google_gemini-1.5-flash-002",
+        "spec_generation": "1781129102736744",
+        "spec_digest": "bfe0feb009758fa642147d226bf5d8ef98f3bc17ff5b42380cfd5ad3afcbfc5c",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-002",
+        "objects": {
+          "scenario_state.json": "1781129102767433",
+          "per_instance_stats.json": "1781129102543291"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.5-pro-001",
+        "model": "google_gemini-1.5-pro-001",
+        "spec_generation": "1781129381228329",
+        "spec_digest": "c56cfdb5a1741594471d0b94deb5927c815eded230fdcc516c8d45ea2cdc289e",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-001",
+        "objects": {
+          "scenario_state.json": "1781129381072969",
+          "per_instance_stats.json": "1781129381299746"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.5-pro-002",
+        "model": "google_gemini-1.5-pro-002",
+        "spec_generation": "1781129103514919",
+        "spec_digest": "67fe328d1c9cb29751f099526c49d4160f600f7ad74c8e9ec7653d18623c86bb",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-002",
+        "objects": {
+          "scenario_state.json": "1781129103542998",
+          "per_instance_stats.json": "1781129104831435"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemma-2-27b-it",
+        "model": "google_gemma-2-27b-it",
+        "spec_generation": "1781129433292086",
+        "spec_digest": "bac41637ca2183e78a3f2250b3c9f0abc2ea7641363648fc02595318e6664586",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-27b-it",
+        "objects": {
+          "scenario_state.json": "1781129433291480",
+          "per_instance_stats.json": "1781129433285624"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemma-2-9b-it",
+        "model": "google_gemma-2-9b-it",
+        "spec_generation": "1781129433740997",
+        "spec_digest": "9143bf7774aa640406098299012eb849351cf8db2599e8a39a141f9aaecdd562",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-9b-it",
+        "objects": {
+          "scenario_state.json": "1781129433719740",
+          "per_instance_stats.json": "1781129433764881"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=meta_llama-3.1-405b-instruct-turbo",
+        "model": "meta_llama-3.1-405b-instruct-turbo",
+        "spec_generation": "1781129462009625",
+        "spec_digest": "eea0a76097c21c60198b6e14aaea8bf7e734e35b28a17d86a6671cd69d2458c9",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-405b-instruct-turbo",
+        "objects": {
+          "scenario_state.json": "1781129462323386",
+          "per_instance_stats.json": "1781129462060686"
+        }
+      },
+      {
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=meta_llama-3.1-70b-instruct-turbo",
+        "model": "meta_llama-3.1-70b-instruct-turbo",
+        "spec_generation": "1781129462770304",
+        "spec_digest": "67b45587d1a8fe3eb5687b3cb708cacdce4034325443626c6408e87969751f50",
+        "key": "17841f25a2fdb891f9e4ab2de2f49b9809653c606d4301727ed9cb688ad53197",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-70b-instruct-turbo",
+        "objects": {
+          "scenario_state.json": "1781129462806322",
+          "per_instance_stats.json": "1781129462959341"
+        }
+      }
+    ]
+  },
+  "input_guard": "Exact binary test exact_match from one trial; identical canonical question, references, and output mapping across all model runs within subject. Require no truncation, distinct IDs and canonical keys, expected 100 algebra and 114 econometrics cases, no post-outcome model or item exclusions. If either fails, report that panel as blocked and preserve other passing panel.",
+  "policy": "Unmodified check.py at 8992699b4fed438b9b9b1a6d4b1d9d4dd6556353 style next through an interval-and-bit worker process; independently validate full p values and all outputs.",
+  "report": "Reuse IFEval locked comparison and reporting protocol: all unordered model pairs primary, exact-score rank neighbors secondary, exact totals primary and rounded sensitivity. Fixed binary manifest order and 257 seeded orders, decision-directed full-record comparison in separate units. Report all complete panels and failures; no new model runs.",
+  "model_screen_sha256": "b262b98979f1b45dbbd899a0eb5ec2b563dcd8a24353b814c73a540edea9feed"
+}
