@@ -1,0 +1,343 @@
+{
+  "identity": "Record each object generation and SHA-256 before parsing outcomes; preserve replay bytes locally, publish manifests/code or permitted aggregates only, not source rows. Oracle supplies each policy only declared input fields. Independently replay transcript and compare to full reference.",
+  "integrity": "No intersecting, dropping or replacing items or models. Match canonical question and ordered references/options (roles and correctness); audit per-run ID-to-key mapping, split, evaluation protocol & train trial; reject missing/multiple binary values, differing coverage, differing settings changing the scoring target, ambiguous joins. Full rendered prompts may differ by model-specific wrapping; record and audit protocol, not byte equality as a proxy.",
+  "metadata_sha256": "37b60376a0e7b1427965d0b71d6a4704693f14a5179552dddd9d5ec96de66ed6",
+  "metadata_url": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/releases/v1.13.0/runs_to_run_suites.json",
+  "metric": "exact_match; test split; required exactly 500 distinct items with one binary measurement per model per key",
+  "pairs": [
+    [
+      "01-ai_yi-34b",
+      "01-ai_yi-6b"
+    ],
+    [
+      "01-ai_yi-34b",
+      "AlephAlpha_luminous-base"
+    ],
+    [
+      "01-ai_yi-34b",
+      "AlephAlpha_luminous-extended"
+    ],
+    [
+      "01-ai_yi-34b",
+      "AlephAlpha_luminous-supreme"
+    ],
+    [
+      "01-ai_yi-34b",
+      "ai21_j2-grande"
+    ],
+    [
+      "01-ai_yi-34b",
+      "ai21_j2-jumbo"
+    ],
+    [
+      "01-ai_yi-34b",
+      "cohere_command"
+    ],
+    [
+      "01-ai_yi-6b",
+      "AlephAlpha_luminous-base"
+    ],
+    [
+      "01-ai_yi-6b",
+      "AlephAlpha_luminous-extended"
+    ],
+    [
+      "01-ai_yi-6b",
+      "AlephAlpha_luminous-supreme"
+    ],
+    [
+      "01-ai_yi-6b",
+      "ai21_j2-grande"
+    ],
+    [
+      "01-ai_yi-6b",
+      "ai21_j2-jumbo"
+    ],
+    [
+      "01-ai_yi-6b",
+      "cohere_command"
+    ],
+    [
+      "AlephAlpha_luminous-base",
+      "AlephAlpha_luminous-extended"
+    ],
+    [
+      "AlephAlpha_luminous-base",
+      "AlephAlpha_luminous-supreme"
+    ],
+    [
+      "AlephAlpha_luminous-base",
+      "ai21_j2-grande"
+    ],
+    [
+      "AlephAlpha_luminous-base",
+      "ai21_j2-jumbo"
+    ],
+    [
+      "AlephAlpha_luminous-base",
+      "cohere_command"
+    ],
+    [
+      "AlephAlpha_luminous-extended",
+      "AlephAlpha_luminous-supreme"
+    ],
+    [
+      "AlephAlpha_luminous-extended",
+      "ai21_j2-grande"
+    ],
+    [
+      "AlephAlpha_luminous-extended",
+      "ai21_j2-jumbo"
+    ],
+    [
+      "AlephAlpha_luminous-extended",
+      "cohere_command"
+    ],
+    [
+      "AlephAlpha_luminous-supreme",
+      "ai21_j2-grande"
+    ],
+    [
+      "AlephAlpha_luminous-supreme",
+      "ai21_j2-jumbo"
+    ],
+    [
+      "AlephAlpha_luminous-supreme",
+      "cohere_command"
+    ],
+    [
+      "ai21_j2-grande",
+      "ai21_j2-jumbo"
+    ],
+    [
+      "ai21_j2-grande",
+      "cohere_command"
+    ],
+    [
+      "ai21_j2-jumbo",
+      "cohere_command"
+    ]
+  ],
+  "policy_channel": "Both get n and exact correct totals only; sole allowed query is an in-family directional count pair on these same keys. Each pair costs one. No additional pairs, response contents or item scores.",
+  "primary": "Fixed lexicographic query order versus choose among labels differing between current rectangular Holm endpoint sets by smallest current lower p bound, then lex. Both stop when endpoint decision sets equal. Compare exact reject sets with full reference. Primary endpoint fixed minus adaptive exact requests; any mismatch is invalid, zero or worse savings is negative for efficiency in this archive.",
+  "prior_lock_sha256": "7840394008d0a368a9e875eebd4ab85cef9661deaa966af4ad6c55c674c0f557",
+  "release": "v1.13.0",
+  "robustness": "Report the adaptive count alongside the distribution of costs for 1,000 deterministic seeded random fixed orders (Python seed 20261207), all using the same stopping rule; exploratory, not a p-value.",
+  "roster": [
+    {
+      "model": "01-ai_yi-34b",
+      "run": "commonsense:dataset=openbookqa,method=multiple_choice_joint,model=01-ai_yi-34b",
+      "suite": "v1.0.0",
+      "urls": {
+        "per_instance_stats.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-34b/per_instance_stats.json",
+        "run_spec.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-34b/run_spec.json",
+        "scenario_state.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-34b/scenario_state.json"
+      }
+    },
+    {
+      "model": "01-ai_yi-6b",
+      "run": "commonsense:dataset=openbookqa,method=multiple_choice_joint,model=01-ai_yi-6b",
+      "suite": "v1.0.0",
+      "urls": {
+        "per_instance_stats.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-6b/per_instance_stats.json",
+        "run_spec.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-6b/run_spec.json",
+        "scenario_state.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3D01-ai_yi-6b/scenario_state.json"
+      }
+    },
+    {
+      "model": "AlephAlpha_luminous-base",
+      "run": "commonsense:dataset=openbookqa,method=multiple_choice_joint,model=AlephAlpha_luminous-base",
+      "suite": "v1.0.0",
+      "urls": {
+        "per_instance_stats.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-base/per_instance_stats.json",
+        "run_spec.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-base/run_spec.json",
+        "scenario_state.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-base/scenario_state.json"
+      }
+    },
+    {
+      "model": "AlephAlpha_luminous-extended",
+      "run": "commonsense:dataset=openbookqa,method=multiple_choice_joint,model=AlephAlpha_luminous-extended",
+      "suite": "v1.0.0",
+      "urls": {
+        "per_instance_stats.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-extended/per_instance_stats.json",
+        "run_spec.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-extended/run_spec.json",
+        "scenario_state.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-extended/scenario_state.json"
+      }
+    },
+    {
+      "model": "AlephAlpha_luminous-supreme",
+      "run": "commonsense:dataset=openbookqa,method=multiple_choice_joint,model=AlephAlpha_luminous-supreme",
+      "suite": "v1.0.0",
+      "urls": {
+        "per_instance_stats.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-supreme/per_instance_stats.json",
+        "run_spec.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-supreme/run_spec.json",
+        "scenario_state.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3DAlephAlpha_luminous-supreme/scenario_state.json"
+      }
+    },
+    {
+      "model": "ai21_j2-grande",
+      "run": "commonsense:dataset=openbookqa,method=multiple_choice_joint,model=ai21_j2-grande",
+      "suite": "v1.0.0",
+      "urls": {
+        "per_instance_stats.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_j2-grande/per_instance_stats.json",
+        "run_spec.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_j2-grande/run_spec.json",
+        "scenario_state.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_j2-grande/scenario_state.json"
+      }
+    },
+    {
+      "model": "ai21_j2-jumbo",
+      "run": "commonsense:dataset=openbookqa,method=multiple_choice_joint,model=ai21_j2-jumbo",
+      "suite": "v1.0.0",
+      "urls": {
+        "per_instance_stats.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_j2-jumbo/per_instance_stats.json",
+        "run_spec.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_j2-jumbo/run_spec.json",
+        "scenario_state.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_j2-jumbo/scenario_state.json"
+      }
+    },
+    {
+      "model": "cohere_command",
+      "run": "commonsense:dataset=openbookqa,method=multiple_choice_joint,model=cohere_command",
+      "suite": "v1.0.0",
+      "urls": {
+        "per_instance_stats.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dcohere_command/per_instance_stats.json",
+        "run_spec.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dcohere_command/run_spec.json",
+        "scenario_state.json": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.0.0/commonsense%3Adataset%3Dopenbookqa%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dcohere_command/scenario_state.json"
+      }
+    }
+  ],
+  "screen": [
+    {
+      "eligible": true,
+      "model": "01-ai_yi-34b",
+      "run_spec_sha256": "6c4c5a5facf992cd0e142a9a4714e4c6cbca159ff0b75b1cb10967caf9da123c"
+    },
+    {
+      "eligible": true,
+      "model": "01-ai_yi-6b",
+      "run_spec_sha256": "f495afabae380e0b74a4ede783389cf607a2b518aa40e204a66a81ac1ad7cae2"
+    },
+    {
+      "eligible": false,
+      "model": "01-ai_yi-large-preview",
+      "run_spec_sha256": "00ef9825186245316480a984a182589dc99915cab398e480e630324a20be9316"
+    },
+    {
+      "eligible": true,
+      "model": "AlephAlpha_luminous-base",
+      "run_spec_sha256": "039f5d68514a7303becc411a371e7cde750dac2fdd6313d92740757a8f467989"
+    },
+    {
+      "eligible": true,
+      "model": "AlephAlpha_luminous-extended",
+      "run_spec_sha256": "98a1eca2c86d77898c939b9224da990ed2c5cee5cb57bdbbc22d31f9bc27b633"
+    },
+    {
+      "eligible": true,
+      "model": "AlephAlpha_luminous-supreme",
+      "run_spec_sha256": "c1c2cbe4a99ffd834cd50b3bdf0f62ab1749866c9e1b87876a736408d5ca2a43"
+    },
+    {
+      "eligible": true,
+      "model": "ai21_j2-grande",
+      "run_spec_sha256": "4bc2af6cc10bcadc229a8a271241bd0438b4b3a02979df6c2271d1f3681dc54c"
+    },
+    {
+      "eligible": true,
+      "model": "ai21_j2-jumbo",
+      "run_spec_sha256": "1bbcf11b11aeb57bec7daddafba33b07ae784734851c832e106278d8d47604d2"
+    },
+    {
+      "eligible": false,
+      "model": "ai21_jamba-1.5-large",
+      "run_spec_sha256": "c9931920fe89b38546bf0323b3a0e78ad00ebdfbb29ae58a3d297ee7a20cf25c"
+    },
+    {
+      "eligible": false,
+      "model": "ai21_jamba-1.5-mini",
+      "run_spec_sha256": "70e0123351af837d2b4b5a0ee885ed9d7fc9a26888a9f08b4441eb6e7e767c2a"
+    },
+    {
+      "eligible": false,
+      "model": "ai21_jamba-instruct",
+      "run_spec_sha256": "f1b54cc33818e9bcb9a3f8bc6a143c2c177e543488dffb298cf63bdca4e60783"
+    },
+    {
+      "eligible": false,
+      "model": "allenai_olmo-7b",
+      "run_spec_sha256": "a11bc50650ed83094f08d65300f01044b5b7b974e1cf9a39a49b93168cf1588d"
+    },
+    {
+      "eligible": false,
+      "model": "amazon_nova-lite-v1:0",
+      "run_spec_sha256": "6399ca2f7ba372b656cd245cb4bfd3bae5e87108c0be588e6661d93c965c435e"
+    },
+    {
+      "eligible": false,
+      "model": "amazon_nova-micro-v1:0",
+      "run_spec_sha256": "2eebd5b030b43d9e4bfa85e733af4aa6a977ffdfa192374b46572c5be154b5a5"
+    },
+    {
+      "eligible": false,
+      "model": "amazon_nova-pro-v1:0",
+      "run_spec_sha256": "ef0a9b5498b4f4d1dd1532efa49bc8afde99eb9f99c0b18e14554ee0c300d438"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-2.0",
+      "run_spec_sha256": "d3da4b64f4a86afe7fcb380a49fd814925b57232c220dc67c9426208b42e0db8"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-2.1",
+      "run_spec_sha256": "c5e0e04da62a4bd9e9acf6f7d4fa0e4d0a3045f653f8f41e413126ec5224cf8d"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-3-5-haiku-20241022",
+      "run_spec_sha256": "21c76e327eaedb575a532dc1b0a3d02d886d9c05251da2782e81540595b16bf2"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-3-5-sonnet-20240620",
+      "run_spec_sha256": "fcf361a07ba9c9865af92971a4d6451a37ce4a000d243573d05548b8540422bf"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-3-5-sonnet-20241022",
+      "run_spec_sha256": "c59c390af431dbc6aa63d14cb1e1ca261d3a2ed870f551acf99c0217f9cb3fdf"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-3-haiku-20240307",
+      "run_spec_sha256": "49a7eaebbbdaca030423886eb3343cf2ca9b50dd945a50dbb1f1badf9609eab8"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-3-opus-20240229",
+      "run_spec_sha256": "60c26ff88251f9858d249347306bd68f574f15007f7d326fa1091ce10d9edb3b"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-3-sonnet-20240229",
+      "run_spec_sha256": "c97c4eeb32f7c2b04eda9a7cc2a3cb5ab8508c983059cdc5d48c28b050874f51"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-instant-1.2",
+      "run_spec_sha256": "b2347e3fc2d2a0408f0e7d6a6dd27555a330e460168279765f8fd29ee2a4461c"
+    },
+    {
+      "eligible": false,
+      "model": "anthropic_claude-v1.3",
+      "run_spec_sha256": "05826a48aaf53bdc546ce5604c02b80a6def26ba3a42e92881189c94923efe2a"
+    },
+    {
+      "eligible": true,
+      "model": "cohere_command",
+      "run_spec_sha256": "7a8589960383d4425fab9d9c8b362bd92f1c2d68c0f2023f5980eb6dced38715"
+    }
+  ],
+  "selection": "same pinned release/scenario; include first eight ASCII-lex runs with byte-equivalent parsed scenario, metric and adapter configuration to earliest run, ignoring only model/deployment; metadata only, no post-lock substitutes",
+  "statistic": "Two-sided exact McNemar capped at one; Holm alpha=1/20 on all 28 pairs, exact arithmetic and stable lex tie order.",
+  "status": "separate metadata-matched follow-up; original trial failed integrity; no policy outputs inspected at lock"
+}

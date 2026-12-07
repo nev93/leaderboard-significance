@@ -7,6 +7,8 @@ Starting with exact correct totals but no paired discordance counts, an adaptive
 
 These are two different information settings replayed on the same eight families of forty comparisons. In the HellaSwag rank-neighbor family, **one** rejection survives Holm; starting from integer totals, the adaptive rule reveals **three** pair records to certify the full forty decisions. From rounded scores it needs 14. This is not a method for reconstructing all individual p-values or certifying all pairwise ranks. Compared with full-disclosure, the cost saved is count-record requests; latency, privacy, and evaluation cost were not measured.
 
+A [separate Stanford HELM Lite replay](helm-lite-replay/) used 3 exact requests versus 28 fixed-order for all 28 decisions (median 23 across 1,000 fixed random orders). This is one additional archived family, with a metadata-matched cohort.
+
 ## Decision rule
 With each p-value in [L_i, U_i], Holm is coordinatewise monotone: decisions at the upper endpoints are guaranteed rejections and decisions absent even at the lower endpoints cannot become rejections. If the endpoint rejection sets agree, no possible p-vector inside the box changes the answer. Otherwise, ask for directional discordance counts on a pair whose membership differs at the two endpoints, preferring the lowest current lower bound. In this simulation the custodian returns the counts and the oracle-equivalent p is computed from them. The code has a defensive fallback to prevent an accidental infinite loop.
 
