@@ -12,6 +12,8 @@ With each p-value in [L_i, U_i], Holm is coordinatewise monotone: decisions at t
 
 For the retrospective lower benchmark, take the true rejection set R, size r, of n. Any nonmember whose lower endpoint is at or below alpha/(n-r) must be revealed. Among the members, Holm requires at least k p-values at or below alpha/(n-k+1) for each k≤r. Disclosing a member helps cover consecutive positions where its true p crosses the threshold but its upper endpoint does not. Sweep the threshold positions and fill each deficit with the active intervals that extend farthest right. This interval-cover rule gives the minimum number of extra member disclosures within this rectangular certificate model. Small-case brute force is included to test it (500 generated cases through n=7). Retrospective minima are verification and a comparator, not an online operating rule.
 
+[An exact stress test](witness-search.mjs) separates finding a certificate from having one. In a constructed 40-comparison family, one exact record can certify all rejections, yet the best always-correct randomized policy needs 20.5 queries in worst-case expectation on one-witness inputs. Allowing extra leaf–leaf directional counts drops that figure to 10.5 on the same inputs; returning only p-values does not. The all-high input still requires 40. These are exact query-model results, not archive or latency measurements. Run with `node case-studies/targeted-disclosure/witness-search.mjs`.
+
 ## Replay from this repository
 
 Requires Python 3.10+, NumPy and SciPy. From the repository root:
