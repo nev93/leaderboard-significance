@@ -1,0 +1,78 @@
+{
+  "abstract_algebra": {
+    "item_count": 100,
+    "ordered_totals": [
+      53,
+      33,
+      36,
+      27,
+      58,
+      63,
+      75,
+      82,
+      44,
+      42,
+      70,
+      55
+    ],
+    "bit_count": 52,
+    "packed_hex": "ffd60020400000"
+  },
+  "econometrics": {
+    "item_count": 114,
+    "ordered_totals": [
+      70,
+      56,
+      50,
+      55,
+      70,
+      77,
+      83,
+      79,
+      73,
+      69,
+      85,
+      77
+    ],
+    "bit_count": 33,
+    "packed_hex": "fffe000000"
+  },
+  "college_chemistry": {
+    "item_count": 100,
+    "ordered_totals": [
+      55,
+      46,
+      44,
+      42,
+      60,
+      56,
+      62,
+      67,
+      53,
+      52,
+      60,
+      59
+    ],
+    "bit_count": 34,
+    "packed_hex": "e000800000"
+  },
+  "computer_security": {
+    "item_count": 100,
+    "ordered_totals": [
+      80,
+      73,
+      76,
+      69,
+      79,
+      72,
+      83,
+      85,
+      78,
+      77,
+      81,
+      80
+    ],
+    "bit_count": 5,
+    "packed_hex": "00"
+  }
+}
