@@ -4,17 +4,7 @@ The experiment asked whether the original [yes/no audit](../) could recover ever
 
 The two full comparison panels matched all **132 Holm decisions** with **85 yes/no answers**, versus **446** in the declared fixed order. An alternative adaptive policy tested afterward took **117**; see the [benchmark overview](../../../../README.md) for scope. These counts are answer bits, not model calls.
 
-## Worked example: one answer settles three decisions
-
-This is a small illustrative example, not a row from HELM. Suppose comparison A's p-value is between .005 and .012, B's between .020 and .030, and C's between .060 and .200. Their order cannot change. With Holm at 5%, the three cutoffs in order are .05/3, .025, and .05.
-
-| What the auditor knows | Decisions |
-|---|---|
-| Before asking anything | A is significant, C is not, and B is unresolved. |
-| Ask: **Is B's p-value at most .025?** Answer: yes | A and B are significant; C is not. |
-| The same question, answer: no | A is significant; B and C are not. |
-
-Either answer fixes all three decisions. There is no reason to request A's or C's exact p-value. The HELM replay below checks the same stopping principle against the full archived results.
+The four-subject extension includes these two panels. Its college chemistry replay shows [how one answer settled 20 open decisions](../helm-four-panel/#one-answer-settled-20-open-decisions).
 
 ## Archived results
 
@@ -26,6 +16,18 @@ Either answer fixes all three decisions. There is no reason to request A's or C'
 | Econometrics, adjacent ranks | 11/11 | 1 | 1 | 1 / 1 / 1 |
 
 The same 12 models were compared on 100 abstract algebra and 114 econometrics test items. All decisions, including holds, matched a separate exact, full-information computation. Starting with scores rounded to 0.1 percentage point made no difference: at these item counts each exact total has a distinct rounded score. The adjacent families overlap the full families and are not independent. There were no adjacent-rank rejections. The adaptive policy **tied the best sampled fixed order on both adjacent-rank panels**. With full paired records instead of yes/no answers, the decision-directed comparator requested 32 and 33 records on the two full families, and one each on adjacent ranks; these are different units.
+
+## Illustration: one answer resolves the last open decision
+
+This is a small illustrative example, not a row from HELM. Suppose comparison A's p-value is between .005 and .012, B's between .020 and .030, and C's between .060 and .200. Their order cannot change. With Holm at 5%, the three cutoffs in order are .05/3, .025, and .05.
+
+| What the auditor knows | Decisions |
+|---|---|
+| Before asking anything | A is significant, C is not, and B is unresolved. |
+| Ask: **Is B's p-value at most .025?** Answer: yes | A and B are significant; C is not. |
+| The same question, answer: no | A is significant; B and C are not. |
+
+Either answer fixes all three decisions. There is no reason to request A's or C's exact p-value. The HELM replay below checks the same stopping principle against the full archived results.
 
 ## What was locked
 
