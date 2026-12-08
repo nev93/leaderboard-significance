@@ -2,6 +2,22 @@
 
 The experiment asked whether the original [yes/no audit](../) could recover every Holm reject/hold decision on newly acquired tables, using the same policy and without receiving exact p-values or paired counts.
 
+The two full comparison panels matched all **132 Holm decisions** with **85 yes/no answers**, versus **446** in the declared fixed order. An alternative adaptive policy tested afterward took **117**; see the [benchmark overview](../../../../README.md) for scope. These counts are answer bits, not model calls.
+
+## Worked example: one answer settles three decisions
+
+This is a small illustrative example, not a row from HELM. Suppose comparison A's p-value is between .005 and .012, B's between .020 and .030, and C's between .060 and .200. Their order cannot change. With Holm at 5%, the three cutoffs in order are .05/3, .025, and .05.
+
+| What the auditor knows | Decisions |
+|---|---|
+| Before asking anything | A is significant, C is not, and B is unresolved. |
+| Ask: **Is B's p-value at most .025?** Answer: yes | A and B are significant; C is not. |
+| The same question, answer: no | A is significant; B and C are not. |
+
+Either answer fixes all three decisions. There is no reason to request A's or C's exact p-value. The HELM replay below checks the same stopping principle against the full archived results.
+
+## Archived results
+
 | Subject and comparison family | Exact decisions matched | Adaptive answers | Fixed order answers | 257 seeded fixed orders, min / median / max |
 |---|---:|---:|---:|---:|
 | Abstract algebra, all pairs | 66/66 | 52 | 217 | 210 / 217 / 222 |
