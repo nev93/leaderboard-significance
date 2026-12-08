@@ -1,0 +1,1167 @@
+{
+  "abstract_algebra": {
+    "items": 100,
+    "roster": [
+      {
+        "model": "ai21_jamba-1.5-large",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=ai21_jamba-1.5-large",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-large",
+        "objects": {
+          "run_spec.json": [
+            "1781129483299335",
+            "9825cd63a6286972874bdbbd0a19dfd2ad5c858014ac6fe643c0e9cb0789226b"
+          ],
+          "scenario_state.json": [
+            "1781129483233471",
+            "05600e15cfe9ecc12c1a4dce1b153f327a0377227d3592b0ebb67ebe19878345"
+          ],
+          "per_instance_stats.json": [
+            "1781129482760476",
+            "d29e2d9f7c693fee3730a9f38ebc3d4f38b2a5d2affe94e54eb6d80b7942ff47"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-1.5-mini",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=ai21_jamba-1.5-mini",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-mini",
+        "objects": {
+          "run_spec.json": [
+            "1781129482794478",
+            "f4f0221bed71ee62ff87666ec851725d1eeb5f8cedfb5b01b9c1da4b8480a0e3"
+          ],
+          "scenario_state.json": [
+            "1781129482752268",
+            "545fcad62e55d357d7c56bc7604eb076511d592a082cb4c1b88945cdd1525582"
+          ],
+          "per_instance_stats.json": [
+            "1781129482798883",
+            "c287120528f9766d02b502cd2fbe8d488065046abb3db24992672acdc819910e"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-instruct",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=ai21_jamba-instruct",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-instruct",
+        "objects": {
+          "run_spec.json": [
+            "1781129427804904",
+            "ab901d99088dcbfdfe5599399b2b2c3dcb79a5c9ecf345e5e1d1ddfd629e64be"
+          ],
+          "scenario_state.json": [
+            "1781129427796210",
+            "3a328fff2b0d4c6cd6faecc454fffa78dbe3fede542f4cb072a5deee25ef353a"
+          ],
+          "per_instance_stats.json": [
+            "1781129427825524",
+            "b14e8689881903586bb6bcaf6ed4c1b512e0da7c0afe2261243fef0833ed3ed9"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.0-pro-002",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.0-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.0-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129376454045",
+            "9e42729f4de74b92ed130a324a1aa64dd55268c8bfcae314388d5f0e89254663"
+          ],
+          "scenario_state.json": [
+            "1781129376556655",
+            "9c880fc127f05d408c0d4f579b32c61ad5adfa97ee672f0f5483fe5a50ce8380"
+          ],
+          "per_instance_stats.json": [
+            "1781129376523524",
+            "0ffc8d41bced6e3b458898a979ab3f689f4ecce6dfeb93b6f3fe07096efdee0e"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-001",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.5-flash-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129376981373",
+            "d1c4c74abf2e89dff5aa2975684c4fe0c0da119a5d5438c99f5ac15425802060"
+          ],
+          "scenario_state.json": [
+            "1781129377695287",
+            "8f082644d47aa0874d75a190f671af3debd897abb8ad59f8ec78e3094ba4968d"
+          ],
+          "per_instance_stats.json": [
+            "1781129376548421",
+            "3113c85a3c062119bd1408a4644c2e07f73cbe78fa2d8f146948b19fca3218fc"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-002",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.5-flash-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129099797019",
+            "1a03c1d06420ed2b9de47bdf3eb05e2a703f90e4617f01b1fc324e0f38c1db3f"
+          ],
+          "scenario_state.json": [
+            "1781129100079828",
+            "31f767b7f56c7560d8de9fec78503efd86fc89612ff220500b76cac7acd28fb2"
+          ],
+          "per_instance_stats.json": [
+            "1781129099569185",
+            "191795ce52b4af280b2782cd79193b7312848d668084c47e5ce94b4b727878c9"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-001",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.5-pro-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129377566661",
+            "3e086baeab00c038b58b19cf8701eb8fb4a6e631d9df34d0c6c7ee42783242c3"
+          ],
+          "scenario_state.json": [
+            "1781129377764650",
+            "a659e01ed2246dfdff95bf0d9940c50f879b7ba2ab54c424304ffa722cfbc34f"
+          ],
+          "per_instance_stats.json": [
+            "1781129377738975",
+            "829a894129cb1a45db246c7970c8a05da6910cbade04e1db66d9b83769dda5cf"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-002",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemini-1.5-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129100232569",
+            "311d3ff10cb94d103ee22c8aedea592725780234f9dbfd74eaa9a71b6bc336df"
+          ],
+          "scenario_state.json": [
+            "1781129100072406",
+            "d5bb4a0095fe0efa9fbdcd6f0c2e1580ecc0c2cfd78d40a78d68bfb495c7ff1b"
+          ],
+          "per_instance_stats.json": [
+            "1781129100467166",
+            "589d38a971055e89479a772fb23529133bc30f831c9cb55702f2a884cb8e0824"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-27b-it",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemma-2-27b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-27b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129427764726",
+            "62eb686c563a4b5e6d453d2b13a68c5947bdb886a18683050f21f710e050f462"
+          ],
+          "scenario_state.json": [
+            "1781129427738359",
+            "26caaeb327fb94472ec242686810496388c2610878bb0050c3aecd292a67a4c1"
+          ],
+          "per_instance_stats.json": [
+            "1781129427561825",
+            "4b9dbd17c5d2d6182d866c48e9ace2cb907e4421f217274504fc0d3890768842"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-9b-it",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=google_gemma-2-9b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-9b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129427803157",
+            "3d0af8c73da86d609635063f3291483f28e75a1a2a5f9668da533dc0eb52f5f7"
+          ],
+          "scenario_state.json": [
+            "1781129430075118",
+            "2be0da5e78fc9c974a62e47a956edc280013ebe5cfc3d98310874918d5c22044"
+          ],
+          "per_instance_stats.json": [
+            "1781129427752370",
+            "228e23f7f8024072b993ef5dff7e4e14b8e6d84f3eed981428aab6cc3751c9c7"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-405b-instruct-turbo",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=meta_llama-3.1-405b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-405b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129460238765",
+            "b1e58f3402fed0cfecf6bbb53e8a2901e4caa5937893503927f4fbbe8c0bda0f"
+          ],
+          "scenario_state.json": [
+            "1781129460347376",
+            "e00fc140e4bc849d6aab9e9e43ace6d2717a141e9cc7b87ac3161913d0bf5c43"
+          ],
+          "per_instance_stats.json": [
+            "1781129460237932",
+            "fd8e2239d7ce1449bd5f0b23ab405c82996c9ec59916a19c740bbd290a04ff63"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-70b-instruct-turbo",
+        "run": "mmlu:subject=abstract_algebra,method=multiple_choice_joint,model=meta_llama-3.1-70b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dabstract_algebra%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-70b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129460296325",
+            "837937b2ea857cecd3c8fdbb9d1063de9ae6091552baaed2c4ce3cdada75789f"
+          ],
+          "scenario_state.json": [
+            "1781129460345594",
+            "9f96dd6b187f99432ee623b2d7f754861f48625ad35b130730ae0812732d901c"
+          ],
+          "per_instance_stats.json": [
+            "1781129460243049",
+            "fba85db7890f698da5ff09894d5777a250a4465d764eed4bc8e068ec0b860c18"
+          ]
+        }
+      }
+    ]
+  },
+  "econometrics": {
+    "items": 114,
+    "roster": [
+      {
+        "model": "ai21_jamba-1.5-large",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=ai21_jamba-1.5-large",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-large",
+        "objects": {
+          "run_spec.json": [
+            "1781129485296157",
+            "32da3fbd6ff9f5bfd427b6a1009e79498cb3a288f5b0c0d24f15a189f075a4b9"
+          ],
+          "scenario_state.json": [
+            "1781129485227876",
+            "912be2930ac86eb5ce09ad211bc90250f6a22103008334c638e33c2f52e3b1aa"
+          ],
+          "per_instance_stats.json": [
+            "1781129485533438",
+            "5b8edcfb64bcf0a79f911489b8bd6451f8c3495b2aa2b3ab94d63807ce5414a1"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-1.5-mini",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=ai21_jamba-1.5-mini",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-mini",
+        "objects": {
+          "run_spec.json": [
+            "1781129485004025",
+            "fc4d390cf9efe8dda4d8ff4e589538572b865dd40b90d72ed292108bc2ae090f"
+          ],
+          "scenario_state.json": [
+            "1781129485290889",
+            "d03fc2096690e2a1a6a2b983a84ab7a4513b83d8b66b0cd6b4f476cba1bf0550"
+          ],
+          "per_instance_stats.json": [
+            "1781129485224482",
+            "a983850fc0ad1a4045f23e8eeaf893fbf39ed751cd8832c9700443cc592dc3c1"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-instruct",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=ai21_jamba-instruct",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-instruct",
+        "objects": {
+          "run_spec.json": [
+            "1781129433295983",
+            "0e0737b8601b2235a77c1ac82deccc4d457b6c20995b6e098a727e4cd48c631b"
+          ],
+          "scenario_state.json": [
+            "1781129433307853",
+            "fc00a061b579b614b4f47e309835907e6f72705bf1d06f11f0257ca459e331d8"
+          ],
+          "per_instance_stats.json": [
+            "1781129433296591",
+            "be86e789567f33a415dc46309454488d03e7d33ebcd839a4264b18899d8a0b35"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.0-pro-002",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.0-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.0-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129380479703",
+            "e74b64d1974c8a7ec9a937090a06d7a7f642c1b6ae4e7a8bb476b0a29d867977"
+          ],
+          "scenario_state.json": [
+            "1781129380496962",
+            "2175dd992e505861b95160ba50b5bfae3b97a69ee1d7fb08b6564b29e559aba8"
+          ],
+          "per_instance_stats.json": [
+            "1781129380081924",
+            "4b6b6ffb42dae6a8b5c7b9fc55facaf6cdb11b5669af05b6aaf4729874d362fd"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-001",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.5-flash-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129380559266",
+            "a4418e7054ae936813f35bc365bd073f41a9026b44e96247199a91b6cdb52dbe"
+          ],
+          "scenario_state.json": [
+            "1781129380800443",
+            "ca9ae1fd21f040cc71db0450d139e5a4a3afcc5d0f89e5f6f78227cfce9b792d"
+          ],
+          "per_instance_stats.json": [
+            "1781129380568711",
+            "4dac78c961cf028433d83096a81b7e49d33e2097522eee62853dd9a93563f766"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-002",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.5-flash-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129102736744",
+            "bfe0feb009758fa642147d226bf5d8ef98f3bc17ff5b42380cfd5ad3afcbfc5c"
+          ],
+          "scenario_state.json": [
+            "1781129102767433",
+            "3a74c75ea325f7fa13f5da11bce440004e574e5213b48928bb9d2d66561c2f92"
+          ],
+          "per_instance_stats.json": [
+            "1781129102543291",
+            "c9c0371f8a73f9c47cb24d81ec7c83ffa1692d89f428c531da1d957947544123"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-001",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.5-pro-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129381228329",
+            "c56cfdb5a1741594471d0b94deb5927c815eded230fdcc516c8d45ea2cdc289e"
+          ],
+          "scenario_state.json": [
+            "1781129381072969",
+            "b8d280d4b05e820d7441d4f5a2151edc995811de1ed2a2a01c63cd137128b502"
+          ],
+          "per_instance_stats.json": [
+            "1781129381299746",
+            "9b2891bfa15506af79a90ed0a7a12b10e4b9c63daff7c8ba739fe9b728abb8c5"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-002",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemini-1.5-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129103514919",
+            "67fe328d1c9cb29751f099526c49d4160f600f7ad74c8e9ec7653d18623c86bb"
+          ],
+          "scenario_state.json": [
+            "1781129103542998",
+            "457f45143a92f429189975f09af1a6c420ba8ea4c9a3cef4a58da840c06ac9bf"
+          ],
+          "per_instance_stats.json": [
+            "1781129104831435",
+            "f318fd416d66750a8f7e4413919e128b76e32be8458f84b5bbd075785b6794c8"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-27b-it",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemma-2-27b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-27b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129433292086",
+            "bac41637ca2183e78a3f2250b3c9f0abc2ea7641363648fc02595318e6664586"
+          ],
+          "scenario_state.json": [
+            "1781129433291480",
+            "c34845d6182faf779913f0322fb33dcebdbf0991096b81eea1f96191868bc95b"
+          ],
+          "per_instance_stats.json": [
+            "1781129433285624",
+            "1863658f902891a7daa6ed0a58c0d00a35f945783e2693a8ea9740bda44221b6"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-9b-it",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=google_gemma-2-9b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-9b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129433740997",
+            "9143bf7774aa640406098299012eb849351cf8db2599e8a39a141f9aaecdd562"
+          ],
+          "scenario_state.json": [
+            "1781129433719740",
+            "64eb7624ae01e2fe7a6398f9e6ed8888fed152ad796c3c4f26acd32062e2d48f"
+          ],
+          "per_instance_stats.json": [
+            "1781129433764881",
+            "90cbd846eab12128fb0d5dbe0dbfa214cdf7b29f624c852482bb5349b6262317"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-405b-instruct-turbo",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=meta_llama-3.1-405b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-405b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129462009625",
+            "eea0a76097c21c60198b6e14aaea8bf7e734e35b28a17d86a6671cd69d2458c9"
+          ],
+          "scenario_state.json": [
+            "1781129462323386",
+            "0edef79c3a66a5a50556f6899d720a81cb039ff821c0cac153f5edd0b7293a41"
+          ],
+          "per_instance_stats.json": [
+            "1781129462060686",
+            "635ebcfbfde5f55e9de68ef29099a43e25e633dfd344b163add129e050ef7756"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-70b-instruct-turbo",
+        "run": "mmlu:subject=econometrics,method=multiple_choice_joint,model=meta_llama-3.1-70b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Deconometrics%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-70b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129462770304",
+            "67b45587d1a8fe3eb5687b3cb708cacdce4034325443626c6408e87969751f50"
+          ],
+          "scenario_state.json": [
+            "1781129462806322",
+            "85c6c5acfefca5411f75d243ccf2d8d411e3e80209cfff693c4f95ebc05948c0"
+          ],
+          "per_instance_stats.json": [
+            "1781129462959341",
+            "75439ffdc6816833a58e8c17399fa6d01f12279703669a20e3cfd8c2da7fd612"
+          ]
+        }
+      }
+    ]
+  },
+  "college_chemistry": {
+    "items": 100,
+    "roster": [
+      {
+        "model": "ai21_jamba-1.5-large",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=ai21_jamba-1.5-large",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-large",
+        "objects": {
+          "run_spec.json": [
+            "1781129483293814",
+            "5239fbd067552f050fc402bed54170f31caad4ddc3e44636cda87f000b57a595"
+          ],
+          "scenario_state.json": [
+            "1781129483291189",
+            "44bc528dbb85d3b06c6df96c03556eec616bb3442bbb00638d02fe4e505a1ee7"
+          ],
+          "per_instance_stats.json": [
+            "1781129483324298",
+            "246e8afaf2ec24ca7372bb891d1b530d5c67e496702c8f4ee919870fa10cac77"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-1.5-mini",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=ai21_jamba-1.5-mini",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-mini",
+        "objects": {
+          "run_spec.json": [
+            "1781129483273359",
+            "5aa506f55e2f2b99c05d3d21ea8ea581cca5b8e9088f4629cd7fbc7acbeab164"
+          ],
+          "scenario_state.json": [
+            "1781129483761573",
+            "d55fa9604a134c0ecb8a144a5aae635a7ee1e5b3dd7e38e33109c5ee7de97143"
+          ],
+          "per_instance_stats.json": [
+            "1781129483343030",
+            "2e32ff0dac25b1398e52e2dd343d1ffcd4e3c46ec30495fec9c3e21098adc26b"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-instruct",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=ai21_jamba-instruct",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-instruct",
+        "objects": {
+          "run_spec.json": [
+            "1781129429697645",
+            "542e32301ad5837e6f2c05854c4e38821e5aaef2757a03c61fb203d990e639de"
+          ],
+          "scenario_state.json": [
+            "1781129429520962",
+            "9e845ef513f3b8f54954b876f02866c4b8cb309e2166b2ecc69f535b4f0a59a6"
+          ],
+          "per_instance_stats.json": [
+            "1781129429575131",
+            "867f465a1014262c4a3048080f959427c11e0915169727bcbef931709d12f794"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.0-pro-002",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=google_gemini-1.0-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.0-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129377759106",
+            "e57816cc3b3265df1cbf284d0c6fd2125740279d967f9dd80fd118ab8b6eaa5d"
+          ],
+          "scenario_state.json": [
+            "1781129377844136",
+            "2347dabd54d9ea0d7babd426f1cfe8b2c0280dc459e20ab3fe4a92f74f4dd2c5"
+          ],
+          "per_instance_stats.json": [
+            "1781129377802410",
+            "7b883008a6e7f59751b2f1c6ba693402350844a9994ab0b616464321f1578e90"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-001",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=google_gemini-1.5-flash-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129377826941",
+            "7a394f437d87edcd87179106372aba88236e522894e93092627c26b5ef3ebb4c"
+          ],
+          "scenario_state.json": [
+            "1781129378460241",
+            "91fddb0a6378becfdc4d69ff9e22fc9ea03d8ab0c7b6ff71c3c4b16fb39b024a"
+          ],
+          "per_instance_stats.json": [
+            "1781129377829536",
+            "ddfd72b60fdd4bb11edcea0d8b90e54d3fbbaff70e4f8b059586a3644b7a1604"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-002",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=google_gemini-1.5-flash-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129100565597",
+            "a1aa367e04fa763f92a9ef7e7c62272851aeb1fae065678017ecd5aaf8b5a021"
+          ],
+          "scenario_state.json": [
+            "1781129100530000",
+            "7f1784f00f0fa53535da58d6af283e6915c81a9ce0b55b8fbf1f991427f38d51"
+          ],
+          "per_instance_stats.json": [
+            "1781129100576579",
+            "819f0e33c7fe37c3a85e1f368a509f8b47ee03efea9c9767880e371621938ed7"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-001",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=google_gemini-1.5-pro-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129378725376",
+            "08f855426bdee58806ffc228cc12fa75bbd8a46a3009326bc79db8e33718bcf4"
+          ],
+          "scenario_state.json": [
+            "1781129378806892",
+            "71ce34270dfe866a3c1091ee7089acd22ba607a64361ad6f2d1f2c4f48bd8d2e"
+          ],
+          "per_instance_stats.json": [
+            "1781129379060557",
+            "a6a675fba941ea6517c0f64ba75b151666935007a766dceaa332252f4645c5e5"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-002",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=google_gemini-1.5-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129101302442",
+            "36bbcf303f0729ed62212a45f5d3a6ff568e57f9e6c75f2055cfc68f58e32543"
+          ],
+          "scenario_state.json": [
+            "1781129101522335",
+            "dceeb765ae22f664f41998877d2f32c1c58868466077807d1e094d92a491a67a"
+          ],
+          "per_instance_stats.json": [
+            "1781129100976018",
+            "b71f67c36b08e3d36411953b9544ec72d32713eedcc648b8c5bb879ced8619fb"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-27b-it",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=google_gemma-2-27b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-27b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129429553425",
+            "e1b5467fe848d05a680df5b7b355ab423e462946d2affa8001c855780a810759"
+          ],
+          "scenario_state.json": [
+            "1781129429805038",
+            "69df1913caaddd617e3e40a129846ec95b71a78680b44dc577c776fe75bcfd40"
+          ],
+          "per_instance_stats.json": [
+            "1781129429806474",
+            "d323a41f708e8ae2d14032b4dfac931184bdde7077e529ee3a7352fac930a33b"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-9b-it",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=google_gemma-2-9b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-9b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129430047619",
+            "6b4e5d0692492ce53cf3936f9b83c6a49ff48657ed227e82b42bdec21e8c6728"
+          ],
+          "scenario_state.json": [
+            "1781129433316503",
+            "4f5be99f7c9ea59190043ff965e4b21b7db5c4ce6ebc203acbe08afceab65cd7"
+          ],
+          "per_instance_stats.json": [
+            "1781129430058938",
+            "ffa6402d76e4efd956a8a0aa09f6e69ab5b4e7fd24a3ab64a0a85a9ce702da3b"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-405b-instruct-turbo",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=meta_llama-3.1-405b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-405b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129460822935",
+            "32fd84e968eae6fe841ae05f2de51f944a181ecc0b4b8044f2ace69702534e70"
+          ],
+          "scenario_state.json": [
+            "1781129460811038",
+            "18e131ff6491ee1cf38a9c3b41ec277e9853cc0d4989ffcf475388f7789b820d"
+          ],
+          "per_instance_stats.json": [
+            "1781129460827662",
+            "0105920300b9e052e31125f78cf996fbb734e5189d6ebd45726cf46793d0d12f"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-70b-instruct-turbo",
+        "run": "mmlu:subject=college_chemistry,method=multiple_choice_joint,model=meta_llama-3.1-70b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dcollege_chemistry%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-70b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129461291338",
+            "884ef265a4d19ce0e3dba819ad12d3ecf27bbad66cd15489f4fcf3fe4a3fbde1"
+          ],
+          "scenario_state.json": [
+            "1781129461226487",
+            "626aa0924e752a40f4637252549e07adcd4dfe415f875e7e43e432f8c72bfb7b"
+          ],
+          "per_instance_stats.json": [
+            "1781129461299446",
+            "63c65019d0e77079c4e86a1652272630b03057f48518c771ce8bd136b983a1d6"
+          ]
+        }
+      }
+    ]
+  },
+  "computer_security": {
+    "items": 100,
+    "roster": [
+      {
+        "model": "ai21_jamba-1.5-large",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=ai21_jamba-1.5-large",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-large",
+        "objects": {
+          "run_spec.json": [
+            "1781129484808183",
+            "b7bd31ce19f2a81851bd3ab6f8fc49319eaee6f0825e94f17e67c8bd9fb4adaf"
+          ],
+          "scenario_state.json": [
+            "1781129484570038",
+            "f4eba032ed23a46b75918265cfce07535a7c17b0becfed1ee789b28a44152c4c"
+          ],
+          "per_instance_stats.json": [
+            "1781129485029427",
+            "9da34148fa200c46071be8f60642e5688f70ed744765d0a930c8a358b29974c8"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-1.5-mini",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=ai21_jamba-1.5-mini",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-mini",
+        "objects": {
+          "run_spec.json": [
+            "1781129484549512",
+            "5f941a11d59a8dc9481cdb2d23be6a3face2c0a8b922e257d50db7689bbc496f"
+          ],
+          "scenario_state.json": [
+            "1781129484552371",
+            "177ae031c99b658c4eafabca1ae91dd152894fd7ef04fd1e8dfe2fc531b9be19"
+          ],
+          "per_instance_stats.json": [
+            "1781129484559800",
+            "f43fb29118c489a6c9792c78acd19c47938726531dbf429286fbf9715dc79687"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-instruct",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=ai21_jamba-instruct",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-instruct",
+        "objects": {
+          "run_spec.json": [
+            "1781129431283303",
+            "f01d75ffd26deb9b345784478a396d2f340cc65157d5bebf5583f1b4307e26ea"
+          ],
+          "scenario_state.json": [
+            "1781129431829651",
+            "ce781bf16341f2e7d3f46e9cd67f274b8373edb1e398fb069722d775ebde51c0"
+          ],
+          "per_instance_stats.json": [
+            "1781129431555303",
+            "9c68081772af702b8225dcd37f810d391f84f7b684c842ea6cc02c52e92d5fb8"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.0-pro-002",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=google_gemini-1.0-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.0-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129379560812",
+            "65a79701829f945bdbf7b3ed7d9c619b5f72e6922e7bac0c015a851e1d680e89"
+          ],
+          "scenario_state.json": [
+            "1781129379522966",
+            "ce8d68850465f0694e8fed1b5e68508fdb2166a117cf090a9833ee135e83b828"
+          ],
+          "per_instance_stats.json": [
+            "1781129379549878",
+            "f7e4190b11dc8ba2c623e55e76c96b2322cd5f4c0f96cda7131d471abd576fbb"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-001",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=google_gemini-1.5-flash-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129379490735",
+            "39bf9ec793d35e973efe52d17a34a17f62b7054b568d8d6039f62fbd745cc8bd"
+          ],
+          "scenario_state.json": [
+            "1781129379489730",
+            "80f99a6d7f8d957844015db0e64ab6aee3cf01872117d4edd5f5345ad76b78a9"
+          ],
+          "per_instance_stats.json": [
+            "1781129379474522",
+            "d82a60bd0e29a85f0546410cde3ca82cb80437f02fd586cd4c358bab134790bf"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-002",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=google_gemini-1.5-flash-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129101719021",
+            "2f86c5cc0735517ea449b9c4a1aa5a6ef8d154568e46a59154651c7eeb9f282b"
+          ],
+          "scenario_state.json": [
+            "1781129101974847",
+            "44e272d2996cd46765bcee6a7781d78d975efb95bf56d8a60e46d3fa2f6d449a"
+          ],
+          "per_instance_stats.json": [
+            "1781129101807290",
+            "4e8333196a2a02a57ff423a1e32eeaf7dced3fc1b07dc72a883c992b779b0382"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-001",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=google_gemini-1.5-pro-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129379536972",
+            "71096cbf734f214be919fd75699adbf29a9ae416f96145cb1dde5617ea074542"
+          ],
+          "scenario_state.json": [
+            "1781129379824576",
+            "0d33638d25514a4de8167e9bd30edd86521af141bd409eec2ea86ec47607674e"
+          ],
+          "per_instance_stats.json": [
+            "1781129379300803",
+            "de9e8ef26a0f97ff9e3abbba55d31ccb38ade5c0fd1f78a95eb3fbe9da25163b"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-002",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=google_gemini-1.5-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129102283706",
+            "b60110ec955720d87035ff7760c591e4e2ac8a5808218c9213a56349db6d9c95"
+          ],
+          "scenario_state.json": [
+            "1781129102016200",
+            "2c0a35242612816173854bb6e86c4d7304d735c5ab9bd08cf293ac31b536dbd2"
+          ],
+          "per_instance_stats.json": [
+            "1781129102233911",
+            "ea85b27cfd63c4eafd0aadf8d35441d29c943e99151f83c7b11feb5daa1d69ec"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-27b-it",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=google_gemma-2-27b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-27b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129431528326",
+            "aa539952533eeb0b432057d1d5005999082f32955e78d988ab2c8f25cf336087"
+          ],
+          "scenario_state.json": [
+            "1781129431787531",
+            "bac50f1866fe2d58c6e8acf3ec3d6039520d17fa74d6a558aadedc3ccfe07369"
+          ],
+          "per_instance_stats.json": [
+            "1781129431564912",
+            "bdffa38b143fca502edbaff15b72f4987ebd65132feec7fd96606f0b74450ec9"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-9b-it",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=google_gemma-2-9b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-9b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129431821645",
+            "d3842aba3dc8fedb97e9a49cc98104a8217d5250ed94fc212cbf216dbe9dfce6"
+          ],
+          "scenario_state.json": [
+            "1781129432019788",
+            "33c265abc7dec78399e5d0fd0427a082f1ed158261bc53f255d70f808b4031ef"
+          ],
+          "per_instance_stats.json": [
+            "1781129431791806",
+            "d9f59951ca4145c5621323adfe53c8e663a208896bc4391dd316c98d3b21e61d"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-405b-instruct-turbo",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=meta_llama-3.1-405b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-405b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129461720641",
+            "3a7850ebdb025f8a8a3a1fb54d577eeb4bfda7f161b3e0f750b754f07e19fdb0"
+          ],
+          "scenario_state.json": [
+            "1781129461777977",
+            "40528e4d33577c89a1ae4314f93fad73a77faa6875d694705b086127f8520cfe"
+          ],
+          "per_instance_stats.json": [
+            "1781129462034789",
+            "5b4cd38e62945eac6ffab6d1f2d232873d1a66d404802a8262bcf21d8c782a94"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-70b-instruct-turbo",
+        "run": "mmlu:subject=computer_security,method=multiple_choice_joint,model=meta_llama-3.1-70b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dcomputer_security%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-70b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129461324490",
+            "e2a61eabccd08352187ad498a9285ef44be8dd18023048f51389353a2e9c231b"
+          ],
+          "scenario_state.json": [
+            "1781129462037736",
+            "b12b3486674871b836c25b4e4884b5a17795eadd65993832784eea58add42cbe"
+          ],
+          "per_instance_stats.json": [
+            "1781129461527405",
+            "34cc7edd1a8a32c8f7895edbe936ba552c0300b0a728899a156e0107ac7e5ba6"
+          ]
+        }
+      }
+    ]
+  },
+  "us_foreign_policy": {
+    "items": 100,
+    "roster": [
+      {
+        "model": "ai21_jamba-1.5-large",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=ai21_jamba-1.5-large",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-large",
+        "objects": {
+          "run_spec.json": [
+            "1781129486237126",
+            "c9d7b495282f27559d5b72ce56d226205b6ad4885fc80e271685b78060c5c033"
+          ],
+          "scenario_state.json": [
+            "1781129486288887",
+            "c729dd6aaeb2979f084c238752d2a100bdbc874c170022c935995de4cbe5643c"
+          ],
+          "per_instance_stats.json": [
+            "1781129486069224",
+            "65edaa133a92435b20cababd203f5fe67333025c19f946812c40988ad42c2864"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-1.5-mini",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=ai21_jamba-1.5-mini",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.8.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-1.5-mini",
+        "objects": {
+          "run_spec.json": [
+            "1781129486222900",
+            "9aa82206cde0f2dc383715cccbd4a93a9c8ca2791e851f241e5c27aa5b315f8e"
+          ],
+          "scenario_state.json": [
+            "1781129486499939",
+            "e586d559327339a5a142fe6f9060773f9ee05939ac14dda8989badf3d891ac01"
+          ],
+          "per_instance_stats.json": [
+            "1781129486282868",
+            "a0bf08dee9f93efefac7289ab1fcbbbb77a1e41ab45c9579989f0346aeedfdc7"
+          ]
+        }
+      },
+      {
+        "model": "ai21_jamba-instruct",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=ai21_jamba-instruct",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dai21_jamba-instruct",
+        "objects": {
+          "run_spec.json": [
+            "1781129435275754",
+            "ae5bb8b053aae7057eea84fb2b4830f634986a2641df803179a72fecff7f3c1e"
+          ],
+          "scenario_state.json": [
+            "1781129434982240",
+            "849057e75378da90cb1efe6b842b3c024c05ad504cc2930e9b7c270d9d45b881"
+          ],
+          "per_instance_stats.json": [
+            "1781129435070947",
+            "ecf0e7cab5a76adc91524753466fc2132429eb5d405d3f7e9fa638a718b37e07"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.0-pro-002",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=google_gemini-1.0-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.0-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129381309632",
+            "b73c7bd4494be5ef3a50927bfc2ec944de6faacc1ec88b256c0ea9f3bdf54768"
+          ],
+          "scenario_state.json": [
+            "1781129382298067",
+            "9a92388ee882019a95f448efe5ed831f090fc8c8c0563419ea3361712c14b28a"
+          ],
+          "per_instance_stats.json": [
+            "1781129381713480",
+            "de819c36471482a492adf7c323e8beb09c22715c2a8dd4e90a0c126aa25797b5"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-001",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=google_gemini-1.5-flash-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129382249490",
+            "65e13309b1369a546398f6f606d29eb7f27461f80e30b00c569567aec9630655"
+          ],
+          "scenario_state.json": [
+            "1781129382217299",
+            "ad7e61703d39e9a0ba081df13229c132966b40c966ff5321363af6f613e5d770"
+          ],
+          "per_instance_stats.json": [
+            "1781129382291923",
+            "78b5ba58c070a3f014a99aec822e7dc9ca6d05739ae9f97aac0a4398bf7a1a2f"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-flash-002",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=google_gemini-1.5-flash-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-flash-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129103824008",
+            "6486154689832beeeb90b312db428feee633ba7aa931fb4cc0d65aa015997f80"
+          ],
+          "scenario_state.json": [
+            "1781129103814544",
+            "0579a25dce32f3a5eaf8d0664caf16238e832fca78cde2d12e736d19a6cb4eaa"
+          ],
+          "per_instance_stats.json": [
+            "1781129104014135",
+            "55db3a6f6de898f29897fe72559877f1b946ca87fb5d6dc0330b993b63716401"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-001",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=google_gemini-1.5-pro-001",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.5.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-001",
+        "objects": {
+          "run_spec.json": [
+            "1781129381982685",
+            "cf6858271f81f0c84c97595e6c09af214fc19b83579c9e11fef18926ef5f585b"
+          ],
+          "scenario_state.json": [
+            "1781129381785104",
+            "7fa2b2fca1fd38377ec4a2889f11fe7a8751843f39976df64eac1d106be7a950"
+          ],
+          "per_instance_stats.json": [
+            "1781129382047650",
+            "1c13c53281e20752614de3f4bed7186813dcb8cfc0631dca5b6b080d1d604db6"
+          ]
+        }
+      },
+      {
+        "model": "google_gemini-1.5-pro-002",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=google_gemini-1.5-pro-002",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.10.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemini-1.5-pro-002",
+        "objects": {
+          "run_spec.json": [
+            "1781129104247491",
+            "8f51f18cf15d953175f6eb07bc7ed4a0d81664f082ecc7da35ee7dd26ec500e2"
+          ],
+          "scenario_state.json": [
+            "1781129104217441",
+            "ffae66e3cba752e87716f6e6470ddb986c47ae7a5e12668e5cbca5c6f67b5e5e"
+          ],
+          "per_instance_stats.json": [
+            "1781129104271825",
+            "c963a8e4f39a6c5c681610f836249cf25b468f0a6c2855a0e7635b22ef10ef3b"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-27b-it",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=google_gemma-2-27b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-27b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129434784867",
+            "b2c44e693dbdb4d93a5d28b0e39018e914c4d06424808f265e50759f676607f1"
+          ],
+          "scenario_state.json": [
+            "1781129434588066",
+            "149f9768e3a29f852ea96a0ef636f0e78b92e0e09bf0115bd8bb0c66d5292cfa"
+          ],
+          "per_instance_stats.json": [
+            "1781129434788272",
+            "757d6cd534d1bd99ae5b984620a77d0bb95ef8ef6683ece55b10c086aacc7e48"
+          ]
+        }
+      },
+      {
+        "model": "google_gemma-2-9b-it",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=google_gemma-2-9b-it",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.6.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dgoogle_gemma-2-9b-it",
+        "objects": {
+          "run_spec.json": [
+            "1781129434795299",
+            "99ecb1e0e47adefe3c1df53f3bbb160ebd52db4b2906d821cf38eaedadcdc899"
+          ],
+          "scenario_state.json": [
+            "1781129434978752",
+            "36d6944e039311ca5bd0a486414767e059083ecafe5d5d34c964874492573e75"
+          ],
+          "per_instance_stats.json": [
+            "1781129434816497",
+            "4d6ef3ea9b30c25a48665b5b09c61e02ca9049bdc5788d5f5f990c8cf4b67055"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-405b-instruct-turbo",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=meta_llama-3.1-405b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-405b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129462990169",
+            "9a1879f50894c2aa6647cf2fa4b1603cf8c06965abe0dcdefcd6514aeaf153dd"
+          ],
+          "scenario_state.json": [
+            "1781129463263497",
+            "392d1420357a42ac78d008ccbfd3c45ba6761b4904b2b3ea53830d63a6b90d10"
+          ],
+          "per_instance_stats.json": [
+            "1781129463228656",
+            "6a815b24fc019b10df57e3921712713f085dff2dc28695fcc03bea582ecf7ffe"
+          ]
+        }
+      },
+      {
+        "model": "meta_llama-3.1-70b-instruct-turbo",
+        "run": "mmlu:subject=us_foreign_policy,method=multiple_choice_joint,model=meta_llama-3.1-70b-instruct-turbo",
+        "base": "https://storage.googleapis.com/crfm-helm-public/lite/benchmark_output/runs/v1.7.0/mmlu%3Asubject%3Dus_foreign_policy%2Cmethod%3Dmultiple_choice_joint%2Cmodel%3Dmeta_llama-3.1-70b-instruct-turbo",
+        "objects": {
+          "run_spec.json": [
+            "1781129462994612",
+            "7eb9a3aec3b2dd7aae225fc1be49648db0c5934de233f8cc54a9ecf737975cb2"
+          ],
+          "scenario_state.json": [
+            "1781129462967649",
+            "02b892e64b8283d028f49edb6b7899cad8e2a763e99f689a3049cfc73989ce2c"
+          ],
+          "per_instance_stats.json": [
+            "1781129463004210",
+            "fa52379a6ad0c28ef0a101365193579f0550363e115c1227fb312e167f2320b9"
+          ]
+        }
+      }
+    ]
+  }
+}

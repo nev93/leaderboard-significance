@@ -1,0 +1,84 @@
+{
+  "abstract_algebra": {
+    "adaptive": 52,
+    "wider_upper": 67,
+    "fixed": 217,
+    "rejected_pairs": [
+      0,
+      2,
+      5,
+      6,
+      13,
+      14,
+      15,
+      16,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      28,
+      30,
+      31,
+      32,
+      33,
+      36,
+      37,
+      40,
+      46,
+      47,
+      52,
+      53,
+      56,
+      57,
+      59,
+      61,
+      63
+    ],
+    "address_digest": "ba5b97c434b1972b3260f3b3d8228219fe7953df57da897af08705ac5de308b9"
+  },
+  "econometrics": {
+    "adaptive": 33,
+    "wider_upper": 50,
+    "fixed": 229,
+    "rejected_pairs": [
+      14,
+      15,
+      16,
+      19,
+      20,
+      23,
+      24,
+      25,
+      26,
+      28,
+      29,
+      31,
+      32,
+      33,
+      36,
+      37
+    ],
+    "address_digest": "ce765601093e2e0378b5c1d966b2d66664f89ac44fdcf1b8da0f707e8088aeab"
+  },
+  "college_chemistry": {
+    "adaptive": 34,
+    "wider_upper": 38,
+    "fixed": 175,
+    "rejected_pairs": [
+      16,
+      25,
+      32,
+      33
+    ],
+    "address_digest": "f8192b4fc03671b34ad783d322070cb75e033c75550b74befac64acff2b3588b"
+  },
+  "computer_security": {
+    "adaptive": 5,
+    "wider_upper": 5,
+    "fixed": 77,
+    "rejected_pairs": [],
+    "address_digest": "002d1381a6308ec9b46ab6fb11150165294abd732e7ba6fc37bb63470c4be0db"
+  }
+}
