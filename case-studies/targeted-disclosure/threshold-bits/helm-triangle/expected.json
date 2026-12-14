@@ -1,0 +1,37 @@
+{
+  "abstract_algebra": {
+    "items": 100,
+    "decisions": 66,
+    "rejections": 31,
+    "baseline": 52,
+    "triangle": 34
+  },
+  "econometrics": {
+    "items": 114,
+    "decisions": 66,
+    "rejections": 16,
+    "baseline": 33,
+    "triangle": 33
+  },
+  "college_chemistry": {
+    "items": 100,
+    "decisions": 66,
+    "rejections": 4,
+    "baseline": 34,
+    "triangle": 21
+  },
+  "computer_security": {
+    "items": 100,
+    "decisions": 66,
+    "rejections": 0,
+    "baseline": 5,
+    "triangle": 5
+  },
+  "openbookqa": {
+    "items": 500,
+    "decisions": 28,
+    "rejections": 24,
+    "baseline": 4,
+    "triangle": 4
+  }
+}
