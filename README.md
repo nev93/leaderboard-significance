@@ -1,6 +1,6 @@
 # leaderboard-significance
 
-[Start with the 264-decision HELM replay, a one-minute example, and the next experiment](MODEL-EVAL.md).
+[See which question the audit can skip](MODEL-EVAL.md#the-question-the-audit-can-skip), then [replay the 264 decisions on archived HELM runs](case-studies/targeted-disclosure/threshold-bits/helm-triangle/#reproduce).
 
 ## Audit your own score totals
 
