@@ -6,6 +6,8 @@ I tried asking for just the answers needed to settle a whole panel. On four subj
 
 In college chemistry, the audit had confirmed four rejections after 33 answers. It still had 20 decisions open. Of those 20, only the pair scoring 42 and 56 out of 100 could still clear the fifth Holm cutoff. The audit asked if it did. The archive answered **no**. Holm stops at the first missed cutoff, so none of the 20 open comparisons could be rejected. All 66 decisions now matched the full-data analysis.
 
+**Check that step offline:** run `python verify.py` from this case-study directory. The receiver reconstructs the last question from the released totals and answer bits, and the check prints the cutoff, the pair’s totals, and the drop from 20 unresolved comparisons to zero. This replays the archive’s answer; to recompute the answer from upstream item scores, use `archive.py` below.
+
 | Subject | Items | Reject / tested | Audit | Other adaptive | Fixed pair order |
 |---|---:|---:|---:|---:|---:|
 | Abstract algebra | 100 | 31 / 66 | 52 | 67 | 217 |
