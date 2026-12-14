@@ -1,5 +1,7 @@
 # leaderboard-significance
 
+[Start with the 264-decision HELM replay, a one-minute example, and the next experiment](MODEL-EVAL.md).
+
 ## Audit your own score totals
 
 If the models answered the same questions under the same scoring rules, the [local panel planner](case-studies/targeted-disclosure/threshold-bits/own-panel/) tells you what your exact totals already settle and gives you one question to ask for the remaining evidence. No model calls or item-level uploads.
