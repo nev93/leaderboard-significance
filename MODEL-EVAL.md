@@ -1,9 +1,5 @@
 # Verifying model comparisons with fewer answers
 
-Michał Łacina built an audit that reproduced 264 model-comparison decisions on archived HELM runs with 93 instead of 124 yes/no answers, and can test when it saves checks on a new benchmark while keeping item-level scores with the data owner.
-
-## What I tested
-
 Can answers about two model pairs tell us enough about a third to stop asking questions? I compared two audit policies on the same four archived HELM MMLU panels. Both started with exact model totals and asked the same kind of yes/no question. The policy that reused information across pairs took 93 answers instead of 124. All 264 Holm-adjusted decisions agreed with the full-data analysis. Algebra and chemistry needed fewer answers; econometrics and computer security needed the same number.
 
 I designed the audit and its checks; I used AI coding tools to implement them. This is a retrospective result. The counts measure answers requested, not runtime or total information disclosed.
