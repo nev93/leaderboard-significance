@@ -3,7 +3,12 @@ from collections import defaultdict, Counter
 from fractions import Fraction
 from itertools import combinations, combinations_with_replacement, product
 from math import comb
-from plan import plan, exact_p, require
+from plan import plan, exact_p
+
+
+def scope(names, cohort="fixture/dev"):
+    return {"dataset_split": cohort, "item_manifest_sha256": "1"*64,
+            "scorer_version": "fixture/1", "runs": {n: "fixture/"+n for n in names}}
 
 
 def truth(counts):
@@ -35,7 +40,7 @@ def exhaustive():
             groups[totals].append(truth(counts))
             stats["binary_panels"] += 1
         for totals, worlds in groups.items():
-            first = dict(item_count=n, matched_panel=True, totals=dict(zip(names,totals)), answers=[])
+            first = dict(item_count=n, matched_panel=True, totals=dict(zip(names,totals)), answers=[], provenance=scope(names))
             def walk(doc, left):
                 out=plan(doc)
                 stats["reachable_states"]+=1
@@ -57,17 +62,24 @@ def exhaustive():
 
 
 def same_totals():
-    totals=dict(item_count=100,matched_panel=True,totals={"A":60,"B":50})
+    totals=dict(item_count=100,matched_panel=True,totals={"A":60,"B":50},provenance=scope(("A","B")))
     initial=plan(totals)
     q=initial["next_question"]
-    assert q==dict(pair=["A","B"],p_at_most="1/20")
+    assert q==dict(pair=["A","B"],p_at_most="1/20",panel_id=initial["panel_id"])
+    assert "fixture/dev" in initial["ask_the_data_owner"] and "fixture/A" in initial["ask_the_data_owner"]
+    preview=plan(dict(totals,provenance=None))
+    assert preview["provenance_needed_for_reply"] and preview["ask_the_data_owner"] is None
     assert exact_p(14,10)<Fraction(1,20)<exact_p(40,10)
     outcomes=[plan(dict(totals,answers=[dict(q,yes=state)])) for state in (True,False)]
     assert outcomes[0]["reject"]==[["A","B"]] and outcomes[1]["retain"]==[["A","B"]]
     for malformed in (dict(totals,matched_panel=False),dict(totals,totals={"A":60.0,"B":50}),
                       dict(totals,answers=[dict(q,yes="false")]),
                       dict(totals,answers=[dict(q,yes=False,p_at_most="1/21")]),
-                      dict(totals,answers=[dict(q,yes=False),dict(q,yes=True)])):
+                      dict(totals,answers=[dict(q,yes=False),dict(q,yes=True)]),
+                      dict(totals,provenance=None,answers=[dict(q,yes=True)]),
+                      dict(totals,provenance=scope(("A","B"),"other/test"),answers=[dict(q,yes=True)]),
+                      dict(totals,provenance={**totals["provenance"],"scorer_version":"other"},answers=[dict(q,yes=True)]),
+                      dict(totals,provenance={**totals["provenance"],"runs":{"A":"newA","B":"newB"}},answers=[dict(q,yes=True)])):
         try:
             plan(malformed)
         except ValueError:

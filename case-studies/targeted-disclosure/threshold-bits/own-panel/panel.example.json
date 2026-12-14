@@ -2,5 +2,11 @@
   "item_count": 100,
   "matched_panel": true,
   "totals": {"Model A": 60, "Model B": 50},
+  "provenance": {
+    "dataset_split": "synthetic example / test",
+    "item_manifest_sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "scorer_version": "example-scorer/1",
+    "runs": {"Model A": "example/run-a", "Model B": "example/run-b"}
+  },
   "answers": []
 }
